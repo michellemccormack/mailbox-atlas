@@ -1,0 +1,58 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Can You Register to Vote With a Virtual Mailbox Address?';
+const description = 'A virtual mailbox can be your mailing address on a voter registration, but not your home address. The federal form asks for both. Texas sends a confirmation notice when a residence address is a commercial mailbox, and South Dakota registers you as a federal voter. Checked Dec 4, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-04"};
+---
+<Base title={title} description={description} updated="2026-12-04" schema={schema}>
+  <h1>Can you register to vote with a virtual mailbox address?</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Use it as your <em>mailing</em> address, not your home address. Voter registration asks where you live and, separately, where you get mail. The National Mail Voter Registration Form says to put your home (legal) address in Box 2, not to use a post office box there, and to put a different mailing address in Box 3. States that check go further: Texas sends a confirmation notice if your residence address is a commercial mailbox, and South Dakota registers you as a federal voter if you list a mail-forwarding address as your residence without describing where you actually live.</p></div>
+  <p class="lede">A virtual mailbox is a commercial mail receiving agency (CMRA) address: a mail center, not a home. Election offices care about where you live because that decides your precinct and ballot. Here's what the federal form and two states with clear published rules say, checked December 4, 2026. Other states have their own rules; check your state election office.</p>
+
+  <h2>The two address boxes on the federal form</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Box</th><th>What goes there</th><th>Virtual mailbox?</th></tr></thead>
+    <tbody>
+      <tr><td>Box 2: Home Address</td><td>"Your home address (legal address)". Don't put your mailing address here if it's different, and don't use a post office box or a rural route without a box number <Src href={S.eacNvrf} /></td><td>No</td></tr>
+      <tr><td>Box 3: Mailing Address</td><td>Where you get your mail, if different from Box 2. If you have no address in Box 2, you must give an address where you can be reached by mail here <Src href={S.eacNvrf} /></td><td>Yes, this is the box for it</td></tr>
+      <tr><td>Box C: map</td><td>If you live in a rural area without a street address, or have no address, you show where you live on a map <Src href={S.eacNvrf} /></td><td>For people with no street address</td></tr>
+    </tbody>
+  </table></div>
+  <p class="meta">From the U.S. Election Assistance Commission's National Mail Voter Registration Form and its state instructions. Each state's instructions add its own rules, so read your state's section too.</p>
+
+  <h2>Texas: a commercial mailbox triggers a confirmation notice</h2>
+  <ul>
+    <li><strong>The trigger.</strong> If the voter registrar has reason to believe your residence address "is a commercial post office box or similar location that does not correspond to a residence", the registrar must send you a written confirmation notice <Src href={S.txElec15} label="Tex. Elec. Code 15.051" />.</li>
+    <li><strong>What you send back.</strong> A signed response confirming where you live, with evidence of your residence address <Src href={S.txElec15} label="15.053" />. Acceptable evidence is the first item on this list that matches your residence: an unexpired Texas driver's license or ID, a license to carry, an appraisal district homestead document, a utility bill, or an official tax or Texas DMV document showing your vehicle's registration address <Src href={S.txElec15} label="15.054" />.</li>
+    <li><strong>If you don't respond.</strong> The notice warns that if you don't respond within 30 days, you'll have to submit a statement of residence before you can vote, and that your registration can be canceled if you don't confirm your residence by November 30 after the second general election for state and county officers <Src href={S.txElec15} label="15.052" />.</li>
+    <li><strong>No address at all.</strong> If your Texas residence has no address, you can sign an affidavit saying so and describe where it is <Src href={S.txElec15} label="15.054(b)" />. A registration certificate then shows the address where you get mail plus a description of where you live <Src href={S.txElec15} label="15.001" />.</li>
+    <li><strong>Who's exempt from the evidence rule.</strong> Members of the armed forces and their spouses and dependents, full-time students living on campus, voters with a confidential address under the Code of Criminal Procedure, and certain judges and peace officers <Src href={S.txElec15} label="15.054(d)" />.</li>
+  </ul>
+
+  <h2>South Dakota: federal voter status for mail-forwarding addresses</h2>
+  <ul>
+    <li><strong>The rule.</strong> If you register using the address of "a commercial mail receiving agency, mail forwarding service, or other post office box" as your residence address without describing where you actually live, "you will be registered as a federal voter" <Src href={S.sdVoterReg} />.</li>
+    <li><strong>What counts as a resident.</strong> South Dakota's election code defines a resident as someone who "maintains an actual fixed permanent dwelling, establishment, or any other abode where the individual lives and usually sleeps, for at least thirty consecutive days." This wording took effect January 1, 2026 <Src href={S.sdCl1214} label="SDCL 12-1-4" />.</li>
+    <li><strong>Jury duty comes with the license.</strong> South Dakota's Residency Affidavit, used by full-time travelers to get a driver's license with a mail-forwarding address, warns that driver license records are a supplemental list for jury selection, so you can be called for jury duty in South Dakota <Src href={S.sdAffidavit} />.</li>
+  </ul>
+  <p>Full-time RVers who domicile in South Dakota: see <a href="/virtual-mailbox-drivers-license/">virtual mailbox on a driver's license</a> for the affidavit and what it asks for.</p>
+
+  <h2>Getting election mail at your virtual mailbox</h2>
+  <ol>
+    <li><strong>Register with your real residence</strong> (or a description of where you live, if there's no street address) as your home address.</li>
+    <li><strong>Put the mailbox address in the mailing-address box</strong> so your voter card and election notices go to your scans <Src href={S.eacNvrf} />.</li>
+    <li><strong>Update your registration before you close the mailbox.</strong> Change the mailing address with your election office first, so ballots and notices don't go to an account you've closed. See <a href="/cancel-virtual-mailbox/">canceling a virtual mailbox</a> for what happens to mail after you close.</li>
+    <li><strong>If you're living abroad,</strong> the federal form says not to use it if you live outside the U.S. with no home address here; it points you to the Federal Postcard Application instead <Src href={S.eacNvrf} />.</li>
+  </ol>
+
+  <h2>Links</h2>
+  <ul>
+    <li><Aff id="travelingmailbox" href="https://travelingmailbox.com/" text="Traveling Mailbox" /></li>
+    <li><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /></li>
+    <li><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></li>
+  </ul>
+  <p>More: <a href="/virtual-mailbox-drivers-license/">mailbox address on a driver's license</a> · <a href="/virtual-mailbox-vehicle-registration/">registering a car at a mailbox address</a> · <a href="/virtual-mailbox-for-rvers/">virtual mailbox for RVers</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

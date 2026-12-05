@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'How Long Does It Take to Set Up a Virtual Mailbox? Form 1583 Approval Times by Provider';
+const description = 'You get the address at signup, but a provider can only handle your mail after it approves your USPS Form 1583: about 1 business day at Stable, 1 to 2 at Virtual Post Mail, 1 to 3 at US Global Mail and iPostal1. Then USPS forwarding takes 7 to 10 business days to start. Checked Dec 4, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-04"};
+---
+<Base title={title} description={description} updated="2026-12-04" schema={schema}>
+  <h1>How long does it take to set up a virtual mailbox?</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Plan on about a week or two from signup to mail flowing. You get your address right away, but the provider can't scan or forward anything until it approves your USPS Form 1583 and IDs. Stable says about 1 business day, Virtual Post Mail 1 to 2, and US Global Mail and iPostal1 1 to 3. If you also file a USPS change of address, USPS says to allow at least 7 to 10 business days after approval for forwarding to start.</p></div>
+  <p class="lede">Setup has three clocks: getting the address, getting Form 1583 approved, and getting senders (or USPS forwarding) to send mail there. Only the middle one depends on the provider. Here's what each provider publishes about its approval time, checked December 4, 2026.</p>
+
+  <h2>Form 1583 approval time by provider</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Provider</th><th>Published approval time</th><th>How you verify</th></tr></thead>
+    <tbody>
+      <tr><td>Stable</td><td><strong>About 1 business day or less</strong> <Src href={S.stable1583} /></td><td>Upload two IDs and an ID verification photo; Stable checks them itself instead of a notary <Src href={S.stable1583} /></td></tr>
+      <tr><td>Virtual Post Mail</td><td><strong>1 to 2 business days</strong> after it receives valid documents <Src href={S.vpmStartTime} /></td><td>Notarized form, or a selfie holding your photo ID in place of notarization <Src href={S.vpmNotarize} /></td></tr>
+      <tr><td>US Global Mail</td><td><strong>1 to 3 business days</strong> after you submit <Src href={S.usgm1583Page} /></td><td>Virtual notary session, for a fee, scheduled during account setup <Src href={S.usgm1583Page} /></td></tr>
+      <tr><td>iPostal1</td><td><strong>1 to 3 business days</strong>: reviewed by its 1583 team, then by your mail center <Src href={S.ipFaq1583} /></td><td>Online notary for $25, or sign at your mail center if it offers that <Src href={S.ipFaq1583} /></td></tr>
+      <tr><td>Anytime Mailbox</td><td>—</td><td>Online notary partners that work 24/7 and can notarize the form "within minutes" <Src href={S.atm1583} /></td></tr>
+      <tr><td>Traveling Mailbox</td><td>—</td><td>Fill in the form in your account, then book an appointment with Traveling Mailbox to verify it. No notary needed <Src href={S.tmbKb} /></td></tr>
+      <tr><td>PostScan Mail</td><td>—</td><td>Notarized form and ID copies uploaded through its platform <Src href={S.psmFaq} /></td></tr>
+    </tbody>
+  </table></div>
+  <p class="meta">A dash means the provider doesn't publish a number. Anytime Mailbox says only that review is "usually pretty quick" <Src href={S.atmFaq} />. PostScan Mail says activation is delayed until a corrected form arrives if anything is wrong <Src href={S.psmFaq} />. Times are business days and start once your documents are complete.</p>
+
+  <h2>Can you receive mail before approval?</h2>
+  <p>This is where providers differ, and it matters if you've already given out the address.</p>
+  <ul>
+    <li><strong>The USPS rule:</strong> if a mail center has no Form 1583 on file for you, it must return your mail to the Post Office marked "Undeliverable, Commercial Mail Receiving Agency, No Authorization to Receive Mail for this Addressee" <Src href={S.dmm508} />.</li>
+    <li><strong>iPostal1:</strong> your mail center starts accepting mail once it approves your Form 1583. Before that, mail and packages "are subject to be returned to sender" <Src href={S.ipFaq1583} />.</li>
+    <li><strong>Virtual Post Mail:</strong> says it can receive and store your mail from the moment you sign up and won't return it, but it can't scan or forward anything until your form and IDs are approved <Src href={S.vpmStartTime} /> <Src href={S.vpmProcessMail} label="help" />.</li>
+    <li><strong>Stable:</strong> emails you when your mailbox is "authorized and ready to receive mail" <Src href={S.stable1583} />.</li>
+  </ul>
+  <p>The safe order: get approved first, then hand out the address and file any change of address.</p>
+
+  <h2>What a realistic timeline looks like</h2>
+  <ol>
+    <li><strong>Day 0: sign up.</strong> You get your address and mailbox number right away at most providers, for example Virtual Post Mail <Src href={S.vpmStartTime} /> and iPostal1 <Src href={S.ipFaq1583} />.</li>
+    <li><strong>Day 0: verify.</strong> Filling in Form 1583 takes about 5 minutes, according to US Global Mail <Src href={S.usgm1583Page} />. Online notaries or selfie checks let you finish the same day.</li>
+    <li><strong>Days 1 to 3: approval.</strong> Per the table above.</li>
+    <li><strong>Then: redirect your mail.</strong> Form 1583 doesn't forward anything; you still need to update senders or file a USPS change of address <Src href={S.vpmNoForwarding} /> <Src href={S.usgm1583Page} label="USGM" />. USPS says to allow at least 7 to 10 business days after your request is approved for forwarding to take effect <Src href={S.uspsForward} />.</li>
+  </ol>
+  <p>If you're moving from a home address, that's roughly 2 to 3 weeks before forwarded mail lands in your scans. Senders you update directly can switch as soon as you're approved. More in <a href="/change-address-to-virtual-mailbox/">how to change your address to a virtual mailbox</a>.</p>
+
+  <h2>What slows approval down</h2>
+  <ul>
+    <li><strong>Mismatches and bad scans.</strong> USPS rules require the mail center to deny an application when the form and IDs don't match <Src href={S.dmm508} label="DMM 508" />. See <a href="/form-1583-rejected/">why Form 1583 gets rejected</a> for the fixes.</li>
+    <li><strong>A private mailbox as your ID address.</strong> Stable checks that your secondary ID shows your street address and says it "cannot be a private mailbox" <Src href={S.stable1583} />.</li>
+    <li><strong>Applying from some countries.</strong> Virtual Post Mail may ask for extra documents from applicants in countries it rates high-risk, gives you two weeks to send them, and suspends the account if you don't <Src href={S.vpmHighRisk} />.</li>
+    <li><strong>Adding a business.</strong> The business section of the form has its own required fields and signer rules. See <a href="/form-1583-for-business/">Form 1583 for a business</a>.</li>
+  </ul>
+
+  <h2>Links</h2>
+  <ul>
+    <li><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></li>
+    <li><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /></li>
+    <li><Aff id="travelingmailbox" href="https://travelingmailbox.com/" text="Traveling Mailbox" /></li>
+    <li><Aff id="stable" href="https://www.usestable.com/" text="Stable" /></li>
+    <li><Aff id="ipostal1" href="https://ipostal1.com/" text="iPostal1" /></li>
+  </ul>
+  <p>More: <a href="/usps-form-1583-online-notarization/">Form 1583 online notarization</a> · <a href="/form-1583-rejected/">Form 1583 rejected?</a> · <a href="/virtual-mailbox-pricing-comparison/">all providers compared</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

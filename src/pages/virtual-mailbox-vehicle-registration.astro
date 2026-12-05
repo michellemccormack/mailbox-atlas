@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Can You Register a Car at a Virtual Mailbox Address? Texas and South Dakota Rules';
+const description = 'Texas lets you list a P.O. box as the vehicle owner address only if you also give the vehicle\'s physical location, and registration goes through the county where you live. South Dakota charges a $100 fee to title a vehicle without a South Dakota license or physical address; mail-forwarding addresses don\'t count. Checked Dec 4, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-04"};
+---
+<Base title={title} description={description} updated="2026-12-04" schema={schema}>
+  <h1>Can you register a car at a virtual mailbox address?</h1>
+  <div class="answer"><p><strong>Short answer:</strong> You can usually get vehicle mail at a mailbox, but the state still wants to know where you or the vehicle actually are. In Texas, if the owner address is a P.O. box, the address-change form requires the vehicle's physical location, and registration is filed through the county where you live (or a county willing to accept it). In South Dakota, titling a vehicle without a South Dakota driver's license or ID or a physical South Dakota address adds a $100 fee, and P.O. boxes and mail-forwarding addresses don't count as physical addresses.</p></div>
+  <p class="lede">This page covers Texas and South Dakota only, using what the Texas DMV, Texas statutes and South Dakota Department of Revenue publish, checked December 4, 2026. Other states have their own rules; check your state's motor vehicle agency.</p>
+
+  <h2>Texas vs South Dakota at a glance</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>Texas</th><th>South Dakota</th></tr></thead>
+    <tbody>
+      <tr><td>Where you file</td><td>The county tax assessor-collector where you live, or any county assessor-collector willing to accept the application <Src href={S.txTrans502} label="Transp. Code 502.040" /></td><td>RV title and registration are filed in the county of your residence, through the county treasurer <Src href={S.sdDorRv} /></td></tr>
+      <tr><td>Deadline</td><td>Within 30 days of buying the vehicle or becoming a Texas resident <Src href={S.txTrans502} label="502.040" /></td><td>Within 45 days of the purchase date <Src href={S.sdDorTitle} /></td></tr>
+      <tr><td>Mailbox as the owner address</td><td>If a P.O. box is the owner address, the vehicle's physical location must also be listed <Src href={S.txVtr146} label="VTR-146" /></td><td>Allowed, but without a South Dakota license or ID, a $100 nonresident fee applies; "P.O. boxes and mail forwarding addresses do not count" as a physical address <Src href={S.sdDorTitle} /></td></tr>
+      <tr><td>Where renewal notices go</td><td>You can name a separate renewal recipient address; other owner mail goes to the owner address on record <Src href={S.txDmvFaqs} /></td><td>—</td></tr>
+    </tbody>
+  </table></div>
+  <p class="meta">A dash means the state's page doesn't address it. The Texas form's note names P.O. boxes; it doesn't separately mention private mailboxes, so ask your county tax office how it treats a PMB.</p>
+
+  <h2>Texas: owner address, renewal address and vehicle location</h2>
+  <ul>
+    <li><strong>Three addresses.</strong> Texas Form VTR-146 has an owner address, a vehicle location, and an optional registration renewal mailing address. Its note: "If a P.O. Box is listed as the owner address, the physical location of the vehicle must be listed in the Vehicle Location section" <Src href={S.txVtr146} />.</li>
+    <li><strong>Owner vs renewal recipient.</strong> The owner on record "owns and receives all correspondence." A renewal recipient gets only the renewal notice and sticker <Src href={S.txDmvFaqs} />.</li>
+    <li><strong>Toll notices go to the owner address.</strong> The TxDMV says toll violations and other owner notifications are sent to the owner's address on file, not the renewal recipient <Src href={S.txDmvFaqs} />. If your owner address is your mailbox, those land in your scans.</li>
+    <li><strong>Changing it.</strong> The online change only updates the renewal recipient. To change the owner address, send VTR-146 to your county tax office or mail it to the TxDMV <Src href={S.txDmvFaqs} />.</li>
+    <li><strong>County of residence.</strong> Registration goes through the assessor-collector of the county where you live, or any county assessor-collector willing to accept it <Src href={S.txTrans502} label="502.040" />.</li>
+  </ul>
+
+  <h2>South Dakota: the $100 nonresident fee</h2>
+  <ul>
+    <li><strong>Who pays it.</strong> Anyone titling a motor vehicle, off-road vehicle or snowmobile in South Dakota without a South Dakota driver's license or ID card, or a physical South Dakota address, pays an extra $100 on top of the standard title fee <Src href={S.sdDorTitle} />.</li>
+    <li><strong>Mail-forwarding addresses don't count</strong> as a physical address for this fee <Src href={S.sdDorTitle} />.</li>
+    <li><strong>What avoids it.</strong> A South Dakota driver's license or ID card. Full-time travelers get one with a Residency Affidavit, a one-night stay receipt and proof of their mail-forwarding address; see <a href="/virtual-mailbox-drivers-license/">virtual mailbox on a driver's license</a>.</li>
+    <li><strong>Other fees.</strong> 4% motor vehicle excise tax on the purchase price, a $10 title fee and a $2 technology fee, all listed in the title fee table <Src href={S.sdDorTitle} />.</li>
+    <li><strong>Late filing.</strong> $1 per week past the 45-day grace period, up to $50 <Src href={S.sdDorTitle} />.</li>
+  </ul>
+
+  <h2>Example: titling a $30,000 RV in South Dakota</h2>
+  <p>With a South Dakota driver's license: 4% excise tax ($1,200) + $10 title fee + $2 technology fee = <strong>$1,212</strong> before license-plate fees. With only a mail-forwarding address and no South Dakota license or ID: add the $100 nonresident fee, for <strong>$1,312</strong> <Src href={S.sdDorTitle} />. Annual motorhome license fees come from the state's fee schedule <Src href={S.sdDorRv} />.</p>
+
+  <h2>Before you use a mailbox for vehicle paperwork</h2>
+  <ol>
+    <li><strong>Budget for forwarding.</strong> Titles, plates and stickers arrive by mail, so you'll pay to have them sent on. See <a href="/virtual-mailbox-forwarding-fees/">mail forwarding fees by provider</a>.</li>
+    <li><strong>Match the names.</strong> The name on the title should be a name your mailbox accepts mail for. If a company owns the vehicle, add the business on your Form 1583; see <a href="/form-1583-for-business/">Form 1583 for a business</a>.</li>
+    <li><strong>Keep the address current.</strong> In Texas, change the owner address with VTR-146 if you switch mailboxes, since the online change only covers the renewal recipient <Src href={S.txDmvFaqs} />.</li>
+  </ol>
+
+  <h2>Links</h2>
+  <ul>
+    <li><Aff id="travelingmailbox" href="https://travelingmailbox.com/" text="Traveling Mailbox" /></li>
+    <li><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /></li>
+    <li><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></li>
+  </ul>
+  <p>More: <a href="/virtual-mailbox-drivers-license/">mailbox address on a driver's license</a> · <a href="/virtual-mailbox-voter-registration/">registering to vote with a mailbox address</a> · <a href="/virtual-mailbox-for-rvers/">virtual mailbox for RVers</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
