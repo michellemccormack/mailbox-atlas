@@ -124,6 +124,22 @@ Published pages must not show internal notes: no "unverified" or "affiliate link
 - VPM help 556: EU customs requires HS code + product identifiers on shipments to non-VAT-registered EU recipients from Nov 1, 2026 (VPM's statement).
 - USGM Freemium (free 30-day plan) mentioned in help 11272138 (address change only after 30 days or on a paid plan); useful for queue #69.
 
+## Done (2026-12-04; all five live-verified HTTP 200 on mailboxatlas.com, no banned text)
+- [x] /virtual-mailbox-setup-time/ (queue #56). Approval times: Stable ~1 business day (support 8236356), VPM 1-2 (help 9; receives/stores mail before approval, no processing until activated), USGM 1-3 (usps-form-1583 page), iPostal1 1-3 (FAQ; mail before approval subject to return). Anytime, TMB, PostScan publish no number (dash). DMM 508 (no 1583 on file = return mail; deny on mismatch), usps.com forward (7-10 business days).
+- [x] /virtual-mailbox-voter-registration/ (queue #53; voting only, no jury-mail claims beyond SD affidavit). EAC National Mail Voter Registration Form (Box 2/3/C, FPCA exception), Tex. Elec. Code 15.001/15.051-15.054 (WebFetch; statutes.capitol.texas.gov), SD SOS register-to-vote page (CMRA/mail forwarding = federal voter), SDCL 12-1-4 (amended eff. Jan 1, 2026). Florida DOS voter pages returned 404 (not used).
+- [x] /virtual-mailbox-vehicle-registration/ (queue #67; TX and SD only). Tex. Transp. Code 502.040/502.041 (WebFetch), TxDMV VTR-146 (P.O. box owner address needs vehicle location) + TxDMV FAQs (owner vs renewal recipient, toll notices), SD DOR title/fees page ($100 nonresident fee; P.O. boxes and mail forwarding addresses don't count; 4% excise, $10 title, $2 tech fee, 45 days) + RV page (county of residence). No Florida claims.
+- [x] /virtual-post-mail-trulease/ (queue #46, reframed: TruLease vs mailbox, VPM pages only, no coworking comparison). Pricing table parsed from astro-island JSON (research/2026-12-04/vpm_trulease_table_pairs.txt): Standard $700/mo, $1,800 deposit, CA/FL; Annual $400/mo ($4,800/yr), CA/DE/FL. Overview's "as low as $350" rent not used (conflicts with pricing page). Pricing table's "Custom utility service $100" cell not used (conflicts with the $200 processing fee row).
+- [x] /virtual-mailbox-etsy-ebay-shopify/ (queue #70). Shopify Help (account setup: no PO Box/PMB; Balance/Credit exclude virtual addresses; US requirements; Amex requirements), eBay registering-seller (id=4792), Etsy seller-info and USPS labels articles (help.etsy.com 403 to curl; WebFetch works). eBay return-address help page didn't render (not used).
+- [~] Queue #55 SKIPPED: near-duplicate; refund rules are already tabled on /virtual-mailbox-annual-vs-monthly/ and listed on /cancel-virtual-mailbox/.
+- [~] Queue #68 DEFERRED: USGM pricing lists "Auto scan, auto-ship" but which plans include it isn't in static text; VPM help has no auto-scan article. Needs plan-level sources.
+- Also: homepage cards for all five; More links from RVers, driver's license, VPM pricing, bank, Stripe/Amazon, Form 1583 rejected and change-of-address pages.
+
+## Data notes (2026-12-04)
+- Deploy: push to main via GitHub MCP push_files (batches of 4); .github/workflows/pages.yml builds and force-pushes dist to gh-pages with CNAME mailboxatlas.com.
+- statutes.capitol.texas.gov works through WebFetch (curl times out). sdlegislature.gov/api/Statutes/<n>.html returns statute text to curl.
+- VPM help article 9: approval "typically within 1-2 business days"; open-and-scan requests "typically processed within 6 business hours" (help 83).
+- Stable 1583 article: secondary ID address "cannot be a private mailbox".
+
 ## Next (ranked)
 1. ~~iPostal1 vs Anytime Mailbox~~ DONE 2026-11-20 (both from $9.99; location-set pricing)
 2. ~~iPostal1 pricing explained~~ DONE 2026-11-20: what the $9.99 plan includes, by location
@@ -170,17 +186,17 @@ Published pages must not show internal notes: no "unverified" or "affiliate link
 43. ~~Texas and Florida driver's license rules for PMB addresses~~ MERGED 2026-11-27 into /virtual-mailbox-drivers-license/
 44. ~~LegalZoom Virtual Mail vs Stable registered agent + mailbox bundles~~ SKIPPED 2026-11-27 (near-duplicate of /virtual-mailbox-for-llc/; LegalZoom RA price still not on its own page)
 45. ~~iPostal1 registered agent vs Stable vs VPM~~ SKIPPED 2026-11-27 (near-duplicate of /virtual-mailbox-for-llc/ table and "one bill" section)
-46. TruLease vs a coworking membership for a business bank address: what VPM's lease includes (VPM pages only; no bank-outcome claims)
+46. ~~TruLease vs a coworking membership for a business bank address~~ DONE 2026-12-04 (/virtual-post-mail-trulease/, VPM pages only)
 47. Virtual mailbox for receiving debit and credit cards: forwarding and pickup rules by provider
 48. ~~Mail storage after cancellation~~ DONE 2026-11-25 (merged into /cancel-virtual-mailbox/): what each provider does for 6 months (CMRA rule, provider FAQs)
 49. ~~Virtual mailbox with in-person pickup~~ DONE 2026-11-25 (/virtual-mailbox-in-person-pickup/): which providers allow it, pickup fees, and ID rules (provider pages only)
 50. ~~Extra recipients and business names on a virtual mailbox~~ SKIPPED 2026-11-25 (covered by /form-1583-for-business/): included names and per-name fees by provider (each name needs its own Form 1583)
 51. ~~Can I use a virtual mailbox for a Google Business Profile?~~ DONE 2026-11-27 (/virtual-mailbox-google-business-profile/)
 52. ~~Receiving Amazon, UPS and FedEx packages at a virtual mailbox~~ DONE 2026-11-27 (/virtual-mailbox-packages/)
-53. Can I register to vote or get jury mail at a virtual mailbox address? (official state election office pages only; pick states with clear published rules)
+53. ~~Can I register to vote or get jury mail at a virtual mailbox address?~~ DONE 2026-12-04 (/virtual-mailbox-voter-registration/; federal form, TX, SD)
 54. ~~Monthly vs annual billing~~ DONE 2026-11-27 (/virtual-mailbox-annual-vs-monthly/)
-55. Refund windows and money-back guarantees by provider (30-day rules, "if unused" conditions, annual-plan refunds). Note: /cancel-virtual-mailbox/ already has a short refund list for 6 providers; build only if it adds real depth (trials, prorating, add-on refunds)
-56. How long Form 1583 approval takes at each provider (provider help pages; USPS CMRA database rules)
+55. ~~Refund windows and money-back guarantees by provider~~ SKIPPED 2026-12-04 (near-duplicate of /virtual-mailbox-annual-vs-monthly/ refund table and /cancel-virtual-mailbox/ refund list)
+56. ~~How long Form 1583 approval takes at each provider~~ DONE 2026-12-04 (/virtual-mailbox-setup-time/)
 57. ~~Shopping U.S. stores from abroad: international package forwarding fees and consolidation by provider (USGM, iPostal1, TMB, Stable)~~ DONE 2026-11-28 (/shop-us-stores-from-abroad/)
 58. Virtual mailbox for a trust or estate: Form 1583 for trust names and what providers require (PS 1583, USGM trust-name rules)
 59. Using a virtual mailbox address on a DBA / assumed-name filing (official state or county DBA filing instructions; pick 3 states with clear published address rules)
@@ -191,7 +207,14 @@ Published pages must not show internal notes: no "unverified" or "affiliate link
 64. ~~What happens if your virtual mailbox location closes or you switch locations (USGM change-address article, VPM changing-locations article 196, DMM 508.1.8 termination rules)~~ DONE 2026-11-28 (/switch-virtual-mailbox-location/)
 65. ~~Mail shredding fees and policies by provider (TMB free shredding, iPostal1 shred orders, PostScan $1/item, PhysicalAddress free shredding)~~ DONE 2026-11-28 (/virtual-mailbox-mail-shredding/)
 66. Virtual mailbox plans with a phone number or fax: what iPostal1's phone/fax plans add and cost vs mailbox-only plans (provider pages only)
-67. Can you register a car (vehicle registration and title) at a virtual mailbox address? (official DMV pages only: TX, FL, SD; no other states)
-68. Auto open-and-scan settings: which providers open every letter automatically vs only on request, and how to turn it off (TMB, Stable, USGM, VPM provider pages)
+67. ~~Can you register a car at a virtual mailbox address?~~ DONE 2026-12-04 (/virtual-mailbox-vehicle-registration/; TX and SD only, FL not covered)
+68. Auto open-and-scan settings: which providers open every letter automatically vs only on request, and how to turn it off (TMB, Stable, USGM, VPM provider pages) (DEFERRED 2026-12-04: need plan-level auto-scan sources; USGM pricing table columns not in static text)
 69. Virtual mailbox free trials and money-back windows at signup (USGM Freemium 30-day plan, provider pages only; do not duplicate the refund list on /cancel-virtual-mailbox/)
-70. Using a virtual mailbox as the return or business address for Etsy, eBay or Shopify sellers (each platform's own help pages only)
+70. ~~Using a virtual mailbox as the return or business address for Etsy, eBay or Shopify sellers~~ DONE 2026-12-04 (/virtual-mailbox-etsy-ebay-shopify/)
+71. W-9 and 1099 address: can a freelancer put a virtual mailbox on Form W-9, and where 1099s get mailed (IRS W-9 instructions, IRS 1099 pages only)
+72. Receiving IRS refund checks and IRS notices at a virtual mailbox (IRS address-change and refund pages; Treasury check rules; provider check-handling pages)
+73. Social Security and Medicare mail at a virtual mailbox: SSA mailing vs residential address rules (ssa.gov pages only)
+74. USCIS mail at a virtual mailbox: AR-11 change of address, mailing vs physical address on USCIS forms ("in care of") (uscis.gov pages only)
+75. USPS Hold Mail vs a virtual mailbox for a 1-to-4-week trip (usps.com Hold Mail page: 3-30 days; provider plan prices; distinct from the skipped PFS item #42)
+76. Receiving prescription medication at a virtual mailbox (USPS Publication 52 rules on mailing medications; provider pages on medication, perishables and temperature-sensitive packages)
+77. Keeping a U.S. mailing address while studying abroad: FAFSA/student aid and U.S. bank mail (studentaid.gov address guidance; provider international-forwarding pages)
