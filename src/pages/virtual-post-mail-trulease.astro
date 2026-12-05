@@ -1,0 +1,81 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Virtual Post Mail TruLease: What a Leased Office Address Costs and Includes';
+const description = 'TruLease is Virtual Post Mail\'s real office lease for businesses that need a non-mailbox address: $700/mo with a $1,800 deposit, or $400/mo paid yearly ($4,800). What you get, the requirements, setup time, and what it can\'t be used for. Checked Dec 4, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-04"};
+---
+<Base title={title} description={description} updated="2026-12-04" schema={schema}>
+  <h1>Virtual Post Mail TruLease: a leased office address instead of a mailbox</h1>
+  <div class="answer"><p><strong>Short answer:</strong> TruLease is a one-year lease on a small office suite, sold by Virtual Post Mail (VPM) for businesses whose bank, Amazon store or payment processor won't take a virtual mailbox address. It costs <strong>$700 a month</strong> (TruLease Standard, $1,800 security deposit, proof of funds required) or <strong>$400 a month billed as $4,800 a year</strong> (TruLease Annual, no deposit). A VPM mailbox, mail pickup from the office, phone and site-visit verification, and a lessor's utility bill are included. It's for registered businesses only, and VPM doesn't guarantee any particular vendor will accept it.</p></div>
+  <p class="lede">A virtual mailbox is a CMRA address, and some vendors screen those out. VPM's own pricing page says its mailbox address "is not a physical address" and points customers who need one to TruLease <Src href={S.vpmPricing} />. Here's what TruLease includes, from VPM's TruLease overview, pricing and FAQ pages, checked December 4, 2026.</p>
+
+  <h2>TruLease Standard vs TruLease Annual</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>TruLease Standard</th><th>TruLease Annual</th></tr></thead>
+    <tbody>
+      <tr><td>Rent</td><td><strong>$700/mo</strong>, billed monthly, 1-year contract</td><td><strong>$400/mo</strong>, $4,800 billed annually, 1-year contract</td></tr>
+      <tr><td>Security deposit</td><td>$1,800, returned when the lease ends</td><td>$0</td></tr>
+      <tr><td>Proof of funds</td><td>Required (12 months' rent)</td><td>None</td></tr>
+      <tr><td>Office locations</td><td>California, Florida</td><td>California, Delaware, Florida</td></tr>
+      <tr><td>Tenants on the lease</td><td>1</td><td>Up to 3 ($100 per extra tenant per month)</td></tr>
+      <tr><td>Custom utility bill setup (VPM fee)</td><td>$200</td><td>$0 (covered by a $200 annual credit)</td></tr>
+      <tr><td>Mail content scans included</td><td>100 per month</td><td>1,200 per year</td></tr>
+      <tr><td>Users</td><td>1</td><td>2</td></tr>
+      <tr><td>Office photos / video tour</td><td>$100 / $150</td><td>$100 / $150</td></tr>
+    </tbody>
+  </table></div>
+  <p class="meta">All figures from VPM's TruLease pricing page <Src href={S.vpmTruLease} />. Both plans list a 30-day money-back guarantee with cancellation conditions, weekly mail pickup, unlimited phone and in-person verification, and a free lessor's utility bill on request <Src href={S.vpmTruLease} />.</p>
+
+  <h2>First-year cost</h2>
+  <ul>
+    <li><strong>TruLease Standard:</strong> 12 × $700 = $8,400 in rent, plus the $1,800 security deposit, which VPM returns when the lease ends <Src href={S.vpmTruLease} />.</li>
+    <li><strong>TruLease Annual:</strong> $4,800 for the year, no deposit <Src href={S.vpmTruLease} />.</li>
+    <li><strong>Optional business-name utility bill:</strong> the utility company's own installation fee (VPM says to budget about $100 to $130) and monthly service (about $30 to $85 for a landline, $80 to $110 for internet), paid directly to the provider <Src href={S.vpmTruLeaseFaq} />.</li>
+  </ul>
+  <p>For comparison, VPM's regular mailbox plans run $20 to $90 a month. See <a href="/virtual-post-mail-pricing/">Virtual Post Mail pricing</a>.</p>
+
+  <h2>What you get</h2>
+  <ul>
+    <li><strong>A real office suite with its own suite number.</strong> VPM says TruLease offices are not registered agent offices, mailbox (CMRA) addresses, virtual offices or coworking centers <Src href={S.vpmTruLeaseOverview} />, and that USPS doesn't classify the address as a CMRA <Src href={S.vpmTruLeaseFaq} />. You can't pick the suite number <Src href={S.vpmTruLeaseFaq} />.</li>
+    <li><strong>A lease in your business's name.</strong> A standard one-year commercial lease; notarized copies on request <Src href={S.vpmTruLeaseOverview} />.</li>
+    <li><strong>A mailbox address too.</strong> TruLease bundles a VPM mailbox, so you don't need a separate mailbox plan <Src href={S.vpmTruLeaseFaq} />.</li>
+    <li><strong>Mail from the office.</strong> Picked up weekly and taken to a VPM processing center to be scanned; VPM says it can take about a week to appear online <Src href={S.vpmTruLeaseFaq} />.</li>
+    <li><strong>Verification support.</strong> Property owners and managers can confirm the lease by phone or with an on-site inspection if a bank or agency asks <Src href={S.vpmTruLeaseOverview} />.</li>
+    <li><strong>Utility bills.</strong> A free bill in the landlord's name, which VPM notes "generally won't work to satisfy bank requirements", or an optional bill in your company's name from a landline or internet service you set up <Src href={S.vpmTruLeaseOverview} />.</li>
+  </ul>
+
+  <h2>Requirements</h2>
+  <ol>
+    <li>A U.S.-registered company: VPM says TruLease isn't for personal use <Src href={S.vpmTruLeaseNoCompany} />.</li>
+    <li>Incorporation documents or LLC Articles of Organization, and a business EIN <Src href={S.vpmTruLeaseOverview} />.</li>
+    <li>A document showing the signer is an authorized officer or manager <Src href={S.vpmTruLeaseOverview} />.</li>
+    <li>A notarized USPS Form 1583 with two IDs, one with a photo <Src href={S.vpmTruLeaseOverview} />.</li>
+    <li>For Standard only, proof of funds: for example a bank statement from the past 2 months showing a $12,000 average daily balance, or 2 months of income proof showing at least $3,000 a month in sales <Src href={S.vpmTruLeaseFaq} />. Citizens of some countries can only choose the Annual plan <Src href={S.vpmTruLeaseFaq} />.</li>
+  </ol>
+  <p>No company yet? VPM suggests either signing up for TruLease Annual and using the assigned office address to form the company, or starting with a regular mailbox and upgrading once you have an EIN <Src href={S.vpmTruLeaseNoCompany} />.</p>
+
+  <h2>How long setup takes</h2>
+  <ul>
+    <li><strong>Lease signing:</strong> about 1 to 3 business days <Src href={S.vpmTruLeaseFaq} />. You see the lease only after you sign up and send documents; if you don't go ahead within 30 days, VPM says it will cancel and refund the initial sign-up fee <Src href={S.vpmTruLeaseFaq} />.</li>
+    <li><strong>Landlord's utility bill:</strong> the same or the next business day after the lease is signed <Src href={S.vpmTruLeaseFaq} />.</li>
+    <li><strong>Utility bill in your company's name:</strong> about 1 to 2 weeks <Src href={S.vpmTruLeaseFaq} />.</li>
+  </ul>
+
+  <h2>What TruLease isn't for</h2>
+  <ul>
+    <li><strong>Personal bank accounts:</strong> not supported; VPM points to its residential product, TruResidence <Src href={S.vpmTruLease} />.</li>
+    <li><strong>Google Business Profile:</strong> VPM says neither the office nor the mailbox address can be used, because the office doesn't serve walk-in customers <Src href={S.vpmTruLeaseFaq} />. More in <a href="/virtual-mailbox-google-business-profile/">virtual mailbox for a Google Business Profile</a>.</li>
+    <li><strong>Driver's licenses:</strong> not possible with TruLease, VPM says, because states require a residential address <Src href={S.vpmTruLeaseFaq} />.</li>
+    <li><strong>Phone or fax:</strong> not included <Src href={S.vpmTruLeaseFaq} />.</li>
+    <li><strong>Guaranteed approvals:</strong> VPM says TruLease "does NOT guarantee outcomes" with any vendor <Src href={S.vpmTruLease} />, and that fintechs may want more than a lease, such as a utility bill showing you use the office <Src href={S.vpmTruLeaseFaq} />.</li>
+  </ul>
+
+  <h2>Links</h2>
+  <ul>
+    <li><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail (TruLease)" /></li>
+  </ul>
+  <p>More: <a href="/virtual-mailbox-for-bank-account/">virtual mailbox for a bank account</a> · <a href="/virtual-mailbox-address-stripe-amazon/">Stripe and Amazon verification</a> · <a href="/virtual-office-vs-virtual-mailbox/">virtual office vs virtual mailbox</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
