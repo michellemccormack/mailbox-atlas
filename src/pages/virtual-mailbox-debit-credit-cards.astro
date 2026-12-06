@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Getting a New Debit or Credit Card at a Virtual Mailbox: Scanning, Card Details and Forwarding';
+const description = 'Stable won\'t scan credit, debit or prepaid cards; Virtual Post Mail won\'t scan the back of a card but emails the details on request (1 free per billing cycle, then $3.50); US Global Mail scans a card on request and deletes the scan if you ask. Provider rules checked Dec 5, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-05"};
+---
+<Base title={title} description={description} updated="2026-12-05" schema={schema}>
+  <h1>New debit and credit cards at a virtual mailbox</h1>
+  <div class="answer"><p><strong>Short answer:</strong> A card can be mailed to your virtual mailbox if your bank or card issuer accepts the address. What happens next depends on the provider. Stable won't scan credit, debit or prepaid cards and suggests shipping them to yourself <Src href={S.stableScanNotice} />. Virtual Post Mail won't scan the back of a card, but emails those details separately on request, free once per billing cycle and $3.50 per envelope after that <Src href={S.vpmBackOfCard} /> <Src href={S.vpmCustomPricing} label="fees" />. US Global Mail will scan a card if you ask and can delete the scan afterward <Src href={S.usgmCardScan} />. To actually use a chip card in person, you still need it forwarded or picked up.</p></div>
+  <p class="lede">Replacement cards are one of the most common surprises for people who move their mail to a virtual mailbox. Here's what each provider says it does with cards, from its own help pages, checked December 5, 2026.</p>
+
+  <h2>Card handling by provider</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Provider</th><th>Scans a card?</th><th>Getting the card number and code</th></tr></thead>
+    <tbody>
+      <tr><td>Stable</td><td><strong>No.</strong> Credit, debit and prepaid cards "can't be scanned for security reasons" <Src href={S.stableScanNotice} /></td><td>Ship the mail to yourself <Src href={S.stableScanNotice} /></td></tr>
+      <tr><td>Virtual Post Mail</td><td><strong>Not the back.</strong> Its security policy forbids scanning the back of debit and credit cards <Src href={S.vpmBackOfCard} /></td><td>Email support with the item number; the details are emailed separately. 1 free retrieval per billing cycle (1 per month on annual plans), then $3.50 per envelope <Src href={S.vpmCustomPricing} /></td></tr>
+      <tr><td>US Global Mail</td><td><strong>Yes, on request.</strong> Scanned on access-controlled equipment and encrypted during upload <Src href={S.usgmCardScan} /></td><td>From the scan. It recommends asking for the scan to be deleted after use <Src href={S.usgmCardScan} /> <Src href={S.usgmFinData} label="security" /></td></tr>
+      <tr><td>iPostal1</td><td><strong>Up to the mail center.</strong> Its terms say a mail center "may refuse to scan the PIN document (for example, a bank card, rear view of a credit card)" at its discretion <Src href={S.ipTos} label="terms" /></td><td>—</td></tr>
+      <tr><td>Traveling Mailbox</td><td>—</td><td>—</td></tr>
+    </tbody>
+  </table></div>
+  <p class="meta">A dash means the provider's pages don't say. The iPostal1 terms linked are the version dated May 5, 2024. Traveling Mailbox's card article covers address acceptance and shipping, not scanning <Src href={S.tmbCardMail} />.</p>
+
+  <h2>Before you send a card to a mailbox</h2>
+  <ol>
+    <li><strong>Ask the issuer.</strong> Traveling Mailbox's own guidance: confirm the issuer accepts the address for that delivery, because "the issuer may require a separate residential or physical address for verification" <Src href={S.tmbCardMail} />. More on why in <a href="/virtual-mailbox-for-bank-account/">virtual mailboxes and bank accounts</a>.</li>
+    <li><strong>Use the full address and mailbox number,</strong> and make sure the name on the card is an authorized recipient on your mailbox <Src href={S.tmbCardMail} />. Mail for a name that isn't on a Form 1583 gets returned <Src href={S.dmm508} label="DMM 508" />.</li>
+    <li><strong>Overseas?</strong> Check the destination country's shipping restrictions before the card is mailed, says Traveling Mailbox, which can't guarantee a destination country will clear a card shipment <Src href={S.tmbCardMail} />.</li>
+  </ol>
+
+  <h2>Getting the physical card to you</h2>
+  <p>A card has to be forwarded or picked up. Forwarding costs postage plus any handling fee the provider charges. For example, Traveling Mailbox charges postage plus $2 per shipment, not per piece <Src href={S.tmb} />. Compare all providers on <a href="/virtual-mailbox-forwarding-fees/">forwarding fees</a>, or see which ones allow <a href="/virtual-mailbox-in-person-pickup/">in-person pickup</a>. If you're abroad, <a href="/shop-us-stores-from-abroad/">international shipping</a> covers customs and insurance.</p>
+
+  <h2>Gift cards</h2>
+  <p>Virtual Post Mail lists a separate gift card code retrieval fee: $3.50 per item retrieval plus $1.50 per gift card processed <Src href={S.vpmCustomPricing} />.</p>
+
+  <h2>Links</h2>
+  <ul>
+    <li><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /></li>
+    <li><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></li>
+    <li><Aff id="travelingmailbox" href="https://travelingmailbox.com/" text="Traveling Mailbox" /></li>
+    <li><Aff id="stable" href="https://www.usestable.com/" text="Stable" /></li>
+    <li><Aff id="ipostal1" href="https://ipostal1.com/" text="iPostal1" /></li>
+  </ul>
+  <p>More: <a href="/virtual-mailbox-security-privacy/">who opens your mail</a> · <a href="/virtual-mailbox-check-deposit-fees/">check deposit fees</a> · <a href="/virtual-mailbox-pricing-comparison/">all providers compared</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
