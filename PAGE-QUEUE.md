@@ -140,6 +140,24 @@ Published pages must not show internal notes: no "unverified" or "affiliate link
 - VPM help article 9: approval "typically within 1-2 business days"; open-and-scan requests "typically processed within 6 business hours" (help 83).
 - Stable 1583 article: secondary ID address "cannot be a private mailbox".
 
+## Done (2026-12-05)
+- [x] /virtual-mailbox-debit-credit-cards/ (queue #47). Stable scan-notice article (no card scans), VPM help 34 (no back-of-card scans) + 284 ($3.50/envelope after 1 free per billing cycle; gift cards $3.50 + $1.50), USGM 11272100 + 11022401 (scans on request, delete after), iPostal1 terms dated 2024-05-05 (mail center may refuse PIN documents), TMB KB card-mail + banking articles, TMB pricing ($2/shipment). TMB scan policy not published (dash).
+- [x] /virtual-mailbox-military-pcs/ (queue #63). USPS FAQ 000007129 (online-only COA for APO/FPO/DPO, .gov/.mil/.edu email, free forwarding on official orders incl. household, 60-day limit), usps.com APO/FPO/DPO page (domestic prices, addressing, DPO 27x14x14), TMB military KB (10% monthly only, video verification) + pricing, USGM 11022357 (forwards to APO), PS 1583 (Uniformed Service ID), USGM 11272074. VPM APO handling not stated in its help (not used).
+- [x] /virtual-mailbox-address-w9-1099/ (queue #71). Form W-9 Rev. March 2024 (line 5/6 text, "NEW", "Do not send to the IRS"; no mention of P.O. box/mailbox), Instructions for the Requester (same address on 1099; update on "NEW"), IRS General Instructions for Certain Information Returns (Jan 31 payee statements; electronic statements need affirmative consent), Form 8822/8822-B pages.
+- [x] /virtual-mailbox-uscis-address/ (queue #74). uscis.gov/addresschange (10-day rule, USPS won't forward USCIS mail, receipt numbers), uscis.gov/ar-11 + AR-11 PDF ed. 11/02/22 (physical address "No PO Boxes", mailing address optional, Immigration Court separate), I-765 instructions ("valid U.S. residence, APO, or commercial address", In Care Of), USCIS secure-document delivery page (Priority Mail, reissue needs new form). No legal advice given; no claims about other forms.
+- [x] /usps-hold-mail-vs-virtual-mailbox/ (queue #75). DMM 508.11 (free, 3-30 days, 2 a.m. CT, pickup within 10 days or returned/destroyed, COA cancels hold), usps.com Hold Mail page (30 days in advance, Informed Delivery verification), usps.com forward ($1.25, temp 15 days-1 yr, 7-10 business days), plan prices: iPostal1 $9.99, TMB $15, VPM $20, USGM Occasional $25 ($21 annual).
+- [~] Queue #58 (trust/estate) SKIPPED: near-duplicate of /form-1583-for-business/ (same PS 1583 business section and signer rules). Only new fact found: USGM says each company or trust name needs its own signed Form 1583 under the account holder's IDs (support 15460453) and a business address (16516584); fold into the business page if useful.
+- [~] Queue #59 (DBA) passed over tonight: needs official DBA filing instructions from 3 states with explicit address rules; not researched. Still queued.
+- [~] Queue #60 (landlords) passed over tonight: check handling is already on /virtual-mailbox-check-deposit-fees/; needs a distinct official source (e.g. state landlord-notice address rules) to avoid a near-duplicate. Still queued.
+- Also: homepage cards for all five; More links from bank, change-of-address, Form 1583 business, RVers, from-abroad, forwarding fees, security and passport pages.
+
+## Data notes (2026-12-05)
+- VPM lowest plan is now $20/mo on the pricing page ($20/$35/$60/$90).
+- USGM pricing static text: Occasional $25/mo or $21/mo annual; Scale $65/$49; Teams $129/$99; extra open-and-scan $3; extra recipients $5; 30-day money-back guarantee mentioned in FAQ (useful for #69).
+- irs.gov/pub/irs-pdf/i1099gi.pdf 404s; use the HTML instructions at irs.gov/instructions/i1099gi (2025 edition as of today).
+- faq.usps.com Hold Mail "The Basics" article 404s; DMM 508.11 has the full Hold Mail rules.
+- Deploy: box git has no push credentials; push via GitHub MCP; workflow builds gh-pages.
+
 ## Next (ranked)
 1. ~~iPostal1 vs Anytime Mailbox~~ DONE 2026-11-20 (both from $9.99; location-set pricing)
 2. ~~iPostal1 pricing explained~~ DONE 2026-11-20: what the $9.99 plan includes, by location
@@ -187,7 +205,7 @@ Published pages must not show internal notes: no "unverified" or "affiliate link
 44. ~~LegalZoom Virtual Mail vs Stable registered agent + mailbox bundles~~ SKIPPED 2026-11-27 (near-duplicate of /virtual-mailbox-for-llc/; LegalZoom RA price still not on its own page)
 45. ~~iPostal1 registered agent vs Stable vs VPM~~ SKIPPED 2026-11-27 (near-duplicate of /virtual-mailbox-for-llc/ table and "one bill" section)
 46. ~~TruLease vs a coworking membership for a business bank address~~ DONE 2026-12-04 (/virtual-post-mail-trulease/, VPM pages only)
-47. Virtual mailbox for receiving debit and credit cards: forwarding and pickup rules by provider
+47. ~~Virtual mailbox for receiving debit and credit cards~~ DONE 2026-12-05 (/virtual-mailbox-debit-credit-cards/)
 48. ~~Mail storage after cancellation~~ DONE 2026-11-25 (merged into /cancel-virtual-mailbox/): what each provider does for 6 months (CMRA rule, provider FAQs)
 49. ~~Virtual mailbox with in-person pickup~~ DONE 2026-11-25 (/virtual-mailbox-in-person-pickup/): which providers allow it, pickup fees, and ID rules (provider pages only)
 50. ~~Extra recipients and business names on a virtual mailbox~~ SKIPPED 2026-11-25 (covered by /form-1583-for-business/): included names and per-name fees by provider (each name needs its own Form 1583)
@@ -198,12 +216,12 @@ Published pages must not show internal notes: no "unverified" or "affiliate link
 55. ~~Refund windows and money-back guarantees by provider~~ SKIPPED 2026-12-04 (near-duplicate of /virtual-mailbox-annual-vs-monthly/ refund table and /cancel-virtual-mailbox/ refund list)
 56. ~~How long Form 1583 approval takes at each provider~~ DONE 2026-12-04 (/virtual-mailbox-setup-time/)
 57. ~~Shopping U.S. stores from abroad: international package forwarding fees and consolidation by provider (USGM, iPostal1, TMB, Stable)~~ DONE 2026-11-28 (/shop-us-stores-from-abroad/)
-58. Virtual mailbox for a trust or estate: Form 1583 for trust names and what providers require (PS 1583, USGM trust-name rules)
-59. Using a virtual mailbox address on a DBA / assumed-name filing (official state or county DBA filing instructions; pick 3 states with clear published address rules)
-60. Virtual mailbox for landlords and property managers: receiving rent checks and tenant notices (USGM property-management page, check-deposit rules by provider)
+58. ~~Virtual mailbox for a trust or estate: Form 1583 for trust names and what providers require (PS 1583, USGM trust-name rules)~~ SKIPPED 2026-12-05 (near-duplicate of /form-1583-for-business/; USGM trust-name facts noted in Done 2026-12-05)
+59. Using a virtual mailbox address on a DBA / assumed-name filing (official state or county DBA filing instructions; pick 3 states with clear published address rules) (PASSED OVER 2026-12-05: needs 3 states' official DBA filing address rules)
+60. Virtual mailbox for landlords and property managers: receiving rent checks and tenant notices (USGM property-management page, check-deposit rules by provider) (PASSED OVER 2026-12-05: overlaps check-deposit page; needs a distinct official source)
 61. ~~Who opens your mail? Mail-scanning security and privacy by provider (USGM SOC 2/compliance page, VPM security, PostScan security, TMB security pages only)~~ DONE 2026-11-28 (/virtual-mailbox-security-privacy/)
 62. ~~Can I use a virtual mailbox as the mailing address on a U.S. passport application or renewal? (travel.state.gov DS-11/DS-82 instructions only)~~ DONE 2026-11-28 (/virtual-mailbox-passport-application/)
-63. Virtual mailbox for military families and PCS moves (TMB military discount, provider pages; USPS military mail pages)
+63. ~~Virtual mailbox for military families and PCS moves (TMB military discount, provider pages; USPS military mail pages)~~ DONE 2026-12-05 (/virtual-mailbox-military-pcs/)
 64. ~~What happens if your virtual mailbox location closes or you switch locations (USGM change-address article, VPM changing-locations article 196, DMM 508.1.8 termination rules)~~ DONE 2026-11-28 (/switch-virtual-mailbox-location/)
 65. ~~Mail shredding fees and policies by provider (TMB free shredding, iPostal1 shred orders, PostScan $1/item, PhysicalAddress free shredding)~~ DONE 2026-11-28 (/virtual-mailbox-mail-shredding/)
 66. Virtual mailbox plans with a phone number or fax: what iPostal1's phone/fax plans add and cost vs mailbox-only plans (provider pages only)
@@ -211,10 +229,17 @@ Published pages must not show internal notes: no "unverified" or "affiliate link
 68. Auto open-and-scan settings: which providers open every letter automatically vs only on request, and how to turn it off (TMB, Stable, USGM, VPM provider pages) (DEFERRED 2026-12-04: need plan-level auto-scan sources; USGM pricing table columns not in static text)
 69. Virtual mailbox free trials and money-back windows at signup (USGM Freemium 30-day plan, provider pages only; do not duplicate the refund list on /cancel-virtual-mailbox/)
 70. ~~Using a virtual mailbox as the return or business address for Etsy, eBay or Shopify sellers~~ DONE 2026-12-04 (/virtual-mailbox-etsy-ebay-shopify/)
-71. W-9 and 1099 address: can a freelancer put a virtual mailbox on Form W-9, and where 1099s get mailed (IRS W-9 instructions, IRS 1099 pages only)
+71. ~~W-9 and 1099 address: can a freelancer put a virtual mailbox on Form W-9, and where 1099s get mailed (IRS W-9 instructions, IRS 1099 pages only)~~ DONE 2026-12-05 (/virtual-mailbox-address-w9-1099/)
 72. Receiving IRS refund checks and IRS notices at a virtual mailbox (IRS address-change and refund pages; Treasury check rules; provider check-handling pages)
 73. Social Security and Medicare mail at a virtual mailbox: SSA mailing vs residential address rules (ssa.gov pages only)
-74. USCIS mail at a virtual mailbox: AR-11 change of address, mailing vs physical address on USCIS forms ("in care of") (uscis.gov pages only)
-75. USPS Hold Mail vs a virtual mailbox for a 1-to-4-week trip (usps.com Hold Mail page: 3-30 days; provider plan prices; distinct from the skipped PFS item #42)
+74. ~~USCIS mail at a virtual mailbox: AR-11 change of address, mailing vs physical address on USCIS forms ("in care of") (uscis.gov pages only)~~ DONE 2026-12-05 (/virtual-mailbox-uscis-address/)
+75. ~~USPS Hold Mail vs a virtual mailbox for a 1-to-4-week trip (usps.com Hold Mail page: 3-30 days; provider plan prices; distinct from the skipped PFS item #42)~~ DONE 2026-12-05 (/usps-hold-mail-vs-virtual-mailbox/)
 76. Receiving prescription medication at a virtual mailbox (USPS Publication 52 rules on mailing medications; provider pages on medication, perishables and temperature-sensitive packages)
 77. Keeping a U.S. mailing address while studying abroad: FAFSA/student aid and U.S. bank mail (studentaid.gov address guidance; provider international-forwarding pages)
+78. Informed Delivery vs a virtual mailbox: what USPS's free daily scans show (outside of letters only) and what a mailbox adds (usps.com Informed Delivery pages; provider scan features)
+79. Absentee and mail-in ballots at a virtual mailbox: scanning bans (Stable scan-notice article says ballots stay sealed) and state election-office rules on where ballots can be mailed (official state pages only; distinct from /virtual-mailbox-voter-registration/)
+80. Handling a deceased relative's mail with a virtual mailbox: USPS "Mail for the Deceased" rules and what providers require to add or remove a recipient (usps.com, provider recipient articles)
+81. Certified mail and signature-required letters at a virtual mailbox: who signs, and fees by provider (USPS Certified Mail page; provider help pages)
+82. Postage-due and short-paid mail at a virtual mailbox: provider handling fees (VPM $5 + postage + 5%, others from their own pages)
+83. Returning packages from a virtual mailbox: return-label and handling fees by provider (VPM $5 first 2 / $10 after per billing cycle; USGM, TMB, iPostal1 pages)
+84. Jury summons and court mail at a virtual mailbox: what state court jury pages say about mailing vs residence addresses (official court pages only; pick states with explicit rules)
