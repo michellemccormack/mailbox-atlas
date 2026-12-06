@@ -158,6 +158,15 @@ Published pages must not show internal notes: no "unverified" or "affiliate link
 - faq.usps.com Hold Mail "The Basics" article 404s; DMM 508.11 has the full Hold Mail rules.
 - Deploy: box git has no push credentials; push via GitHub MCP; workflow builds gh-pages.
 
+## Do next first (added 2026-12-05 from Search Console, last 28 days)
+
+Do these before the remaining open numbered items.
+
+- Update /virtual-mailbox-for-llc/ to include Opus Virtual Offices (tracking href already in Aff.astro) and the other approved affiliates, wherever a virtual office or mailbox is a fit for an LLC mailing address. Not a new page; the LLC guide already exists (item 4).
+- Cape Cod / Massachusetts region page: cheapest and available virtual mailbox addresses on Cape Cod and nearby MA towns, from provider location pages. Distinct from the statewide Anytime Mailbox listing at /virtual-mailbox-addresses/massachusetts/. (GSC: "virtual mailboxes cape cod" 40 impressions)
+
+Skipped as duplicates: /virtual-mailbox-for-llc/ is already live; Massachusetts, Minnesota, Idaho and Wyoming already have /virtual-mailbox-addresses/{state}/ pages (Wyoming is also in /cheapest-virtual-mailbox-by-state/; item 19 merged DE/WY there; item 20 says do not build separate state pages).
+
 ## Next (ranked)
 1. ~~iPostal1 vs Anytime Mailbox~~ DONE 2026-11-20 (both from $9.99; location-set pricing)
 2. ~~iPostal1 pricing explained~~ DONE 2026-11-20: what the $9.99 plan includes, by location
