@@ -1,0 +1,51 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Can I Put a Virtual Mailbox Address on Form W-9? Where Your 1099s Get Mailed';
+const description = 'Form W-9 line 5 is "where the requester of this Form W-9 will mail your information returns," so the address you enter there is where your 1099s go. The IRS W-9 texts don\'t mention P.O. boxes or private mailboxes either way. What the form and IRS instructions say, checked Dec 5, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-05"};
+---
+<Base title={title} description={description} updated="2026-12-05" schema={schema}>
+  <h1>A virtual mailbox address on Form W-9, and where your 1099s go</h1>
+  <div class="answer"><p><strong>Short answer:</strong> The address on Form W-9 is a mailing address for your tax forms. The IRS instructions say line 5 "is where the requester of this Form W-9 will mail your information returns" <Src href={S.fw9} label="W-9" />, and the payer prints that same address on the 1099 it files <Src href={S.iw9} label="requester instructions" />. Neither the W-9 nor the requester instructions mention P.O. boxes, private mailboxes or a "physical address" at all. If your freelance mail goes to a virtual mailbox, that's the address that gets your 1099 to you.</p></div>
+  <p class="lede">Freelancers and contractors fill out a W-9 for every client. Here's what the IRS texts say about the address on it, and what to do when you switch to a virtual mailbox. All from the IRS's own forms and instructions, checked December 5, 2026.</p>
+
+  <h2>What lines 5 and 6 ask for</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Line</th><th>Label on Form W-9 (Rev. March 2024)</th><th>What the instructions say</th></tr></thead>
+    <tbody>
+      <tr><td>5</td><td>Address (number, street, and apt. or suite no.)</td><td>"This is where the requester of this Form W-9 will mail your information returns." If it differs from what the requester has on file, write "NEW" at the top <Src href={S.fw9} /></td></tr>
+      <tr><td>6</td><td>City, state, and ZIP code</td><td>"Enter your city, state, and ZIP code." <Src href={S.fw9} /></td></tr>
+      <tr><td>—</td><td>Requester's name and address (optional)</td><td>Marked optional on the form <Src href={S.fw9} /></td></tr>
+    </tbody>
+  </table></div>
+  <p class="meta">Most virtual mailbox addresses are a street address plus a suite or unit number, which fits the line 5 label. See <a href="/how-to-write-virtual-mailbox-address/">how to write a virtual mailbox address</a> for the exact format.</p>
+
+  <h2>Where the 1099 ends up</h2>
+  <ul>
+    <li><strong>Same address, both copies.</strong> The requester instructions tell payers to "Show the full name and address as provided on Form W-9 on the information return filed with the IRS and on the copy furnished to the payee" <Src href={S.iw9} />.</li>
+    <li><strong>Due date.</strong> The IRS penalty section gives January 31 as the due date for most payee statements <Src href={S.i1099gi} label="IRS general instructions" />. Mail that arrives in early February at a mailbox is normal.</li>
+    <li><strong>Electronic copies.</strong> A payer may send your 1099 electronically instead of on paper only if you consent in the affirmative <Src href={S.i1099gi} label="IRS general instructions" />. If you'd rather not rely on mail at all, ask clients whether they offer that.</li>
+  </ul>
+
+  <h2>Switching to a virtual mailbox mid-year</h2>
+  <ol>
+    <li><strong>Send each client a new W-9</strong> with "NEW" written at the top. The form itself warns "there is still a chance the old address will be used until the payor changes your address in their records" <Src href={S.fw9} />, and payers are told to update their records when they see "NEW" <Src href={S.iw9} />.</li>
+    <li><strong>Tell the IRS separately.</strong> A W-9 goes to the client, not the IRS ("Do not send to the IRS") <Src href={S.fw9} />. The IRS uses Form 8822 for a change of your home mailing address <Src href={S.irs8822} /> and Form 8822-B for a business <Src href={S.irs8822b} />. More on <a href="/change-address-to-virtual-mailbox/">changing your address to a virtual mailbox</a>.</li>
+    <li><strong>Add your business name to the mailbox</strong> if 1099s will be addressed to it. Every name on a mailbox needs its own Form 1583; see <a href="/form-1583-for-business/">Form 1583 for a business</a>.</li>
+    <li><strong>Keep the old address forwarded</strong> through January and February so a stray 1099 still reaches you. See <a href="/change-address-to-virtual-mailbox/">USPS forwarding rules</a>.</li>
+  </ol>
+
+  <h2>What the W-9 doesn't decide</h2>
+  <p>The W-9 address is only where your tax forms are mailed. It isn't your registered office, your bank's identity address or your state residence. Those have their own rules: see <a href="/virtual-mailbox-for-llc/">virtual mailbox for an LLC</a> and <a href="/virtual-mailbox-for-bank-account/">virtual mailbox for a bank account</a>.</p>
+
+  <h2>Links</h2>
+  <ul>
+    <li><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /></li>
+    <li><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></li>
+    <li><Aff id="travelingmailbox" href="https://travelingmailbox.com/" text="Traveling Mailbox" /></li>
+  </ul>
+  <p>More: <a href="/virtual-mailbox-check-deposit-fees/">check deposit fees</a> (for client checks) · <a href="/virtual-mailbox-pricing-comparison/">all providers compared</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

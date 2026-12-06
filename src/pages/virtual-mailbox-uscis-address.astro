@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'USCIS Mail at a Virtual Mailbox: Mailing vs Physical Address and Form AR-11';
+const description = 'USCIS forms separate your mailing address from your physical address. Form AR-11 requires a physical address ("No PO Boxes") and makes the mailing address optional; the I-765 instructions accept "a valid U.S. residence, APO, or commercial address" for mail. USPS won\'t forward USCIS mail. Checked Dec 5, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-05"};
+---
+<Base title={title} description={description} updated="2026-12-05" schema={schema}>
+  <h1>USCIS mail at a virtual mailbox</h1>
+  <div class="answer"><p><strong>Short answer:</strong> USCIS asks for two addresses. Your <strong>physical address</strong> is where you live, and Form AR-11 says "No PO Boxes" for it <Src href={S.uscisAr11Pdf} label="AR-11" />. Your <strong>mailing address</strong> is where USCIS sends notices and cards; on Form I-765, for example, you "may list a valid U.S. residence, APO, or commercial address," or a PO Box if that's how you get your mail <Src href={S.uscisI765Instr} label="I-765 instructions" />. A virtual mailbox can only ever be the mailing address. And because USPS won't forward mail from USCIS <Src href={S.uscisCoa} />, you have to update USCIS directly.</p></div>
+  <p class="lede">Immigrants, students and workers on visas often move a lot, which makes a stable mailing address appealing. Here's what USCIS's own pages and forms say, checked December 5, 2026. This is not legal advice; if you're in immigration proceedings or have a case in progress, ask your attorney before changing addresses.</p>
+
+  <h2>The two addresses USCIS asks for</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Source</th><th>Physical address</th><th>Mailing address</th></tr></thead>
+    <tbody>
+      <tr><td>Form AR-11, Alien's Change of Address Card</td><td>Required: "Present Physical Address (No PO Boxes)" <Src href={S.uscisAr11Pdf} /></td><td>"Mailing Address (optional)" <Src href={S.uscisAr11Pdf} /></td></tr>
+      <tr><td>Form I-765 instructions (work permit)</td><td>Give it "if it is different from your mailing address" <Src href={S.uscisI765Instr} /></td><td>"A valid U.S. residence, APO, or commercial address," or a PO Box if that is how you receive mail. Your EAD card is sent there <Src href={S.uscisI765Instr} /></td></tr>
+    </tbody>
+  </table></div>
+  <p class="meta">Each USCIS form has its own instructions; the I-765 is shown because it spells out what a mailing address may be. Check the instructions for the form you're filing.</p>
+
+  <h2>"In Care Of" and the name on your mailbox</h2>
+  <p>The I-765 instructions say that if your mail goes to someone other than yourself, include an "In Care Of Name" in your mailing address <Src href={S.uscisI765Instr} />. With a virtual mailbox, the mail is addressed to you, so the important part is different: USPS rules require the mail center to return mail for anyone who isn't on a Form 1583 for that mailbox <Src href={S.dmm508} label="DMM 508" />. Make sure the exact name USCIS uses for you, and anyone else in your case, is on the mailbox. See <a href="/form-1583-rejected/">Form 1583 problems</a> if names don't match your IDs.</p>
+
+  <h2>Reporting a move: 10 days, and USPS isn't enough</h2>
+  <ul>
+    <li><strong>The 10-day rule.</strong> All aliens in the United States must report a change of address to USCIS within 10 days of moving. This doesn't apply to A and G visa holders or visa waiver visitors <Src href={S.uscisCoa} />.</li>
+    <li><strong>Online is fastest.</strong> USCIS strongly encourages the change-of-address tool in your USCIS online account, which updates its systems "almost immediately." A paper AR-11 by mail also meets the legal requirement <Src href={S.uscisAr11} />. Online, you must enter the receipt number for each open case <Src href={S.uscisCoa} />.</li>
+    <li><strong>USPS won't forward USCIS mail.</strong> "Changing your address with the U.S. Postal Service (USPS) will not change your address with USCIS and USPS will not forward your mail from USCIS" <Src href={S.uscisCoa} />. Update both.</li>
+    <li><strong>Immigration court is separate.</strong> Filing an AR-11 with USCIS does not update your address with the Immigration Court <Src href={S.uscisAr11Pdf} />.</li>
+    <li><strong>Some cases use other procedures.</strong> VAWA, T and U cases and some related filings have their own change-of-address steps listed on the USCIS page <Src href={S.uscisCoa} />.</li>
+  </ul>
+
+  <h2>Green cards and EADs at a mailbox</h2>
+  <p>USCIS sends certain documents, including green cards and documents related to travel and employment authorization, by USPS Priority Mail with Delivery Confirmation. It mails them to the address you gave on your application <Src href={S.uscisTrack} />. That means a tracked package arrives at your mailbox, where the provider logs it. A few things to plan for:</p>
+  <ul>
+    <li><strong>Don't open-and-scan a card.</strong> Several providers won't scan cards at all; see <a href="/virtual-mailbox-debit-credit-cards/">cards at a virtual mailbox</a>. Have it forwarded or picked up instead (<a href="/virtual-mailbox-in-person-pickup/">pickup rules</a>, <a href="/virtual-mailbox-forwarding-fees/">forwarding fees</a>).</li>
+    <li><strong>If it goes missing.</strong> USCIS says you generally need to file a new form to get a non-delivered card or document reissued <Src href={S.uscisTrack} />, so getting the address and the names right first matters.</li>
+    <li><strong>Notices can't be tracked.</strong> USCIS notices aren't trackable through USPS or UPS; you can file a case inquiry if one doesn't arrive <Src href={S.uscisTrack} />.</li>
+  </ul>
+
+  <h2>Links</h2>
+  <ul>
+    <li><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /></li>
+    <li><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></li>
+    <li><Aff id="travelingmailbox" href="https://travelingmailbox.com/" text="Traveling Mailbox" /></li>
+  </ul>
+  <p>More: <a href="/virtual-mailbox-from-abroad/">Form 1583 from abroad</a> · <a href="/virtual-mailbox-passport-application/">passport applications</a> · <a href="/virtual-mailbox-drivers-license/">driver's licenses</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
