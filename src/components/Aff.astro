@@ -3,9 +3,10 @@
 // "affiliate link" tag as an FTC-style disclosure. Unapproved programs render
 // as ordinary outbound links with no badge. Keep data-affiliate so links can
 // be found with: grep -r 'data-affiliate' src
-const approved = new Set(['usglobalmail', 'virtualpostmail', 'bluenotary', 'notarize', 'travelingmailbox']);
+const approved = new Set(['usglobalmail', 'virtualpostmail', 'bluenotary', 'notarize', 'travelingmailbox', 'opus']);
 const tracking = {
   travelingmailbox: 'https://travelingmailbox.com/?ref=3953',
+  opus: 'https://www.opusvirtualoffices.com/#1fb03f18',
 };
 const { id, href, text } = Astro.props;
 const isApproved = approved.has(id);
