@@ -87,6 +87,7 @@ export const S = {
   opusMiami: 'https://www.opusvirtualoffices.com/virtual-office/florida/miami/location-1285/',
   opusLa: 'https://www.opusvirtualoffices.com/virtual-office/california/los-angeles/location-1362/',
   opusNy: 'https://www.opusvirtualoffices.com/virtual-office/new-york/new-york/location-1450/',
+  opusHawaii: 'https://www.opusvirtualoffices.com/virtual-office/hawaii/',
   davinciHome: 'https://www.davincivirtual.com/',
   davinciFaq: 'https://www.davincivirtual.com/faq',
   davinciHouston: 'https://www.davincivirtual.com/loc/us/texas/houston-virtual-offices/',
