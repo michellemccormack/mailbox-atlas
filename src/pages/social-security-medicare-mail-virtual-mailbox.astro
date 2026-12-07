@@ -1,0 +1,58 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Social Security and Medicare Mail at a Virtual Mailbox';
+const description = 'Social Security keeps a mailing address and, for SSI, a separate residence address that sets state payments and Medicaid. Who can change their address online, why paper benefit checks are ending, and how to use a virtual mailbox for SSA mail. ssa.gov rules checked Dec 6, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-06"};
+---
+<Base title={title} description={description} updated="2026-12-06" schema={schema}>
+  <h1>Social Security and Medicare mail at a virtual mailbox</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Social Security needs a mailing address the Post Office can deliver to <Src href={S.ssaPomsResidence} label="POMS SI 00604.114" />, and a virtual mailbox street address is one. If you get SSI, though, Social Security also records where you actually live, because your residence sets your state supplement and Medicaid eligibility <Src href={S.ssaPomsResidence} label="POMS SI 00604.114" />. Benefit payments themselves are going electronic: Social Security stopped issuing paper checks for benefit payments starting September 30, 2025 <Src href={S.ssaBlogPaper} />, so what reaches your mailbox is mostly letters and notices.</p></div>
+  <p class="lede">What Social Security mails, how to change the address it has for you, and where a virtual mailbox fits, from ssa.gov pages checked December 6, 2026.</p>
+
+  <h2>Mailing address vs residence address</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>Mailing address</th><th>Residence address</th></tr></thead>
+    <tbody>
+      <tr><td>What it is</td><td>Where Social Security sends your mail; must be an address "to which the U.S. Post Office can deliver mail" <Src href={S.ssaPomsResidence} label="POMS" /></td><td>Where you live (state and county)</td></tr>
+      <tr><td>When SSA asks for it separately</td><td>Always</td><td>On SSI claims, when it differs from the mailing address or there's a representative payee <Src href={S.ssaPomsResidence} label="POMS" /></td></tr>
+      <tr><td>What it affects</td><td>Delivery of letters and notices</td><td>"The correct amount of state payments" and "categorical Medicaid eligibility" for SSI <Src href={S.ssaPomsResidence} label="POMS" /></td></tr>
+      <tr><td>Virtual mailbox?</td><td>Fits the rule as written</td><td>No: a mailbox isn't where you live. Give your real state and county</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>How to change your address with Social Security</h2>
+  <ul>
+    <li><strong>Online (retirement, survivors, disability and Medicare):</strong> people getting Social Security benefits and people enrolled in Medicare can change their address in my Social Security, under My Profile, and choose when the change takes effect <Src href={S.ssaMyAddr} />.</li>
+    <li><strong>Not online:</strong> the online change isn't available to people who also get SSI or who don't have a U.S. mailing address <Src href={S.ssaMyAddr} />. Call 800-772-1213 (TTY 800-325-0778), weekdays 8 a.m. to 7 p.m., or make an appointment <Src href={S.ssaContact} />.</li>
+    <li><strong>Not getting benefits yet?</strong> You can update your email any time, but you can only update your mailing address and phone number if you're already getting benefits <Src href={S.ssaContact} />.</li>
+    <li><strong>Living outside the U.S.:</strong> contact a Federal Benefits Unit for an appointment <Src href={S.ssaContact} />.</li>
+  </ul>
+  <p>Use your mailbox address exactly as issued, with the PMB or box number. See <a href="/how-to-write-virtual-mailbox-address/">how to write a mailbox address</a>.</p>
+
+  <h2>Payments: no paper checks to forward</h2>
+  <ul>
+    <li>Social Security says that as of September 30, 2025, "federal law and Executive Order 14247 require federal benefits to be paid electronically," and it plans to finish moving every beneficiary to electronic payments in 2026 <Src href={S.ssaBlogElectronic} />.</li>
+    <li>Your options are direct deposit to a bank account, or the Direct Express prepaid debit card if you have no bank account <Src href={S.ssaBlogPaper} />. You can add bank details in my Social Security <Src href={S.ssaBlogElectronic} />.</li>
+    <li>If you can't switch (Social Security gives mental health concerns or a remote location without banks as examples), you can ask the U.S. Treasury for a waiver at 1-877-874-6347 <Src href={S.ssaBlogElectronic} />.</li>
+  </ul>
+  <p>So the case for a mailbox is the paperwork: letters and notices from Social Security, and Medicare mail if your address on file is the mailbox.</p>
+
+  <h2>Making it work</h2>
+  <ol>
+    <li><strong>Get the mailbox approved first.</strong> Form 1583 approval usually takes 1 to 3 business days at providers that publish a time; see <a href="/virtual-mailbox-setup-time/">setup time</a>.</li>
+    <li><strong>Then change the address with Social Security</strong> using one of the methods above. People enrolled in Medicare can make the change in my Social Security too <Src href={S.ssaMyAddr} />.</li>
+    <li><strong>Ask for content scans of SSA letters.</strong> The envelope alone won't show a deadline. For example, iPostal1 charges $2.25 per envelope up to 10 pages <Src href={S.ipVma} />, and Traveling Mailbox's $15 Basic plan includes 35 page scans a month <Src href={S.tmb} />.</li>
+  </ol>
+
+  <h2>Links</h2>
+  <ul>
+    <li><Aff id="travelingmailbox" href="https://travelingmailbox.com/" text="Traveling Mailbox" /></li>
+    <li><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /></li>
+    <li><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></li>
+    <li><Aff id="ipostal1" href="https://ipostal1.com/" text="iPostal1" /></li>
+  </ul>
+  <p>More: <a href="/virtual-mailbox-for-rvers/">RVers and full-time travelers</a> · <a href="/irs-refund-check-notices-virtual-mailbox/">IRS refund checks and notices</a> · <a href="/virtual-mailbox-from-abroad/">living abroad</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
