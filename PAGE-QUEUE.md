@@ -158,12 +158,30 @@ Published pages must not show internal notes: no "unverified" or "affiliate link
 - faq.usps.com Hold Mail "The Basics" article 404s; DMM 508.11 has the full Hold Mail rules.
 - Deploy: box git has no push credentials; push via GitHub MCP; workflow builds gh-pages.
 
+## Done (2026-12-06; all five live-verified HTTP 200 on mailboxatlas.com, no banned text)
+- [x] /virtual-mailbox-cape-cod/ ("Do next first" Cape Cod item, GSC). Anytime Mailbox MA list (WebFetch; curl gets a Cloudflare block): only Cape location is Falmouth, 197 Palmer Ave (Falmouth ShareSpace), from $9.50; nearby Mattapoisett $12.99, Bridgewater $9.99/$10.99, Abington $8.99. The UPS Store MA directory (curl OK): Hyannis, Mashpee, East Falmouth (Kenyons Corner), East Harwich private mailboxes, no prices published (dash). iPostal1 location search is JS-only; no iPostal1 Cape address claimed. Linked from the Massachusetts state page (Related list, slug check in [state].astro).
+- [x] /irs-refund-check-notices-virtual-mailbox/ (queue #72). IRS address-change FAQ ("not all post offices forward government checks"; 4-6 weeks; NCOA), Tax Topic 157 (Form 8822/8822-B), EO 14247 Q&A (paper refund checks generally stopped after Sept. 30, 2025; CP53E; paper check after six weeks), CP53E page (30 days), refunds page (4 weeks to receive a check; refund trace, Form 3911; BFS offset notice), about-refunds (direct deposit targets), notices page.
+- [x] /social-security-medicare-mail-virtual-mailbox/ (queue #73). ssa.gov 403s to curl; WebFetch works. Sources: update-contact-information page, my Social Security change-address definition (online for RSDI + Medicare; not SSI or no U.S. mailing address), POMS SI 00604.114 (SSI residence vs mailing; state payments + Medicaid), SSA blog 2025-07-14 (no paper checks from Sept 30, 2025) and 2026-06-02 (waiver 1-877-874-6347).
+- [x] /informed-delivery-vs-virtual-mailbox/ (queue #78). usps.com Informed Delivery page (free, grayscale address side, letter-sized automated mail only, uniquely coded mailbox, business account for business/PO Box, 3 business days, no Sundays/holidays). Scan prices: iPostal1 $2.25, TMB 35 page scans + $0.50, USGM $2 per mail on Occasional / $3 extra; VPM scan counts not in static text (dash).
+- [x] /virtual-mailbox-prescription-medication/ (queue #76). USPS Pub 52 453.31/453.32/453.4 (pe.usps.com/text/pub52/pub52c4_020.htm), USGM 11322197 (won't ship perishables/temperature-sensitive) + 11271996 (no refrigerated storage), VPM FAQ (receives perishables, no refrigeration), TMB pricing (climate-controlled package warehouse, 30 days free), iPostal1 plan page (package storage 30/10/5 days). iPostal1/TMB perishables policy not published (dash).
+- [x] "Do next first" LLC update: /virtual-mailbox-for-llc/ now has an Opus row ($59 business address, $99 virtual office; RA separate, from opusvirtualoffices.com/business-address/ fetched tonight), an Opus bullet in "Cheapest compliant setups", and Opus + US Global Mail affiliate links.
+- [~] Queue #66 (phone/fax plans) SKIPPED: near-duplicate of /virtual-office-vs-virtual-mailbox/ (already tables iPostal1 Virtual Office $39.99-$69.99, phone/fax and per-minute fees) and /ipostal1-pricing/.
+- [~] Queue #69 (free trials) SKIPPED: near-duplicate of /virtual-mailbox-annual-vs-monthly/ and /cancel-virtual-mailbox/ refund tables; the only new fact is USGM's 30-day Freemium plan (help 11272138, 11272859 says "30-day money-back guarantee on all plans"). Fold into those pages if useful.
+- Also: homepage cards for all five; More links from W-9, packages, Hold Mail, RVers, USCIS and change-of-address pages.
+
+## Data notes (2026-12-06)
+- anytimemailbox.com returns a Cloudflare block to curl tonight; WebFetch works for /l/usa/{state} and /s/{location}.
+- locations.theupsstore.com works with curl; mailbox-services pages list features but no prices.
+- ssa.gov and faq.ssa.gov 403 to curl; WebFetch works. medicare.gov/basics/change-your-address 404s.
+- irs.gov "what-to-do-if-you-lost-your-refund-check" 404s; refund trace info is on irs.gov/refunds.
+- Deploy: push via GitHub MCP push_files to main; pages.yml builds gh-pages.
+
 ## Do next first (added 2026-12-05 from Search Console, last 28 days)
 
 Do these before the remaining open numbered items.
 
-- Update /virtual-mailbox-for-llc/ to include Opus Virtual Offices (tracking href already in Aff.astro) and the other approved affiliates, wherever a virtual office or mailbox is a fit for an LLC mailing address. Not a new page; the LLC guide already exists (item 4).
-- Cape Cod / Massachusetts region page: cheapest and available virtual mailbox addresses on Cape Cod and nearby MA towns, from provider location pages. Distinct from the statewide Anytime Mailbox listing at /virtual-mailbox-addresses/massachusetts/. (GSC: "virtual mailboxes cape cod" 40 impressions)
+- ~~Update /virtual-mailbox-for-llc/ to include Opus Virtual Offices (tracking href already in Aff.astro) and the other approved affiliates, wherever a virtual office or mailbox is a fit for an LLC mailing address. Not a new page; the LLC guide already exists (item 4).~~ DONE 2026-12-06
+- ~~Cape Cod / Massachusetts region page: cheapest and available virtual mailbox addresses on Cape Cod and nearby MA towns, from provider location pages. Distinct from the statewide Anytime Mailbox listing at /virtual-mailbox-addresses/massachusetts/. (GSC: "virtual mailboxes cape cod" 40 impressions)~~ DONE 2026-12-06 (/virtual-mailbox-cape-cod/)
 
 Skipped as duplicates: /virtual-mailbox-for-llc/ is already live; Massachusetts, Minnesota, Idaho and Wyoming already have /virtual-mailbox-addresses/{state}/ pages (Wyoming is also in /cheapest-virtual-mailbox-by-state/; item 19 merged DE/WY there; item 20 says do not build separate state pages).
 
@@ -233,22 +251,27 @@ Skipped as duplicates: /virtual-mailbox-for-llc/ is already live; Massachusetts,
 63. ~~Virtual mailbox for military families and PCS moves (TMB military discount, provider pages; USPS military mail pages)~~ DONE 2026-12-05 (/virtual-mailbox-military-pcs/)
 64. ~~What happens if your virtual mailbox location closes or you switch locations (USGM change-address article, VPM changing-locations article 196, DMM 508.1.8 termination rules)~~ DONE 2026-11-28 (/switch-virtual-mailbox-location/)
 65. ~~Mail shredding fees and policies by provider (TMB free shredding, iPostal1 shred orders, PostScan $1/item, PhysicalAddress free shredding)~~ DONE 2026-11-28 (/virtual-mailbox-mail-shredding/)
-66. Virtual mailbox plans with a phone number or fax: what iPostal1's phone/fax plans add and cost vs mailbox-only plans (provider pages only)
+66. ~~Virtual mailbox plans with a phone number or fax: what iPostal1's phone/fax plans add and cost vs mailbox-only plans (provider pages only)~~ SKIPPED 2026-12-06 (near-duplicate of /virtual-office-vs-virtual-mailbox/ and /ipostal1-pricing/)
 67. ~~Can you register a car at a virtual mailbox address?~~ DONE 2026-12-04 (/virtual-mailbox-vehicle-registration/; TX and SD only, FL not covered)
 68. Auto open-and-scan settings: which providers open every letter automatically vs only on request, and how to turn it off (TMB, Stable, USGM, VPM provider pages) (DEFERRED 2026-12-04: need plan-level auto-scan sources; USGM pricing table columns not in static text)
-69. Virtual mailbox free trials and money-back windows at signup (USGM Freemium 30-day plan, provider pages only; do not duplicate the refund list on /cancel-virtual-mailbox/)
+69. ~~Virtual mailbox free trials and money-back windows at signup (USGM Freemium 30-day plan, provider pages only; do not duplicate the refund list on /cancel-virtual-mailbox/)~~ SKIPPED 2026-12-06 (near-duplicate of refund tables on /virtual-mailbox-annual-vs-monthly/ and /cancel-virtual-mailbox/)
 70. ~~Using a virtual mailbox as the return or business address for Etsy, eBay or Shopify sellers~~ DONE 2026-12-04 (/virtual-mailbox-etsy-ebay-shopify/)
 71. ~~W-9 and 1099 address: can a freelancer put a virtual mailbox on Form W-9, and where 1099s get mailed (IRS W-9 instructions, IRS 1099 pages only)~~ DONE 2026-12-05 (/virtual-mailbox-address-w9-1099/)
-72. Receiving IRS refund checks and IRS notices at a virtual mailbox (IRS address-change and refund pages; Treasury check rules; provider check-handling pages)
-73. Social Security and Medicare mail at a virtual mailbox: SSA mailing vs residential address rules (ssa.gov pages only)
+72. ~~Receiving IRS refund checks and IRS notices at a virtual mailbox (IRS address-change and refund pages; Treasury check rules; provider check-handling pages)~~ DONE 2026-12-06 (/irs-refund-check-notices-virtual-mailbox/)
+73. ~~Social Security and Medicare mail at a virtual mailbox: SSA mailing vs residential address rules (ssa.gov pages only)~~ DONE 2026-12-06 (/social-security-medicare-mail-virtual-mailbox/)
 74. ~~USCIS mail at a virtual mailbox: AR-11 change of address, mailing vs physical address on USCIS forms ("in care of") (uscis.gov pages only)~~ DONE 2026-12-05 (/virtual-mailbox-uscis-address/)
 75. ~~USPS Hold Mail vs a virtual mailbox for a 1-to-4-week trip (usps.com Hold Mail page: 3-30 days; provider plan prices; distinct from the skipped PFS item #42)~~ DONE 2026-12-05 (/usps-hold-mail-vs-virtual-mailbox/)
-76. Receiving prescription medication at a virtual mailbox (USPS Publication 52 rules on mailing medications; provider pages on medication, perishables and temperature-sensitive packages)
+76. ~~Receiving prescription medication at a virtual mailbox (USPS Publication 52 rules on mailing medications; provider pages on medication, perishables and temperature-sensitive packages)~~ DONE 2026-12-06 (/virtual-mailbox-prescription-medication/)
 77. Keeping a U.S. mailing address while studying abroad: FAFSA/student aid and U.S. bank mail (studentaid.gov address guidance; provider international-forwarding pages)
-78. Informed Delivery vs a virtual mailbox: what USPS's free daily scans show (outside of letters only) and what a mailbox adds (usps.com Informed Delivery pages; provider scan features)
+78. ~~Informed Delivery vs a virtual mailbox: what USPS's free daily scans show (outside of letters only) and what a mailbox adds (usps.com Informed Delivery pages; provider scan features)~~ DONE 2026-12-06 (/informed-delivery-vs-virtual-mailbox/)
 79. Absentee and mail-in ballots at a virtual mailbox: scanning bans (Stable scan-notice article says ballots stay sealed) and state election-office rules on where ballots can be mailed (official state pages only; distinct from /virtual-mailbox-voter-registration/)
 80. Handling a deceased relative's mail with a virtual mailbox: USPS "Mail for the Deceased" rules and what providers require to add or remove a recipient (usps.com, provider recipient articles)
 81. Certified mail and signature-required letters at a virtual mailbox: who signs, and fees by provider (USPS Certified Mail page; provider help pages)
 82. Postage-due and short-paid mail at a virtual mailbox: provider handling fees (VPM $5 + postage + 5%, others from their own pages)
 83. Returning packages from a virtual mailbox: return-label and handling fees by provider (VPM $5 first 2 / $10 after per billing cycle; USGM, TMB, iPostal1 pages)
 84. Jury summons and court mail at a virtual mailbox: what state court jury pages say about mailing vs residence addresses (official court pages only; pick states with explicit rules)
+85. Professional license renewals at a virtual mailbox: what state licensing boards say about mailing vs public address of record (official board pages only; pick boards with explicit PMB/address rules)
+86. Car insurance garaging address vs a virtual mailbox mailing address (state insurance department consumer pages only)
+87. SNAP and Medicaid mail at a virtual mailbox: state agency rules on mailing vs residential address (official state agency pages; distinct from the SSA page)
+88. Sales-tax permit and state business-tax registration: can the business address be a virtual mailbox? (state revenue department registration instructions; pick 3 states with explicit rules)
+89. International letters and customs duties on packages sent to a U.S. virtual mailbox (CBP pages on duties for imports; provider customs-handling help pages)
