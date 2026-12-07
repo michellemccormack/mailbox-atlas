@@ -176,6 +176,23 @@ Published pages must not show internal notes: no "unverified" or "affiliate link
 - irs.gov "what-to-do-if-you-lost-your-refund-check" 404s; refund trace info is on irs.gov/refunds.
 - Deploy: push via GitHub MCP push_files to main; pages.yml builds gh-pages.
 
+## Buyer-intent first (added 2026-12-07)
+
+Do these before every other open item, top to bottom. Why: the Nov 30 to Dec 6 clicks came from /virtual-mailbox-addresses/hawaii/, /virtual-mailbox-drivers-license/ and /virtual-mailbox-from-abroad/, and over the last 28 days /anytime-mailbox-pricing/ had 1,065 impressions at position 14 with 0 clicks (queries like "anytimemailbox deals", "anytimemailbox bargain", "anytimemailbox cheap", "anytimemailbox price drop", "anytime mailbox discounts"). State address pages also earn clicks (Colorado, Delaware, New Hampshire, New York, South Carolina, Virginia). Lean toward "best X", "X vs Y", pricing and "cheapest" pages with our approved programs.
+Quality beats count: every price from the provider's own page that night; skip anything that can't be sourced. Never invent a coupon, discount or deal. If a provider publishes no promo, say so.
+Approved programs (ids and tracking in src/components/Aff.astro): US Global Mail (usglobalmail), Virtual Post Mail (virtualpostmail), Traveling Mailbox (travelingmailbox), Opus Virtual Offices (opus), BlueNotary (bluenotary), Notarize/Proof (notarize). Use them only where they genuinely answer the reader's question.
+
+B1. Fix /anytime-mailbox-pricing/ click-through (update, not a new page): rewrite the title and description around "cheapest Anytime Mailbox locations and real prices", add a short "Are there Anytime Mailbox coupons or deals?" answer from Anytime Mailbox's own site (no invented codes), a "cheapest locations right now" table from the location data we already have, and a "flat-price alternatives" row set (US Global Mail, Traveling Mailbox, Virtual Post Mail) with affiliate links.
+B2. US Global Mail pricing explained: plans, what each includes, forwarding, check deposit and storage fees, from usglobalmail.com pricing/FAQ pages. Affiliate link. (No USGM pricing page exists yet.)
+B3. Virtual Post Mail vs Traveling Mailbox: price, scans included, check deposit, registered agent, Form 1583 handling. Both affiliates. ("X vs Y")
+B4. US Global Mail vs Virtual Post Mail: same columns. Both affiliates. ("X vs Y"; check overlap with /us-global-mail-vs-traveling-mailbox/ and /virtual-post-mail-pricing/)
+B5. Opus "need a phone line too?" block on more state address pages, like the Hawaii one added 2026-12-07: add it only to states where Opus's own state page lists locations (verify each state on opusvirtualoffices.com/virtual-office/<state>/), starting with the states that get clicks or impressions (New York, Colorado, Delaware, Virginia, South Carolina, New Hampshire). Store verified Opus cities per state in data, not hand-typed per page. Update, not new pages.
+B6. Earth Class Mail (now VirtualMail by LegalZoom) alternatives: cheaper options compared, from each provider's pricing page. /earth-class-mail-pricing/ has 122 impressions at position 32; cross-link it and update its naming to VirtualMail where the official site now uses it. Affiliate links for USGM, Traveling Mailbox and Virtual Post Mail.
+B7. Best virtual mailbox for a small business: one decision table (monthly price, check deposit, registered agent, phone/receptionist, real street address vs PMB) covering USGM, Traveling Mailbox, Virtual Post Mail, Opus, iPostal1, Anytime Mailbox. Link to /virtual-mailbox-pricing-comparison/ and the chooser; skip if it would just repeat them. ("best X")
+B8. Anytime Mailbox vs US Global Mail: location-set vs flat pricing, fees, check deposit. USGM affiliate. ("X vs Y"; /cheapest-virtual-mailbox/ has 172 impressions at position 34, cross-link it)
+B9. Non-U.S. founders: a U.S. business address and phone for a U.S. LLC run from abroad (Form 1583 from abroad, LLC address rules, virtual office vs mailbox), built from the from-abroad and LLC pages' official sources plus Opus/USGM provider pages. Must answer a distinct question; otherwise update /virtual-mailbox-from-abroad/ instead.
+B10. Then the driver's-license-style "can I use a mailbox address for X?" items already queued, which match a page that gets clicks: #85 professional license renewals, #86 car insurance garaging address, #88 sales-tax permit address, #84 jury summons (official sources only, as each item says).
+
 ## Do next first (added 2026-12-05 from Search Console, last 28 days)
 
 Do these before the remaining open numbered items.
