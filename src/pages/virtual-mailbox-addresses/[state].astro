@@ -96,6 +96,7 @@ const schema = [
   <ul>
     <li><a href="/virtual-mailbox-addresses/">Virtual mailbox addresses in every state</a></li>
     {CHEAPEST_PAGE.has(s.slug) && <li><a href="/cheapest-virtual-mailbox-by-state/">Cheapest virtual mailbox in TX, FL, DE, WY, CA and NY</a></li>}
+    {s.slug === 'massachusetts' && <li><a href="/virtual-mailbox-cape-cod/">Virtual mailbox on Cape Cod</a>: Falmouth, Hyannis and nearby options</li>}
     <li><a href="/virtual-mailbox-pricing-comparison/">Virtual mailbox price table</a> and the <a href="/virtual-mailbox-chooser/">mailbox chooser</a></li>
     <li><a href="/anytime-mailbox-pricing/">Anytime Mailbox pricing</a></li>
     {prev && <li>Previous state: <a href={`/virtual-mailbox-addresses/${prev.slug}/`}>{prev.name}</a></li>}

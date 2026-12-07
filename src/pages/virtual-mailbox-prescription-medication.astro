@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Prescription Medication at a Virtual Mailbox: Delivery, Storage and Forwarding';
+const description = 'A virtual mailbox can receive a pharmacy package, but USPS rules say only pharmacists, practitioners or other authorized dispensers may mail prescription drugs, and providers like US Global Mail and Virtual Post Mail have no refrigeration. What USPS Publication 52 and provider pages say, checked Dec 6, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-06"};
+---
+<Base title={title} description={description} updated="2026-12-06" schema={schema}>
+  <h1>Prescription medication at a virtual mailbox</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Have the pharmacy ship your prescription straight to where you'll actually be, not to a virtual mailbox you plan to forward from. USPS rules say only pharmacists, medical practitioners or other authorized dispensers may mail nonnarcotic prescription medications, and only to patients under their care <Src href={S.pub52Drugs} label="Pub 52, 453.32" />, and controlled substances can only be mailed by DEA-registered or exempt mailers and authorized dispensers <Src href={S.pub52Drugs} label="Pub 52, 453.31" />. Your mailbox provider isn't your pharmacy. On top of that, US Global Mail and Virtual Post Mail both say they have no refrigeration, so anything temperature-sensitive is at risk.</p></div>
+  <p class="lede">What USPS Publication 52 allows, what providers say about perishable and temperature-sensitive packages, and a safer setup, from official and provider pages checked December 6, 2026. This isn't medical or legal advice; ask your pharmacy and your provider about your specific medication.</p>
+
+  <h2>What USPS rules say about mailing medication</h2>
+  <ul>
+    <li><strong>Prescription drugs (not controlled substances):</strong> only pharmacists, medical practitioners or other authorized dispensers may mail them to patients under their care <Src href={S.pub52Drugs} label="Pub 52, 453.32" />.</li>
+    <li><strong>Controlled substances:</strong> mailable domestically only when both mailer and addressee are registered with or exempt from DEA registration, through approved mail-back programs, or when prescription medicines are mailed by manufacturers, pharmacies, practitioners or other authorized dispensers as federal rules permit <Src href={S.pub52Drugs} label="Pub 52, 453.31" />.</li>
+    <li><strong>Packaging:</strong> mailable drugs and medicines that aren't controlled substances must be enclosed in a plain outer wrapper or packaging <Src href={S.pub52Drugs} label="Pub 52, 453.4" />.</li>
+    <li><strong>Over-the-counter medicine:</strong> the mailer must follow any federal, state and local laws that apply <Src href={S.pub52Drugs} label="Pub 52, 453.32" />.</li>
+  </ul>
+  <p>These are USPS's rules. If a provider forwards a package by UPS or FedEx instead, those carriers' own rules apply, and we haven't covered them here.</p>
+
+  <h2>What providers say about these packages</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Provider</th><th>Cold storage</th><th>Perishable or temperature-sensitive items</th><th>Free package storage</th></tr></thead>
+    <tbody>
+      <tr><td>US Global Mail</td><td>None: "We do not have refrigerated storage at any of our locations" <Src href={S.usgmPackages} /></td><td>Won't ship "perishables or temperature-sensitive goods" <Src href={S.usgmNoShip} />; if items need cold storage, "please do not send them to your mailbox" <Src href={S.usgmPackages} /></td><td>30 days of free physical mail storage on Occasional and Scale, 60 on Teams <Src href={S.usgm} /></td></tr>
+      <tr><td>Virtual Post Mail</td><td>None: "there is no refrigeration at the VPM facility" <Src href={S.vpmFaq} /></td><td>Will receive perishables and email you so you can ship them out as soon as possible <Src href={S.vpmFaq} /></td><td>—</td></tr>
+      <tr><td>Traveling Mailbox</td><td>Packages go to a "Climate Controlled and Access Controlled Warehouse" (not described as refrigerated) <Src href={S.tmb} /></td><td>—</td><td>First 30 days free, then $0.10 per lb per day <Src href={S.tmb} /></td></tr>
+      <tr><td>iPostal1</td><td>—</td><td>—</td><td>30 days for packages under 12x12x12 in., 10 days up to 24x17x12, 5 days above <Src href={S.ipVma} /></td></tr>
+    </tbody>
+  </table></div>
+  <p class="meta">A dash means the provider's own pages don't say. Checked December 6, 2026. Storage fees after the free period are compared on <a href="/virtual-mailbox-storage-fees/">how long mail is kept</a>.</p>
+
+  <h2>A safer setup</h2>
+  <ol>
+    <li><strong>Ship medication to where you are.</strong> Give the pharmacy your current address for each fill, whether that's home, a campground or a relative's house. Keep the virtual mailbox for paper mail: refill notices, insurance letters and bills.</li>
+    <li><strong>Need it to go through the mailbox anyway?</strong> Ask your provider before the package arrives whether it will receive and forward it, and by which carrier. US Global Mail says to contact support before requesting shipment of any item you're unsure about <Src href={S.usgmNoShip} />.</li>
+    <li><strong>Pick it up in person</strong> if your provider's location allows pickup; see <a href="/virtual-mailbox-in-person-pickup/">in-person pickup</a>.</li>
+    <li><strong>Health paperwork</strong> (lab results, insurance mail) is a separate question from the medicine itself; see <a href="/hipaa-compliant-virtual-mailbox/">HIPAA-compliant mailboxes</a>.</li>
+  </ol>
+
+  <h2>Links</h2>
+  <ul>
+    <li><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /></li>
+    <li><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></li>
+    <li><Aff id="travelingmailbox" href="https://travelingmailbox.com/" text="Traveling Mailbox" /></li>
+    <li><Aff id="ipostal1" href="https://ipostal1.com/" text="iPostal1" /></li>
+  </ul>
+  <p>More: <a href="/virtual-mailbox-packages/">packages at a virtual mailbox</a> · <a href="/virtual-mailbox-for-rvers/">RVers and full-time travelers</a> · <a href="/virtual-mailbox-forwarding-fees/">forwarding fees</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
