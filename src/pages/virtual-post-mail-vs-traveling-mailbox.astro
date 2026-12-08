@@ -1,0 +1,64 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Virtual Post Mail vs Traveling Mailbox: $20 vs $15, Registered Agent, Checks and Form 1583';
+const description = 'Virtual Post Mail Starter ($20/mo) vs Traveling Mailbox Basic ($15/mo): envelopes and scans included, overage, forwarding, check deposit, storage, the free registered agent and how each handles Form 1583. From both companies\' own pages, checked Dec 7, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-07"};
+---
+<Base title={title} description={description} updated="2026-12-07" schema={schema}>
+  <h1>Virtual Post Mail vs Traveling Mailbox</h1>
+  <p class="lede">Traveling Mailbox is $5 a month cheaper at the entry level and lets you sign Form 1583 on a video call with its own staff. Virtual Post Mail (VPM) costs more but includes a free registered agent in five states and counts scans per letter instead of per page. Here's how they compare, fee by fee, using both companies' own pages on December 7, 2026.</p>
+
+  <h2>Fee by fee</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>Virtual Post Mail</th><th>Traveling Mailbox</th></tr></thead>
+    <tbody>
+      <tr><td>Entry plan</td><td>Starter: $20/mo <Src href={S.vpmPricing} /></td><td>Basic: $15/mo <Src href={S.tmb} /></td></tr>
+      <tr><td>Higher plans</td><td>Plus $35, Business $60, Premium $90 a month <Src href={S.vpmPricing} /></td><td>Extended $25, Small Business $55 a month <Src href={S.tmb} /></td></tr>
+      <tr><td>Envelopes included (entry plan)</td><td>25 a month; unlimited from Plus up <Src href={S.vpmPricing} /></td><td>40 a month <Src href={S.tmb} /></td></tr>
+      <tr><td>Extra envelope</td><td>$0.50 per piece on Starter; free on Plus and up <Src href={S.vpmPricing} /></td><td>$0.25 each <Src href={S.tmb} /></td></tr>
+      <tr><td>Contents scans included (entry plan)</td><td>10 a month, each covering up to 30 pages of one letter <Src href={S.vpmPricing} /></td><td>35 page scans a month <Src href={S.tmb} /></td></tr>
+      <tr><td>Extra contents scan</td><td>$3 per scan (first 30 pages), then $0.25 per page <Src href={S.vpmPricing} /></td><td>$0.50 per page <Src href={S.tmb} /></td></tr>
+      <tr><td>Junk mail</td><td>Obvious junk is sorted out and doesn't count <Src href={S.vpmPricing} /></td><td>Mark it as junk and it doesn't count <Src href={S.tmb} /></td></tr>
+      <tr><td>Recipients (entry plan)</td><td>2; extra recipients $10/mo each <Src href={S.vpmPricing} /></td><td>3 <Src href={S.tmb} /></td></tr>
+      <tr><td>Forwarding</td><td>Postage marked up 10%–20%, plus handling of $0.50 per letter and $3.75 per package <Src href={S.vpmShipPrices} /></td><td>Postage + $2 per shipment, not per piece; consolidation free <Src href={S.tmb} /></td></tr>
+      <tr><td>Check deposit by mail</td><td>$10 per deposit, including one check and USPS First-Class with tracking; $1.50 per extra check in the same deposit. Automated deposit on Business and Premium <Src href={S.vpmPricing} /></td><td>$4.95 per check + postage <Src href={S.tmb} /></td></tr>
+      <tr><td>Free physical storage</td><td>30 days for mail and for packages <Src href={S.vpmPricing} /></td><td>30 days for envelopes, then $1 per envelope per month to hold (otherwise shredded). Packages 30 days, then $0.10 per lb per day <Src href={S.tmb} /></td></tr>
+      <tr><td>Digital storage</td><td>Unlimited <Src href={S.vpmPricing} /></td><td>Unlimited <Src href={S.tmb} /></td></tr>
+      <tr><td>Registered agent</td><td>Free with every mailbox plan in California, Delaware, Florida, Nevada and Texas, if your mailbox is in the same state and the business is registered there <Src href={S.vpmRa} /></td><td>—</td></tr>
+      <tr><td>Form 1583</td><td>"A notarized Form 1583 and two IDs"; processed within 1 business day <Src href={S.vpmPricing} /></td><td>Zoom call with a Traveling Mailbox account manager, who checks your IDs and watches you sign; "skip the separate notary appointment" <Src href={S.tmb1583} /></td></tr>
+      <tr><td>Contract and refunds</td><td>No contracts, no setup or cancellation fees, 30-day money-back guarantee <Src href={S.vpmPricing} /></td><td>Month to month; annual plans "get 2 months free" and are "refundable on a monthly schedule" <Src href={S.tmb} /></td></tr>
+      <tr><td>Discounts</td><td>—</td><td>10% monthly discount for active-duty military and veterans <Src href={S.tmb} /></td></tr>
+    </tbody>
+  </table></div>
+  <p class="meta">Traveling Mailbox's footnote says only "Extended, Small Business, and Enterprise Plans rollover unused Envelope and Page Scans" <Src href={S.tmb} />. VPM's registered agent receives legal, tax and compliance documents but "we do not handle any filings on your behalf" <Src href={S.vpmPricing} />.</p>
+
+  <h2>Worked example: a small household</h2>
+  <p>30 letters a month, 8 opened (3 pages each, so 24 pages), one forwarded batch of 5 letters, and one check a month:</p>
+  <ul>
+    <li><strong>Traveling Mailbox Basic:</strong> $15, with 30 envelopes and 24 pages inside the 40 / 35 allowance, + $2 for the shipment + $4.95 for the check = <strong>$21.95 + postage</strong> <Src href={S.tmb} />.</li>
+    <li><strong>Virtual Post Mail Starter:</strong> $20 + 5 extra envelopes × $0.50 = $22.50. The 8 opened letters fit in 10 contents scans. Forwarding adds 5 × $0.50 handling = $2.50, and the check deposit is $10 with postage included. Total <strong>$35 + forwarding postage (plus VPM's 10%–20% markup)</strong> <Src href={S.vpmPricing} /> <Src href={S.vpmShipPrices} label="shipping" />.</li>
+  </ul>
+  <p>At household volumes Traveling Mailbox is the lower bill. The gap narrows for long documents: one 25-page contract is a single $3 VPM scan, but 25 page scans at Traveling Mailbox, which is $12.50 once your 35 are used <Src href={S.vpmPricing} /> <Src href={S.tmb} label="TMB" />.</p>
+
+  <h2>When Virtual Post Mail is the better buy</h2>
+  <ul>
+    <li>You run an LLC in California, Delaware, Florida, Nevada or Texas and want the registered agent included in the mailbox price <Src href={S.vpmRa} />.</li>
+    <li>You get long documents scanned: each VPM contents scan covers up to 30 pages <Src href={S.vpmPricing} />.</li>
+    <li>You get lots of mail: Plus, at $35, has unlimited envelopes and 50 contents scans <Src href={S.vpmPricing} />.</li>
+  </ul>
+  <h2>When Traveling Mailbox is the better buy</h2>
+  <ul>
+    <li>You want the lowest monthly price for ordinary household mail ($15 for 40 envelopes and 35 page scans) <Src href={S.tmb} />.</li>
+    <li>You'd rather not book a separate notary for Form 1583 <Src href={S.tmb1583} />.</li>
+    <li>You deposit paper checks or forward batches often: $4.95 per check and $2 per shipment <Src href={S.tmb} />.</li>
+    <li>You're active-duty military or a veteran (10% off) <Src href={S.tmb} />.</li>
+  </ul>
+  <ul>
+    <li><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></li>
+    <li><Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /></li>
+  </ul>
+  <p>More: <a href="/virtual-post-mail-pricing/">Virtual Post Mail pricing</a> · <a href="/traveling-mailbox-pricing/">Traveling Mailbox pricing</a> · <a href="/us-global-mail-vs-virtual-post-mail/">US Global Mail vs Virtual Post Mail</a> · <a href="/usps-form-1583-online-notarization/">Form 1583 without a notary</a> · <a href="/virtual-mailbox-for-llc/">mailboxes for an LLC</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

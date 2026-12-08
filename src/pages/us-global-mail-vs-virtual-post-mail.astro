@@ -1,0 +1,57 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'US Global Mail vs Virtual Post Mail: Free Check Deposits or a Free Registered Agent?';
+const description = 'US Global Mail (from $25/mo, $21 billed annually) vs Virtual Post Mail (from $20/mo): scans, incoming-mail limits, recipients, check deposits, forwarding, storage, registered agent and Form 1583, from both companies\' own pages. Checked Dec 7, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-07"};
+---
+<Base title={title} description={description} updated="2026-12-07" schema={schema}>
+  <h1>US Global Mail vs Virtual Post Mail</h1>
+  <p class="lede">Both are business-friendly virtual mailboxes with real street addresses and 30-day money-back guarantees. They differ on two things small businesses care about: US Global Mail charges no handling fee to deposit checks, and Virtual Post Mail (VPM) includes a registered agent in five states. Here's the full comparison from both companies' own pages on December 7, 2026.</p>
+
+  <h2>Fee by fee</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>US Global Mail</th><th>Virtual Post Mail</th></tr></thead>
+    <tbody>
+      <tr><td>Plans</td><td>Occasional $25/mo ($21 billed annually), Scale $65 ($49), Teams $129 ($99); "*varies by address" <Src href={S.usgm} /></td><td>Starter $20, Plus $35, Business $60, Premium $90 a month <Src href={S.vpmPricing} /></td></tr>
+      <tr><td>Incoming mail</td><td>"Unlimited incoming mail on every plan"; outside scans free <Src href={S.usgmFeatures} /> <Src href={S.usgm} label="pricing" /></td><td>25 envelopes on Starter, then $0.50 a piece; unlimited from Plus up <Src href={S.vpmPricing} /></td></tr>
+      <tr><td>Opening and scanning</td><td>$2 per mail on Occasional; 360 a year on Scale, 1,200 on Teams; $3 per extra open-and-scan <Src href={S.usgm} /></td><td>10 / 50 / 100 / 150 contents scans a month by plan, each up to 30 pages; $3 per extra scan, then $0.25 a page <Src href={S.vpmPricing} /></td></tr>
+      <tr><td>Recipients</td><td>5 / 10 / 25 by plan; $5 each after that <Src href={S.usgm} /></td><td>2 / 5 / 10 / 20 by plan; $10 a month each after that ($5 on Premium) <Src href={S.vpmPricing} /></td></tr>
+      <tr><td>Users</td><td>1; $25 per extra user a month <Src href={S.usgm} /></td><td>1 / 5 / 10 / 20 by plan <Src href={S.vpmPricing} /></td></tr>
+      <tr><td>Check deposit</td><td>No handling fee, by mail or by uploading the scan to your bank; you pay shipping <Src href={S.usgmCheck} /></td><td>$10 per deposit including one check and tracked First-Class postage; $1.50 per extra check in the same deposit; no electronic deposits <Src href={S.vpmPricing} /></td></tr>
+      <tr><td>Forwarding</td><td>No handling fee; negotiated FedEx, DHL and UPS rates (USPS isn't discounted) <Src href={S.usgmShipCost} /> <Src href={S.usgmFeatures} label="features" /></td><td>Postage marked up 10%–20%, plus $0.50 per letter or $3.75 per package handling <Src href={S.vpmShipPrices} /></td></tr>
+      <tr><td>Free physical storage</td><td>30 days (60 on Teams), then $0.05 per letter per day and $0.10 per lb per day for packages <Src href={S.usgm} /></td><td>30 days for mail and packages <Src href={S.vpmPricing} /></td></tr>
+      <tr><td>Digital scan storage</td><td>180 days on Occasional and Scale; unlimited on Teams <Src href={S.usgm} /></td><td>Unlimited <Src href={S.vpmPricing} /></td></tr>
+      <tr><td>Registered agent</td><td>Not offered <Src href={S.usgmUse} /></td><td>Free with any mailbox plan in CA, DE, FL, NV and TX (mailbox in the same state) <Src href={S.vpmRa} /></td></tr>
+      <tr><td>Form 1583</td><td>Pre-filled; optional virtual notary session "for a fee" at set-up <Src href={S.usgm1583} /></td><td>"A notarized Form 1583 and two IDs" <Src href={S.vpmPricing} /></td></tr>
+      <tr><td>In-person pickup</td><td>Possible at its offices if you tell them in advance <Src href={S.usgmFeatures} /></td><td>Not offered on mailbox plans <Src href={S.vpmPricing} /></td></tr>
+      <tr><td>Refunds</td><td>30-day money-back guarantee; monthly plans cancel immediately <Src href={S.usgm} /></td><td>30-day money-back guarantee; no cancellation fees <Src href={S.vpmPricing} /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Worked examples</h2>
+  <h3>A household: 20 letters, 5 opened, 1 check a month</h3>
+  <ul>
+    <li><strong>VPM Starter:</strong> $20 (20 envelopes and 5 scans are inside the allowance) + $10 check deposit = <strong>$30</strong>, postage for the check included <Src href={S.vpmPricing} />.</li>
+    <li><strong>US Global Mail Occasional:</strong> $25 + 5 × $2 = <strong>$35 + check shipping</strong> monthly, or $21 + $10 = $31 + shipping billed annually <Src href={S.usgm} /> <Src href={S.usgmCheck} label="checks" />.</li>
+  </ul>
+  <h3>A small business: 60 pieces, 30 opened, 4 checks a month</h3>
+  <ul>
+    <li><strong>VPM Plus:</strong> $35 (unlimited envelopes, 50 scans) + one deposit of 4 checks at $10 + 3 × $1.50 = $14.50. Total <strong>$49.50</strong> <Src href={S.vpmPricing} />.</li>
+    <li><strong>US Global Mail Scale:</strong> 30 opens a month is the average of the 360-a-year allowance, so <strong>$65 + check shipping</strong> monthly, or <strong>$49 + shipping</strong> billed annually <Src href={S.usgm} />.</li>
+  </ul>
+  <p>VPM is cheaper on a month-to-month bill in both cases. US Global Mail's annual Scale price closes the gap for a business, and each extra check adds $1.50 at VPM but no handling fee at US Global Mail, where you pay only the shipping <Src href={S.usgmCheck} />.</p>
+
+  <h2>Which to pick</h2>
+  <ul>
+    <li><strong>Pick Virtual Post Mail</strong> if you need a registered agent in California, Delaware, Florida, Nevada or Texas, want unlimited scan history on a cheaper plan, or need several users without paying per seat <Src href={S.vpmRa} /> <Src href={S.vpmPricing} label="pricing" />.</li>
+    <li><strong>Pick US Global Mail</strong> if you deposit many checks, forward packages internationally, want more recipient names on the entry plan, or may need to pick mail up in person <Src href={S.usgm} /> <Src href={S.usgmFeatures} label="features" />.</li>
+  </ul>
+  <ul>
+    <li><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /></li>
+    <li><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></li>
+  </ul>
+  <p>More: <a href="/us-global-mail-pricing/">US Global Mail pricing</a> · <a href="/virtual-post-mail-pricing/">Virtual Post Mail pricing</a> · <a href="/virtual-post-mail-vs-traveling-mailbox/">Virtual Post Mail vs Traveling Mailbox</a> · <a href="/virtual-mailbox-check-deposit-fees/">check deposit fees</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

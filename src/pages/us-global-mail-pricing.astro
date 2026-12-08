@@ -1,0 +1,75 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'US Global Mail Pricing: Occasional, Scale and Teams Plans, and Every Fee';
+const description = 'US Global Mail plans run $25, $65 and $129 a month ($21, $49 and $99 billed annually), with prices that vary by address. What each plan includes, the $2 and $3 scan fees, storage after 30 days, free check deposits and shipping, from US Global Mail\'s own pages. Checked Dec 7, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-07"};
+---
+<Base title={title} description={description} updated="2026-12-07" schema={schema}>
+  <h1>US Global Mail pricing</h1>
+  <p class="lede">US Global Mail has three published plans: Occasional, Scale and Teams. The cheapest is $25 a month, or $21 a month billed annually, and every price carries the note "*varies by address." The real difference between the plans is whether opening your mail costs extra. Here's every published price, from US Global Mail's own pages on December 7, 2026.</p>
+
+  <h2>The plans</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>Occasional</th><th>Scale</th><th>Teams</th><th>Enterprise</th></tr></thead>
+    <tbody>
+      <tr><td>Monthly billing</td><td>$25/mo</td><td>$65/mo</td><td>$129/mo</td><td>Custom</td></tr>
+      <tr><td>Billed annually</td><td>$21/mo</td><td>$49/mo</td><td>$99/mo</td><td>Custom</td></tr>
+      <tr><td>Envelopes opened and scanned</td><td>$2 per mail</td><td>360 a year</td><td>1,200 a year</td><td>Custom</td></tr>
+      <tr><td>Outside-of-envelope scans</td><td>Free, unlimited</td><td>Free, unlimited</td><td>Free, unlimited</td><td>Free, unlimited</td></tr>
+      <tr><td>Users</td><td>1</td><td>1</td><td>Team roles and permissions</td><td>SSO and advanced permissions</td></tr>
+      <tr><td>Recipients (names on the box)</td><td>5</td><td>10</td><td>25</td><td>Custom</td></tr>
+      <tr><td>Free physical mail storage</td><td>30 days</td><td>30 days</td><td>60 days</td><td>Custom</td></tr>
+      <tr><td>Digital scan storage</td><td>180 days</td><td>180 days</td><td>Unlimited</td><td>Custom</td></tr>
+      <tr><td>Automations, integrations, AI summaries</td><td>No (AI labels only)</td><td>Yes</td><td>Yes, plus rules, API and webhooks</td><td>Yes</td></tr>
+    </tbody>
+  </table></div>
+  <p class="meta">Source: US Global Mail pricing page <Src href={S.usgm} />. Included scans are "subject to our fair use policy." The page says Occasional is for mail that "arrives occasionally, not daily," and calls it "best for personal mail" <Src href={S.usgm} />.</p>
+
+  <h2>Why the price "varies by address"</h2>
+  <p>US Global Mail says "a premium address in Manhattan costs more to maintain than one in Houston," and you see the exact monthly price for a location before you commit <Src href={S.usgm} />. Its help center lists example addresses in Long Island City (New York), Houston, Concord (California), Miami, Middletown (Delaware), Washington, D.C., and Seattle <Src href={S.usgmAddr} />. The prices above are the ones on the pricing page.</p>
+
+  <h2>Add-ons and fees</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Fee</th><th>Price</th></tr></thead>
+    <tbody>
+      <tr><td>Extra open-and-scan beyond your plan's allowance</td><td>$3 each; discounted scan bundles available <Src href={S.usgm} /></td></tr>
+      <tr><td>Open-and-scan on Occasional</td><td>$2 per mail <Src href={S.usgm} /></td></tr>
+      <tr><td>Additional user</td><td>$25 per user, billed monthly <Src href={S.usgm} /></td></tr>
+      <tr><td>Extra recipient</td><td>$5 per recipient <Src href={S.usgm} /></td></tr>
+      <tr><td>Letter storage after the free days</td><td>$0.05 per letter per day <Src href={S.usgm} /> <Src href={S.usgmStorage} label="help" /></td></tr>
+      <tr><td>Package storage after the free days</td><td>$0.10 per lb per day <Src href={S.usgm} /> <Src href={S.usgmStorage} label="help" /></td></tr>
+      <tr><td>Check deposit</td><td>No handling fee, by mail or by uploading the scan to your bank; by mail, you pay shipping and any optional repacking <Src href={S.usgmCheck} /></td></tr>
+      <tr><td>Forwarding</td><td>No handling fee; you pay the shipping rate shown in the rate calculator <Src href={S.usgmFeatures} /> <Src href={S.usgmShipCost} label="rates" /></td></tr>
+      <tr><td>Shipping insurance</td><td>Free for the first $100 of package value <Src href={S.usgmFeatures} /></td></tr>
+      <tr><td>Shredding and junk discard</td><td>Free <Src href={S.usgm} /> <Src href={S.usgmFeatures} label="features" /></td></tr>
+      <tr><td>Form 1583 identity check</td><td>Optional virtual notary session "for a fee" during set-up; the fee isn't listed on the page <Src href={S.usgm1583} /></td></tr>
+    </tbody>
+  </table></div>
+  <p class="meta">On shipping, US Global Mail says its calculator shows negotiated FedEx, DHL and UPS rates, "except for USPS which does not offer discounts," and that the quote is an estimate until the items are packed <Src href={S.usgmShipCost} />. It also advertises "up to 80% off on retail shipping rates for most shippers" <Src href={S.usgmFeatures} />. That figure is the company's own claim.</p>
+
+  <h2>Which plan is cheaper for you</h2>
+  <p>The only thing Occasional charges for that Scale includes is opening mail. At $2 a letter <Src href={S.usgm} />:</p>
+  <ul>
+    <li><strong>Monthly billing:</strong> $25 + $2 × letters opened. Scale costs $65, so Occasional is cheaper until you open about <strong>20 letters a month</strong> ($25 + 20 × $2 = $65).</li>
+    <li><strong>Annual billing:</strong> $21 + $2 × letters opened against $49, so the break-even is <strong>14 letters a month</strong> ($21 + 14 × $2 = $49).</li>
+    <li>Scale's allowance is 360 opens a year, about 30 a month on average <Src href={S.usgm} />. Past that, each open is $3.</li>
+    <li>Teams makes sense when several people need their own access and permissions, or you need the API. One extra user on Occasional or Scale costs $25 a month <Src href={S.usgm} />.</li>
+  </ul>
+
+  <h2>Other things to know before you sign up</h2>
+  <ul>
+    <li><strong>Refunds:</strong> no long-term contracts, monthly plans cancel immediately, and "every plan includes a 30-day money-back guarantee" <Src href={S.usgm} />.</li>
+    <li><strong>Older plans:</strong> customers on discontinued plans keep them; "grandfathered plans keep all their existing features" <Src href={S.usgm} />.</li>
+    <li><strong>No registered agent:</strong> "We currently don't offer Registered Agent Service" <Src href={S.usgmUse} />. If you need one, see <a href="/virtual-mailbox-for-llc/">virtual mailboxes for an LLC</a>.</li>
+    <li><strong>Form 1583:</strong> the company pre-fills the form and reviews it within 1–3 business days. Each adult receiving mail signs their own form with two IDs <Src href={S.usgm1583} />.</li>
+    <li><strong>Incoming volume:</strong> US Global Mail says it allows "unlimited incoming mail on every plan" <Src href={S.usgmFeatures} />.</li>
+  </ul>
+
+  <ul>
+    <li><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /></li>
+  </ul>
+  <p>More: <a href="/us-global-mail-vs-traveling-mailbox/">US Global Mail vs Traveling Mailbox</a> · <a href="/us-global-mail-vs-virtual-post-mail/">US Global Mail vs Virtual Post Mail</a> · <a href="/virtual-mailbox-check-deposit-fees/">check deposit fees</a> · <a href="/virtual-mailbox-storage-fees/">storage fees</a> · <a href="/virtual-mailbox-pricing-comparison/">all providers compared</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

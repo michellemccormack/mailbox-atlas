@@ -1,0 +1,76 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Earth Class Mail Alternatives (Virtual Mail by LegalZoom): Cheaper Options, Priced Out';
+const description = 'Earth Class Mail, now Virtual Mail by LegalZoom, starts at $39 a month for 5 pieces of mail. What Traveling Mailbox, Virtual Post Mail, US Global Mail, iPostal1 and Stable cost for the same mail, plus check deposit fees, from each provider\'s own pricing page. Checked Dec 7, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-07"};
+---
+<Base title={title} description={description} updated="2026-12-07" schema={schema}>
+  <h1>Earth Class Mail alternatives</h1>
+  <p class="lede">Earth Class Mail is now sold as Virtual Mail by LegalZoom. Its Starter MailBox plan is $39 a month and covers 5 pieces of mail; each piece over the limit is $3. If that's more than you want to pay, here is what five other services charge for the same mail, from each company's own pricing page on December 7, 2026.</p>
+
+  <h2>What Virtual Mail (Earth Class Mail) charges now</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Plan</th><th>Price</th><th>Pieces of mail / month</th><th>Recipients</th><th>User seats</th></tr></thead>
+    <tbody>
+      <tr><td>Starter MailBox</td><td>$39/mo</td><td>5</td><td>2</td><td>1 (up to 2)</td></tr>
+      <tr><td>Essentials MailBox</td><td>$59/mo</td><td>25</td><td>5</td><td>3 (up to 10)</td></tr>
+      <tr><td>Premium MailBox</td><td>$119/mo</td><td>50</td><td>15</td><td>3 (up to 10)</td></tr>
+      <tr><td>Startup MailRoom</td><td>$179/mo</td><td>80</td><td>25</td><td>5</td></tr>
+      <tr><td>Business MailRoom</td><td>$299/mo</td><td>150</td><td>50</td><td>5</td></tr>
+    </tbody>
+  </table></div>
+  <p class="meta">Source: Virtual Mail pricing page <Src href={S.ecm} />. Mail is "received, opened and scanned with no extra fees" for documents of 20 pages or less, junk doesn't count, and each item over the plan limit is $3. Check deposit is $10 per check, or $39 a month for 5 checks plus $2 per extra check. Letters are stored free for 30 days and packages for 10 days <Src href={S.ecm} />. Full fee list: <a href="/earth-class-mail-pricing/">Earth Class Mail pricing</a>.</p>
+
+  <h2>The same mail, priced at six services</h2>
+  <p>Two cases: <strong>light</strong> is 5 letters a month, all opened (about 3 pages each). <strong>Busy</strong> is 25 letters a month, all opened (75 pages). Cheapest plan that fits, before postage.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Service</th><th>Light: 5 letters opened</th><th>Busy: 25 letters opened</th></tr></thead>
+    <tbody>
+      <tr><td>Virtual Mail (Earth Class Mail)</td><td>Starter: <strong>$39</strong></td><td>Essentials: <strong>$59</strong> (Starter would be $39 + 20 × $3 = $99) <Src href={S.ecm} /></td></tr>
+      <tr><td>Traveling Mailbox</td><td>Basic: <strong>$15</strong> (40 envelopes, 35 page scans)</td><td>Extended: <strong>$25</strong> (100 envelopes, 80 page scans) <Src href={S.tmb} /></td></tr>
+      <tr><td>Virtual Post Mail</td><td>Starter: <strong>$20</strong> (10 contents scans of up to 30 pages)</td><td>Plus: <strong>$35</strong> (unlimited envelopes, 50 contents scans) <Src href={S.vpmPricing} /></td></tr>
+      <tr><td>US Global Mail</td><td>Occasional: $25 + 5 × $2 = <strong>$35</strong> ($31 billed annually)</td><td>Scale: <strong>$65</strong> ($49 billed annually); 360 opens a year included <Src href={S.usgm} /></td></tr>
+      <tr><td>iPostal1 (business address plan)</td><td>$14.99 + 5 × $2.25 = <strong>$26.24</strong></td><td>$14.99 + 25 × $2.25 = $71.24, or <strong>$54.99</strong> with prepaid scan bundles ($30 for 20, $10 for 5) <Src href={S.ipVba} /></td></tr>
+      <tr><td>Stable</td><td>Grow: <strong>$49</strong> a month billed yearly</td><td>Grow: <strong>$49</strong> billed yearly (360 mail items a year) <Src href={S.stable} /></td></tr>
+    </tbody>
+  </table></div>
+  <p class="meta">US Global Mail prices are marked "*varies by address" <Src href={S.usgm} />, and iPostal1's "vary by Standard, Select, Premium, or Prestige mailbox locations" <Src href={S.ipVba} />. iPostal1's $2.25 scan covers up to 10 pages; its bundles are prepaid and non-refundable <Src href={S.ipVba} />. Stable's open-and-scan is free "subject to our Fair Use Policy"; its pricing page shows yearly-billed prices <Src href={S.stable} />.</p>
+
+  <h2>Check deposits compared</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Service</th><th>Check deposit fee</th></tr></thead>
+    <tbody>
+      <tr><td>Virtual Mail (Earth Class Mail)</td><td>$10 per check, or $39/mo with 5 checks included and $2 each after <Src href={S.ecm} /></td></tr>
+      <tr><td>US Global Mail</td><td>No handling fee; you pay shipping <Src href={S.usgmCheck} /></td></tr>
+      <tr><td>Traveling Mailbox</td><td>$4.95 per check + postage <Src href={S.tmb} /></td></tr>
+      <tr><td>Virtual Post Mail</td><td>$10 per deposit including one check and postage; $1.50 per extra check <Src href={S.vpmPricing} /></td></tr>
+      <tr><td>iPostal1</td><td>$4.95 for up to 5 checks, plus check scans and tracked shipping (most locations) <Src href={S.ipVba} /></td></tr>
+      <tr><td>Stable</td><td>Volume-based plans "as low as $3/check" <Src href={S.stable} /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>When to stay with Earth Class Mail</h2>
+  <ul>
+    <li>Your documents are long: scanning is included for anything of 20 pages or less, with $0.15 a page after that <Src href={S.ecm} />.</li>
+    <li>You want its AI summaries and the Claude and ChatGPT connectors it advertises, or its 52 street addresses across 43 states <Src href={S.ecm} />.</li>
+    <li>You're past 25 letters a month and already need several user seats: Essentials includes 3 <Src href={S.ecm} />.</li>
+  </ul>
+  <h2>Where each alternative fits</h2>
+  <ul>
+    <li><strong>Lowest bill for light mail:</strong> Traveling Mailbox ($15) or Virtual Post Mail ($20) <Src href={S.tmb} /> <Src href={S.vpmPricing} label="VPM" />.</li>
+    <li><strong>Lots of checks:</strong> US Global Mail charges no handling fee <Src href={S.usgmCheck} />.</li>
+    <li><strong>An LLC that needs a registered agent:</strong> Virtual Post Mail includes one in CA, DE, FL, NV and TX <Src href={S.vpmRa} />; Stable sells registered agent service at $25 a month per state <Src href={S.stable} />.</li>
+  </ul>
+  <ul>
+    <li><Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /></li>
+    <li><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></li>
+    <li><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /></li>
+    <li><Aff id="ipostal1" href="https://ipostal1.com/" text="iPostal1" /></li>
+    <li><Aff id="stable" href="https://www.usestable.com/" text="Stable" /></li>
+    <li><Aff id="earthclassmail" href="https://virtualmail.com/" text="Virtual Mail (Earth Class Mail)" /></li>
+  </ul>
+  <p>More: <a href="/earth-class-mail-pricing/">Earth Class Mail pricing</a> · <a href="/stable-vs-earth-class-mail/">Stable vs Earth Class Mail</a> · <a href="/cancel-virtual-mailbox/">how to cancel a virtual mailbox</a> · <a href="/switch-virtual-mailbox-location/">switching providers</a> · <a href="/virtual-mailbox-pricing-comparison/">all providers compared</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
