@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Anytime Mailbox vs Traveling Mailbox: Per-Location Pricing or One $15 Plan?';
+const description = 'Anytime Mailbox prices vary by mail center ($5.99 to $14.99 entry plans at five addresses we checked); Traveling Mailbox is $15 a month for 40 envelopes and 35 page scans, with $2-per-shipment forwarding and $4.95 check deposits. From both companies\' own pages. Checked Dec 8, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-08"};
+---
+<Base title={title} description={description} updated="2026-12-08" schema={schema}>
+  <h1>Anytime Mailbox vs Traveling Mailbox</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Traveling Mailbox has one price list: the Basic plan is $15 a month for 40 incoming envelopes, 35 page scans and 3 recipients, with forwarding at postage + $2 per shipment <Src href={S.tmb} />. Anytime Mailbox lets each local mail center set its own plans, so an entry plan can cost less than $15 but include fewer scans, one recipient, or a per-page fee <Src href={S.atm} /> <Src href={S.atmNy38} label="example" />. If you open several letters a month, Traveling Mailbox is usually the simpler bill; if you just need an address in a specific city, Anytime Mailbox can be cheaper.</p></div>
+  <p class="lede">We read Traveling Mailbox's pricing page, Anytime Mailbox's FAQ and five Anytime Mailbox location pages on December 8, 2026. Anytime Mailbox numbers apply to those addresses only.</p>
+
+  <h2>Side by side</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>Anytime Mailbox</th><th>Traveling Mailbox</th></tr></thead>
+    <tbody>
+      <tr><td>Entry price</td><td>Set per location; "cheapest" $4.99, average $9.99 a month <Src href={S.atm} /></td><td>Basic $15 a month; Extended $25; Small Business $55 <Src href={S.tmb} /></td></tr>
+      <tr><td>Mail and scans included</td><td>Per location (for example 30 items and 5 pages a month at Sanford, FL) <Src href={S.atmSanfordFl} /></td><td>40 envelopes and 35 page scans on Basic; junk you mark doesn't count <Src href={S.tmb} /></td></tr>
+      <tr><td>Over the allowance</td><td>Set by the operator, shown under "Full Details" <Src href={S.atm} /></td><td>$0.25 per extra envelope, $0.50 per extra page scan <Src href={S.tmb} /></td></tr>
+      <tr><td>Unused scans</td><td>—</td><td>Roll over on Extended and Small Business <Src href={S.tmb} /></td></tr>
+      <tr><td>Recipients on the entry plan</td><td>1 or 2 at the locations we checked <Src href={S.atmFwb} /> <Src href={S.atmNy38} label="NYC" /></td><td>3 on Basic <Src href={S.tmb} /></td></tr>
+      <tr><td>Forwarding</td><td>$4.95 to $5.00 per item or shipping bundle at the five locations <Src href={S.atmAustin} /> <Src href={S.atmArlington} label="Arlington" /></td><td>Postage + $2 per shipment, not per piece <Src href={S.tmb} /></td></tr>
+      <tr><td>Check deposit</td><td>"Select locations"; fee set by the location <Src href={S.atm} /></td><td>$4.95 per check + postage <Src href={S.tmb} /></td></tr>
+      <tr><td>Physical mail storage</td><td>Free period "varies by location" <Src href={S.atmFaq} /></td><td>30 days free, then shredded unless you hold it ($1 per envelope per month) <Src href={S.tmb} /></td></tr>
+      <tr><td>Package storage</td><td>—</td><td>30 days free, then $0.10 per lb per day <Src href={S.tmb} /></td></tr>
+      <tr><td>Scan storage</td><td>As long as the account is active <Src href={S.atmFaq} /></td><td>Unlimited cloud storage until you delete <Src href={S.tmb} /></td></tr>
+      <tr><td>Shredding</td><td>Offered as an option <Src href={S.atmFaq} /></td><td>Free <Src href={S.tmb} /></td></tr>
+      <tr><td>Annual billing</td><td>Yearly price per plan, set by the location <Src href={S.atmNy38} /></td><td>2 months free on annual plans <Src href={S.tmb} /></td></tr>
+      <tr><td>Discounts</td><td>—</td><td>10% monthly discount for active-duty military and veterans <Src href={S.tmb} /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Five Anytime Mailbox entry plans against the $15 Traveling Mailbox Basic</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Anytime Mailbox location</th><th>Entry plan</th><th>What it includes</th></tr></thead>
+    <tbody>
+      <tr><td>Fort Walton Beach, FL</td><td>$5.99 a month</td><td>Address only: no open-and-scan, 1 recipient <Src href={S.atmFwb} /></td></tr>
+      <tr><td>Austin, TX</td><td>$7.99 a month</td><td>$1.44 per incoming item, $0.18 per scan, 1 recipient <Src href={S.atmAustin} /></td></tr>
+      <tr><td>Sanford, FL</td><td>$9.99 a month</td><td>30 items, 5 scanned pages, 1 recipient <Src href={S.atmSanfordFl} /></td></tr>
+      <tr><td>New York, NY (W 38th St)</td><td>$9.99 a month</td><td>30 items, $1.00 per scanned page, 2 recipients <Src href={S.atmNy38} /></td></tr>
+      <tr><td>Arlington, VA</td><td>$14.99 a month</td><td>60 items, $1.00 per scan, 2 recipients <Src href={S.atmArlington} /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Worked example: 25 letters, 6 opened at about 3 pages each, one shipment</h2>
+  <p>Totals for Anytime Mailbox use the fees on each location card; shipping costs aren't included.</p>
+  <ul>
+    <li><strong>Traveling Mailbox Basic:</strong> 25 envelopes and 18 page scans fit inside 40 and 35, so $15 + postage + $2 for the shipment = <strong>$17 + postage</strong> <Src href={S.tmb} />.</li>
+    <li><strong>Anytime Mailbox, New York W 38th St Bronze:</strong> $9.99 + 18 pages × $1.00 + $5.00 shipping bundle = <strong>$32.99</strong> <Src href={S.atmNy38} />.</li>
+    <li><strong>Anytime Mailbox, Austin "Address Pro" ($12.99):</strong> 60 items and 60 open-and-scans included, forwarding $4.95 each = <strong>$17.94</strong> <Src href={S.atmAustin} />.</li>
+  </ul>
+  <p>The cheapest Anytime Mailbox plan wins only when you need an address and rarely open mail. Once you scan a handful of letters, a flat allowance like Traveling Mailbox's is easier to predict.</p>
+
+  <h2>Which to pick</h2>
+  <ul>
+    <li><strong>Pick Traveling Mailbox</strong> for one predictable price, free shredding, scan rollover on the bigger plans, $2-per-shipment forwarding, or the military discount <Src href={S.tmb} />.</li>
+    <li><strong>Pick Anytime Mailbox</strong> if you need an address in a specific city or neighborhood, want in-person pickup at a local center (most locations allow it) <Src href={S.atmFaq} />, or need only an address with almost no scanning.</li>
+  </ul>
+  <ul>
+    <li><Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /></li>
+    <li><Aff id="anytimemailbox" href="https://www.anytimemailbox.com/l/usa" text="Anytime Mailbox locations" /></li>
+  </ul>
+  <p>More: <a href="/anytime-mailbox-pricing/">Anytime Mailbox pricing</a> · <a href="/traveling-mailbox-pricing/">Traveling Mailbox pricing</a> · <a href="/anytime-mailbox-vs-us-global-mail/">Anytime Mailbox vs US Global Mail</a> · <a href="/anytime-mailbox-vs-postscan-mail/">Anytime Mailbox vs PostScan Mail</a> · <a href="/virtual-mailbox-forwarding-fees/">forwarding fees</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

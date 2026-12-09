@@ -1,0 +1,67 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Anytime Mailbox vs US Global Mail: Per-Location Plans or One Price List?';
+const description = 'Anytime Mailbox plans are set by each local mail center (we saw $5.99 to $69.99 a month across five locations tonight); US Global Mail starts at $25 a month ($21 billed annually) with free check deposits. Fees, scans, storage and refunds from both companies\' own pages. Checked Dec 8, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-08"};
+---
+<Base title={title} description={description} updated="2026-12-08" schema={schema}>
+  <h1>Anytime Mailbox vs US Global Mail</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Anytime Mailbox is a marketplace of independent mail centers, so the price, scan allowance and fees depend on the address you pick. Its own FAQ says the cheapest plans are $4.99 and the average is $9.99 a month <Src href={S.atm} />. US Global Mail runs its own facilities and publishes one price list: $25 a month, or $21 a month billed annually, on its entry plan, with check deposits at no handling fee <Src href={S.usgm} />. Pick Anytime Mailbox for the lowest price or a specific city; pick US Global Mail for predictable fees and checks.</p></div>
+  <p class="lede">We read both companies' pricing pages and five Anytime Mailbox location pages on December 8, 2026. Anytime Mailbox figures below are for those exact addresses; other locations will differ.</p>
+
+  <h2>Side by side</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>Anytime Mailbox</th><th>US Global Mail</th></tr></thead>
+    <tbody>
+      <tr><td>Who sets the price</td><td>Each mail center operator; plans and extra-action fees shown per location <Src href={S.atm} /></td><td>US Global Mail; entry price "*varies by address" <Src href={S.usgm} /></td></tr>
+      <tr><td>Entry price</td><td>"Cheapest" $4.99, average $9.99 a month, vanity addresses up to $50 <Src href={S.atm} /></td><td>Occasional $25 a month, $21 billed annually <Src href={S.usgm} /></td></tr>
+      <tr><td>Locations</td><td>2,103 U.S. locations listed in the site's location menu tonight <Src href={S.atmLocations} /></td><td>Address chosen at signup; price shown before you commit <Src href={S.usgm} /></td></tr>
+      <tr><td>Opening and scanning</td><td>Per location: included pages, or a per-item or per-page fee <Src href={S.atmNy38} /></td><td>$2 per mail on Occasional; 360 a year on Scale ($65, or $49 annually); $3 per extra open-and-scan <Src href={S.usgm} /></td></tr>
+      <tr><td>Check deposit</td><td>"Select locations offer check deposit"; fee set by the location <Src href={S.atm} /></td><td>"Free check deposits" on every plan <Src href={S.usgm} /> <Src href={S.usgmCheck} label="how it works" /></td></tr>
+      <tr><td>Recipients</td><td>1 or 2 on the entry plans we checked <Src href={S.atmFwb} /> <Src href={S.atmNy38} label="NYC" /></td><td>5 on Occasional; $5 per extra recipient <Src href={S.usgm} /></td></tr>
+      <tr><td>Physical storage</td><td>Free period "varies by location" <Src href={S.atmFaq} /></td><td>30 days, then $0.05 per mail per day and $0.10 per lb per day for packages <Src href={S.usgm} /></td></tr>
+      <tr><td>Scan storage</td><td>Kept as long as the account is active <Src href={S.atmFaq} /></td><td>180 days on Occasional and Scale; unlimited on Teams <Src href={S.usgm} /></td></tr>
+      <tr><td>Refunds</td><td>Full refund within 30 days only if the mailbox hasn't received mail or been used <Src href={S.atmFaq} /></td><td>30-day money-back guarantee <Src href={S.usgm} /></td></tr>
+      <tr><td>Minimum term</td><td>One month <Src href={S.atmFaq} /></td><td>No long-term contracts <Src href={S.usgm} /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>What five Anytime Mailbox addresses cost tonight</h2>
+  <p>These are the entry plans shown on each location page on December 8, 2026. Monthly price first, yearly price in brackets.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Location</th><th>Entry plan</th><th>Mail included</th><th>Scanning</th><th>Forwarding fee</th></tr></thead>
+    <tbody>
+      <tr><td>Fort Walton Beach, FL (1992 Lewis Turner Blvd)</td><td>Address Only+ $5.99 ($59.99)</td><td>Incoming mail at $0.00 each</td><td>Not available on this plan</td><td>$5.00 per shipping bundle <Src href={S.atmFwb} /></td></tr>
+      <tr><td>Austin, TX (605 W 9th St)</td><td>Just an Address $7.99 ($79.90)</td><td>$1.44 per item</td><td>$0.18 each</td><td>$5.00 each <Src href={S.atmAustin} /></td></tr>
+      <tr><td>Sanford, FL (411 W 1st St)</td><td>Bronze+ $9.99 ($109.99)</td><td>30 a month</td><td>5 pages a month</td><td>$5.00 per shipping bundle <Src href={S.atmSanfordFl} /></td></tr>
+      <tr><td>New York, NY (307 W 38th St)</td><td>Bronze $9.99 ($109.99)</td><td>30 a month</td><td>$1.00 per page</td><td>$5.00 per shipping bundle <Src href={S.atmNy38} /></td></tr>
+      <tr><td>Arlington, VA (1550 Wilson Blvd)</td><td>Silver $14.99 ($164.99)</td><td>60 a month</td><td>$1.00 each</td><td>$5.00 per shipping bundle <Src href={S.atmArlington} /></td></tr>
+    </tbody>
+  </table></div>
+  <p>Fees for overage, storage, shredding and check deposits sit under each plan's "Full Details" link on the location page, so read that before you sign up <Src href={S.atm} />.</p>
+
+  <h2>Worked example: 20 letters a month, 5 opened (about 3 pages each)</h2>
+  <ul>
+    <li><strong>Anytime Mailbox, Austin "Address Pro":</strong> $12.99 a month covers 60 incoming items and 60 open-and-scans <Src href={S.atmAustin} />. Total <strong>$12.99</strong>.</li>
+    <li><strong>Anytime Mailbox, New York Bronze:</strong> $9.99 + 15 pages × $1.00 = <strong>$24.99</strong> <Src href={S.atmNy38} />.</li>
+    <li><strong>US Global Mail Occasional:</strong> $25 + 5 × $2 = <strong>$35</strong> monthly, or $21 + $10 = <strong>$31</strong> billed annually <Src href={S.usgm} />.</li>
+  </ul>
+  <p>Add one check a month and the gap narrows: US Global Mail charges no handling fee to deposit it <Src href={S.usgmCheck} />, while at Anytime Mailbox the fee, and whether the location offers deposits at all, depends on the mail center <Src href={S.atm} />.</p>
+
+  <h2>Can I use either address for an LLC or a bank?</h2>
+  <p>Anytime Mailbox says it doesn't recommend using its address as your official business address, because some states and institutions restrict it <Src href={S.atmFaq} />. US Global Mail lists what its address can and can't be used for on its help center <Src href={S.usgmUse} />. For the state rules themselves, see <a href="/virtual-mailbox-for-llc/">virtual mailbox for an LLC</a> and <a href="/virtual-mailbox-for-bank-account/">opening a bank account</a>.</p>
+
+  <h2>Which to pick</h2>
+  <ul>
+    <li><strong>Pick Anytime Mailbox</strong> if you need a particular city, want the lowest monthly bill, or get little mail and rarely open it. Compare the full plan at two or three nearby locations, not just the "from" price.</li>
+    <li><strong>Pick US Global Mail</strong> if you deposit checks, want five recipient names on the entry plan, or want the same fee list wherever your address is <Src href={S.usgm} />.</li>
+  </ul>
+  <ul>
+    <li><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /></li>
+    <li><Aff id="anytimemailbox" href="https://www.anytimemailbox.com/l/usa" text="Anytime Mailbox locations" /></li>
+  </ul>
+  <p>More: <a href="/anytime-mailbox-pricing/">Anytime Mailbox pricing</a> · <a href="/us-global-mail-pricing/">US Global Mail pricing</a> · <a href="/anytime-mailbox-vs-traveling-mailbox/">Anytime Mailbox vs Traveling Mailbox</a> · <a href="/cheapest-virtual-mailbox/">cheapest virtual mailbox</a> · <a href="/virtual-mailbox-check-deposit-fees/">check deposit fees</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
