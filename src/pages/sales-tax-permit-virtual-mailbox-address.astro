@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import { S } from '../data/sources.js';
+const title = 'Sales Tax Permit With a Virtual Mailbox: Which Address Goes Where (Texas, Florida, Missouri)';
+const description = 'State sales tax applications ask for two addresses: a mailing address, where a virtual mailbox usually fits, and a physical business location, which must be where you actually operate. What the Texas AP-201, Florida DR-1 and Missouri Form 2643 say. Checked Dec 8, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-08"};
+---
+<Base title={title} description={description} updated="2026-12-08" schema={schema}>
+  <h1>Sales tax permit with a virtual mailbox: which address goes where</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Use the virtual mailbox as the <strong>mailing address</strong>, where returns and notices are sent. Don't use it as the <strong>business location</strong>: Texas, Florida and Missouri all ask for a physical address there, and none accepts a P.O. box in that field <Src href={S.txAp201} /> <Src href={S.flDr1} label="FL" /> <Src href={S.moForm2643} label="MO" />. Texas's form even tells you to include your box number if you get mail at a "commercial mail center" <Src href={S.txAp201} />.</p></div>
+  <p class="lede">We read each state's current paper registration form on December 8, 2026: Texas Form AP-201 (Rev. 7-26), Florida Form DR-1 (R. 01/26) and Missouri Form 2643 (Revised 02-2026). The online applications ask for the same information. This isn't tax advice.</p>
+
+  <h2>Three states at a glance</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>Mailing address</th><th>Business location</th><th>Records address</th></tr></thead>
+    <tbody>
+      <tr><td>Texas (AP-201)</td><td>Street, P.O. box or rural route allowed; at a commercial mail center, include the "postal mailbox number" <Src href={S.txAp201} /></td><td>Each Texas "place of business": a physical location where you sell; "Do NOT use P.O. Box address." No physical place of business? The form says to skip that section <Src href={S.txAp201} /></td><td>—</td></tr>
+      <tr><td>Florida (DR-1)</td><td>"Where tax returns and other correspondence for your business are to be mailed" <Src href={S.flDr1} /></td><td>"Street address of the business location or Florida rental property - Do not use PO Box or Rural Route Numbers" <Src href={S.flDr1} /></td><td>—</td></tr>
+      <tr><td>Missouri (2643)</td><td>Street, rural route or P.O. box; reporting forms and notices go here <Src href={S.moForm2643} /></td><td>Physical location; no P.O. box or rural route; printed on your retail sales license <Src href={S.moForm2643} /></td><td>Where you store tax records; "do not use a P.O. Box" <Src href={S.moForm2643} /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Why a virtual mailbox fits the mailing line but not the location line</h2>
+  <p>A virtual mailbox is a street address at a mail center that receives mail for you under USPS Form 1583. It isn't where you sell, keep inventory or keep books. The location questions on these forms are about that physical place:</p>
+  <ul>
+    <li><strong>Texas</strong> defines the place of business as "a physical location operated for the purpose of selling taxable items where sales personnel receive three or more orders for taxable items during the calendar year" <Src href={S.txAp201} />.</li>
+    <li><strong>Missouri</strong> prints the location address on your license and uses it, with city-limit and district questions, to set the tax rate you collect <Src href={S.moForm2643} />.</li>
+    <li><strong>Florida</strong> asks for the Florida county of the business location next to the street address <Src href={S.flDr1} />.</li>
+  </ul>
+  <p>Missouri says its city-limit and district questions "ensure we register you to collect and remit the correct tax rate" <Src href={S.moForm2643} />, which only works if the location is where you really operate.</p>
+
+  <h2>Selling online from home?</h2>
+  <p>The forms still want the real location. Texas lets sellers without a physical place of business in Texas skip the place-of-business section and answer the questions that follow instead <Src href={S.txAp201} />. In Florida and Missouri, the location line asks where the business actually is <Src href={S.flDr1} /> <Src href={S.moForm2643} label="MO" />. A virtual mailbox on the mailing line keeps state notices out of your home mailbox and lets you read them as scans while you travel.</p>
+
+  <h2>Changing addresses later</h2>
+  <p>Florida's application says you must notify the Department of Revenue of any change in business location, mailing address or contact information <Src href={S.flDr1} />. If you move your mailing address to a virtual mailbox after you register, update it with each state where you hold a permit. Platforms that collect tax for you have separate address checks; see <a href="/virtual-mailbox-etsy-ebay-shopify/">Etsy, eBay and Shopify</a>.</p>
+
+  <p>More: <a href="/virtual-mailbox-for-llc/">virtual mailbox for an LLC</a> · <a href="/virtual-mailbox-address-w9-1099/">W-9 and 1099 address</a> · <a href="/form-1583-for-business/">Form 1583 for a business</a> · <a href="/best-virtual-mailbox-for-small-business/">best mailbox for a small business</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

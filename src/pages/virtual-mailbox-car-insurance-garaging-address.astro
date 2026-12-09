@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import { S } from '../data/sources.js';
+const title = 'Car Insurance With a Virtual Mailbox: Mailing Address vs Garaging Address';
+const description = 'Your insurer can mail your policy to a virtual mailbox, but the garaging address must be where the car is actually kept. What the Massachusetts, Delaware and New Jersey insurance regulators say, including $2,500 New Jersey penalties for false garaging addresses. Checked Dec 8, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-08"};
+---
+<Base title={title} description={description} updated="2026-12-08" schema={schema}>
+  <h1>Car insurance with a virtual mailbox: mailing address vs garaging address</h1>
+  <div class="answer"><p><strong>Short answer:</strong> A virtual mailbox can be where your insurer sends bills, ID cards and renewal notices. It can't be your garaging address unless the car is really kept there. State insurance regulators treat the garaging location as a rating fact: Massachusetts lets insurers use the "principal place of garaging" to set your rate and may let them refuse claims under optional coverages if it's false <Src href={S.maAutoBasics} />, Delaware lists falsely reporting where a vehicle is normally garaged as insurance fraud <Src href={S.deInsFraud} />, and New Jersey has fined drivers $2,500 for it <Src href={S.njFraud2025} />.</p></div>
+  <p class="lede">This page uses consumer and enforcement pages from three state insurance regulators, read on December 8, 2026. It isn't legal advice; your policy and your state's rules control.</p>
+
+  <h2>Two addresses on one policy</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>Mailing address</th><th>Garaging address</th></tr></thead>
+    <tbody>
+      <tr><td>What it's for</td><td>Where the insurer sends your policy documents and bills</td><td>Where the car is normally kept; used to price the policy <Src href={S.deInsFraud} /></td></tr>
+      <tr><td>Can it be a virtual mailbox?</td><td>Usually, if your insurer accepts it</td><td>Only if the car is actually kept there, which is rarely true at a mail center</td></tr>
+      <tr><td>If it's wrong</td><td>You miss mail</td><td>Possible claim refusals or fraud penalties, by state <Src href={S.maAutoBasics} /> <Src href={S.njFraud2025} label="NJ" /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>What three states say</h2>
+  <h3>Massachusetts</h3>
+  <ul>
+    <li>Insurers "may use the principal place of garaging in determining your rate, but not for underwriting" <Src href={S.maAutoBasics} />.</li>
+    <li>If you give false, misleading or incomplete information about the place of garaging, "your insurer may refuse to pay your claims under any or all of the Optional Insurance Parts of your policy" <Src href={S.maAutoBasics} />.</li>
+    <li>Changing your car's garaging location can increase your premium <Src href={S.maAutoBasics} />. Insurers can't deny you a policy based on the principal place of garaging <Src href={S.maAutoRights} />.</li>
+  </ul>
+  <h3>Delaware</h3>
+  <ul>
+    <li>The Department of Insurance lists "falsely reporting where your vehicle is normally garaged" as application fraud. Its example: insuring a car at a friend's or relative's Delaware address when you live in another state, to save on premiums <Src href={S.deInsFraud} />.</li>
+  </ul>
+  <h3>New Jersey</h3>
+  <ul>
+    <li>The Bureau of Fraud Deterrence publishes its consent orders. Many 2025 orders involve drivers who gave a New Jersey garaging address for a car kept in New York, typically with a $2,500 civil penalty; for example, Order #25-55634-31, dated December 3, 2025 <Src href={S.njFraud2025} />.</li>
+  </ul>
+
+  <h2>If you use a virtual mailbox, do this</h2>
+  <ol>
+    <li>Give your insurer the virtual mailbox as the <strong>mailing</strong> address, if it accepts one.</li>
+    <li>Give the address where the car is actually parked most nights as the <strong>garaging</strong> address.</li>
+    <li>Tell your insurer when the garaging location changes, for example after a move or when a child takes the car to school. Massachusetts warns that changing the garaging location can change your premium <Src href={S.maAutoBasics} />.</li>
+    <li>Keep the registration consistent: your state motor vehicle agency has its own address rules. See <a href="/virtual-mailbox-vehicle-registration/">registering a car at a mailbox address</a>.</li>
+  </ol>
+
+  <h2>What about full-time RVers and travelers?</h2>
+  <p>If there's no fixed place the vehicle is kept, ask your insurer how it rates a vehicle without one; the rules above assume a real location. For domicile and mail options on the road, see <a href="/virtual-mailbox-for-rvers/">virtual mailbox for RVers</a>, and for the license itself, <a href="/virtual-mailbox-drivers-license/">driver's license address rules</a>.</p>
+
+  <p>More: <a href="/virtual-mailbox-vehicle-registration/">vehicle registration</a> · <a href="/virtual-mailbox-drivers-license/">driver's license</a> · <a href="/change-address-to-virtual-mailbox/">changing your address to a mailbox</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
