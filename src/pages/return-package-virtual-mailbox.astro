@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Returning a Package or Letter From a Virtual Mailbox: Fees and How It Works';
+const description = 'Sent something back from a virtual mailbox? Return-to-sender fees by provider: US Global Mail $5 per package with a prepaid label, Virtual Post Mail $5 for the first two packages per billing cycle then $10, letters free at both. Plus the USPS rule on refusing mail unopened. Checked Dec 9, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-09"};
+---
+<Base title={title} description={description} updated="2026-12-09" schema={schema}>
+  <h1>Returning a package or letter from a virtual mailbox</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Request the return from your online mailbox and upload the retailer's prepaid return label; the mail center prints it and puts it on the package. US Global Mail charges $5 per package return with a prepaid label and nothing for letters <Src href={S.usgmRts} />. Virtual Post Mail charges $5 per package for the first two returns in a billing cycle and $10 after that <Src href={S.vpmCustomPricing} />, with no fee for letters <Src href={S.vpmReturnSender} />. Traveling Mailbox handles returns the same way but doesn't publish a fee on its return article <Src href={S.tmbReturnPkg} />. Keep the item unopened if you want it returned without new postage <Src href={S.dmm508} />.</p></div>
+  <p class="lede">We read each provider's help-center article on returns, Virtual Post Mail's custom pricing page and the USPS Domestic Mail Manual section on refused mail on December 9, 2026.</p>
+
+  <h2>Return fees by provider</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>Letters</th><th>Packages</th><th>Without a prepaid label</th></tr></thead>
+    <tbody>
+      <tr><td>US Global Mail</td><td>Free, no label needed <Src href={S.usgmRts} /></td><td>$5 labeling fee with the prepaid return label you upload <Src href={S.usgmRts} /></td><td>Shipping fees apply and the item ships on a newly generated label <Src href={S.usgmRts} /></td></tr>
+      <tr><td>Virtual Post Mail</td><td>$0 <Src href={S.vpmReturnSender} /></td><td>$5 per package for the first 2 returns per billing cycle; $10 per package after that <Src href={S.vpmCustomPricing} /></td><td>—</td></tr>
+      <tr><td>Traveling Mailbox</td><td>—</td><td>Upload a return label; staff print and apply it <Src href={S.tmbReturnPkg} /></td><td>Contact the sender first, then Traveling Mailbox; "Ask about any applicable return-service or postage charges rather than assuming the return is free" <Src href={S.tmbReturnPkg} /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>How a return works</h2>
+  <ol>
+    <li><strong>Get a label from the sender.</strong> Traveling Mailbox notes that a QR code or store drop-off code "is not necessarily a printable shipping label," so ask the retailer for a printable one <Src href={S.tmbReturnPkg} />. Virtual Post Mail says Amazon returns must be started with Amazon first, which gives you the label to send in <Src href={S.vpmReturnSender} />.</li>
+    <li><strong>Request the return in your mailbox.</strong> At Traveling Mailbox, open the package's blue Request Action menu, choose return and upload the label <Src href={S.tmbReturnPkg} />. At US Global Mail, tick the item and submit; the request shows up on your Shipments page <Src href={S.usgmRts} />. At Virtual Post Mail, contact support with the item's 12-digit number <Src href={S.vpmReturnSender} />.</li>
+    <li><strong>Arrange any refund with the retailer.</strong> Traveling Mailbox says its return service "does not determine whether a retailer will accept a return or issue a refund" <Src href={S.tmbReturnPkg} />.</li>
+  </ol>
+
+  <h2>Return to sender without a label</h2>
+  <p>US Global Mail hands return-to-sender items back to the carrier that delivered them within 48 hours of your request. It warns that carriers don't track these returns unless they go with a return label, and that USPS returns can take up to 4 weeks <Src href={S.usgmRts} />. For anything you need proof of, it suggests shipping it back on a new label instead <Src href={S.usgmRts} />.</p>
+  <p>US Global Mail doesn't accept third-party billing accounts; the one exception is a return to sender, where the package needs the sender's prepaid return label <Src href={S.usgmPrepaidLabels} />.</p>
+
+  <h2>Don't open it if you want to refuse it</h2>
+  <p>USPS lets an addressee mark a delivered piece "Refused" and return it "if the piece or any attachment is not opened." Mail that can't be refused that way goes back only in a new envelope or wrapper with a correct address and new postage. Registered Mail, insured, Certified Mail, COD and Adult Signature pieces can't be refused and returned postage-free after delivery <Src href={S.dmm508} />. Virtual Post Mail says the same in practice: "Once an mail item is opened, couriers will no longer accept it for return" <Src href={S.vpmReturnSender} />. So if a package might go back, don't ask for an open-and-scan first.</p>
+
+  <h2>Mind the storage clock</h2>
+  <p>While you wait for a label, the package sits in storage. Traveling Mailbox gives 30 days free, then charges $0.10 per pound per day; its example is $5 for a 5-pound package held 10 extra days <Src href={S.tmbPkgHold} />. Compare storage rules across providers on <a href="/virtual-mailbox-storage-fees/">virtual mailbox storage fees</a>.</p>
+
+  <ul>
+    <li><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /></li>
+    <li><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></li>
+    <li><Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /></li>
+  </ul>
+  <p>More: <a href="/virtual-mailbox-packages/">packages at a virtual mailbox</a> · <a href="/virtual-mailbox-forwarding-fees/">forwarding fees</a> · <a href="/virtual-mailbox-junk-mail/">junk mail</a> · <a href="/shop-us-stores-from-abroad/">shopping U.S. stores from abroad</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

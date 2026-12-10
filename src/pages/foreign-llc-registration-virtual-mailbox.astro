@@ -1,0 +1,49 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Registering Your LLC in Another State (Foreign Qualification): Which Address Can Be a Virtual Mailbox?';
+const description = 'Foreign LLC registration forms in California (LLC-5), Florida (CR2E027) and Texas (Form 304) ask for a principal office, a mailing address and an in-state registered agent street address. What each form allows, the filing fees, and where a virtual mailbox or bundled registered agent fits. Checked Dec 9, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-09"};
+---
+<Base title={title} description={description} updated="2026-12-09" schema={schema}>
+  <h1>Registering your LLC in another state: which address can be a virtual mailbox?</h1>
+  <div class="answer"><p><strong>Short answer:</strong> On a foreign LLC registration, a virtual mailbox fits best on the <strong>mailing address</strong> line. The <strong>principal office</strong> is your LLC's real main office, and California and Florida ask for a street address there <Src href={S.caLlc5} /> <Src href={S.flCr2e027} label="FL" />. Every state also needs a <strong>registered agent</strong> with a street address inside that state; a P.O. box isn't accepted <Src href={S.caLlc5} /> <Src href={S.flCr2e027} label="FL" /> <Src href={S.txForm304} label="TX" />. Some mailbox and virtual office companies bundle a registered agent in the same state as the address.</p></div>
+  <p class="lede">An LLC formed in one state registers as a "foreign" LLC to do business in another. We read the current state forms on December 9, 2026: California Form LLC-5 (REV 11/2023), Florida Form CR2E027 (1/19) and Texas Form 304 (Revised 09/26). Most filers use the states' online systems, which ask for the same information. This isn't legal advice.</p>
+
+  <h2>Three states at a glance</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>California (LLC-5)</th><th>Florida (CR2E027)</th><th>Texas (Form 304)</th></tr></thead>
+    <tbody>
+      <tr><td>Filing fee</td><td>$70 <Src href={S.caLlc5} /></td><td>$100 application + $25 registered agent designation <Src href={S.flCr2e027} /></td><td>$750 <Src href={S.txForm304} /></td></tr>
+      <tr><td>Principal office</td><td>"Street Address of Principal Office - Do not enter a P.O. Box"; can't be "in care of" an individual or entity <Src href={S.caLlc5} /></td><td>"Street Address of Principal Office" <Src href={S.flCr2e027} /></td><td>"The principal office address"; the form doesn't say street only <Src href={S.txForm304} /></td></tr>
+      <tr><td>Principal office in the state</td><td>Separate line, "if any"; no P.O. box <Src href={S.caLlc5} /></td><td>—</td><td>—</td></tr>
+      <tr><td>Mailing address</td><td>Separate line if different from the principal office <Src href={S.caLlc5} /></td><td>Separate "Mailing Address" field <Src href={S.flCr2e027} /></td><td>—</td></tr>
+      <tr><td>Registered agent address</td><td>California street address; "Do not enter a P.O. Box" (or name a registered corporate agent) <Src href={S.caLlc5} /></td><td>Florida street address; "P.O. Box NOT acceptable" <Src href={S.flCr2e027} /></td><td>Texas "Street Address" of the registered agent and registered office <Src href={S.txForm304} /></td></tr>
+      <tr><td>Proof from home state</td><td>Current Certificate of Good Standing <Src href={S.caLlc5} /></td><td>Certificate of existence no more than 90 days old <Src href={S.flCr2e027} /></td><td>Certifies the LLC "currently exists as a valid limited liability company" in its home state <Src href={S.txForm304} /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Principal office: your real main office</h2>
+  <p>The principal office is where the LLC is actually run, which may be in your home state. California's LLC-5 says the principal office lines "cannot be a P.O. Box or 'in care of' an individual or entity" <Src href={S.caLlc5} />, and Florida's form labels the field "Street Address of Principal Office" <Src href={S.flCr2e027} />. A virtual mailbox is a street address at a mail center, not your office, so treat these lines as asking where the business really operates. For how states treat mailbox addresses on formation filings, see <a href="/virtual-mailbox-for-llc/">virtual mailbox for an LLC</a>.</p>
+
+  <h2>Mailing address: where a virtual mailbox fits</h2>
+  <p>California and Florida both give the mailing address its own line <Src href={S.caLlc5} /> <Src href={S.flCr2e027} label="FL" />. That's where state notices go, including Florida's annual report reminders: the form says the report is filed online between January 1 and May 1, costs $138.75, and draws a $400 late fee after May 1 <Src href={S.flCr2e027} />. California's form also warns that registered LLCs "may have to pay minimum $800 tax" to the Franchise Tax Board each year <Src href={S.caLlc5} />. A virtual mailbox that scans those letters keeps deadlines from slipping while you're in another state.</p>
+
+  <h2>Registered agent: must be in the new state</h2>
+  <p>Each form asks for an agent with a street address in that state: California says "Must include agent's full name and California street address" unless you name a registered corporate agent <Src href={S.caLlc5} />; Florida says "P.O. Box NOT acceptable" <Src href={S.flCr2e027} />; Texas asks for the "Street Address" of the registered office <Src href={S.txForm304} />. If you don't live in the new state, you'll need a registered agent service there. Two companies we track bundle one with an address in the same state:</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Provider</th><th>Registered agent</th><th>States</th><th>Address plan price</th></tr></thead>
+    <tbody>
+      <tr><td>Virtual Post Mail</td><td>Free with all mailbox plans; mailbox must be in the same state and the business added as a recipient <Src href={S.vpmRa} /></td><td>California, Nevada, Delaware, Florida, Texas <Src href={S.vpmRa} /></td><td>From $20 a month <Src href={S.vpmPricing} /></td></tr>
+      <tr><td>Opus Virtual Offices</td><td>$10 a month add-on, in the state where you secured your office <Src href={S.opusServices} /></td><td>States where Opus has locations <Src href={S.opusServices} /></td><td>Business address from $59 a month <Src href={S.opusBizAddr} /></td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></li>
+    <li><Aff id="opus" href="https://www.opusvirtualoffices.com/" text="Opus Virtual Offices" /></li>
+  </ul>
+
+  <p>More: <a href="/virtual-mailbox-for-llc/">virtual mailbox for an LLC</a> · <a href="/sales-tax-permit-virtual-mailbox-address/">sales tax permit address</a> · <a href="/form-1583-for-business/">Form 1583 for a business</a> · <a href="/best-virtual-mailbox-for-small-business/">best mailbox for a small business</a> · <a href="/opus-vs-ipostal1-business-address/">Opus vs iPostal1</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
