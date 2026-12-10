@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Anytime Mailbox vs Virtual Post Mail: Same Cities, Different Pricing Models';
+const description = 'Anytime Mailbox plans are set by each local mail center ($9.99 to $11.99 entry plans in Claymont, Henderson, Keller and Covina tonight); Virtual Post Mail charges $20 a month anywhere it operates, with a free registered agent and $10 check deposits. Compared city by city from both companies\' own pages. Checked Dec 9, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-09"};
+---
+<Base title={title} description={description} updated="2026-12-09" schema={schema}>
+  <h1>Anytime Mailbox vs Virtual Post Mail</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Anytime Mailbox is cheaper on paper: its FAQ says the cheapest plans are $4.99 and the average is $9.99 a month <Src href={S.atm} />, and the entry plans we checked tonight in four cities where both companies have addresses were $9.99 to $11.99. Virtual Post Mail (VPM) starts at $20 a month, but that price includes 25 envelope scans, 10 content scans, a free registered agent in its address state and check deposits on every plan <Src href={S.vpmPricing} /> <Src href={S.vpmRa} label="RA" />. If you only need an address and a few scans, Anytime Mailbox wins; if you run an LLC in one of VPM's five states, VPM's bundle usually costs less than buying a registered agent separately.</p></div>
+  <p class="lede">We read VPM's pricing, FAQ, registered agent and address pages, Anytime Mailbox's FAQ, and the Anytime Mailbox location pages in the same cities as VPM's addresses on December 9, 2026. Anytime Mailbox prices are for those exact locations; other locations differ.</p>
+
+  <h2>Side by side</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>Anytime Mailbox</th><th>Virtual Post Mail</th></tr></thead>
+    <tbody>
+      <tr><td>Who sets the price</td><td>Each local mail center operator; plans differ by address <Src href={S.atm} /></td><td>VPM; one price list for all its addresses <Src href={S.vpmPricing} /></td></tr>
+      <tr><td>Entry price</td><td>"Cheapest" $4.99, average $9.99 a month, vanity addresses up to $50 <Src href={S.atm} /></td><td>Starter $20 a month; Plus $35, Business $60, Premium $90 <Src href={S.vpmPricing} /></td></tr>
+      <tr><td>Locations</td><td>"2,500+ locations" <Src href={S.atm} /></td><td>Five business addresses: Covina CA, Claymont DE, Brandon FL, Henderson NV, Keller TX <Src href={S.vpmAddresses} /></td></tr>
+      <tr><td>Mail included</td><td>Per location, e.g. 30 items a month on the $9.99 Bronze plans below</td><td>25 envelope scans on Starter, then $0.50 per extra piece; unlimited on Plus and up <Src href={S.vpmPricing} /></td></tr>
+      <tr><td>Opening and scanning</td><td>Per location, counted in pages (5 or 10 pages a month on the plans below)</td><td>10 content scans on Starter (50, 100, 150 on higher plans); $3 per extra scan, covering the first 30 pages, then $0.25 a page <Src href={S.vpmPricing} /></td></tr>
+      <tr><td>Check deposit</td><td>"Select locations offer check deposit"; fee set by the location <Src href={S.atm} /></td><td>$10 per deposit including one check and First Class return with tracking; $1.50 per additional check in the same deposit <Src href={S.vpmPricing} /></td></tr>
+      <tr><td>Registered agent</td><td>—</td><td>Free with all mailbox plans in CA, NV, DE, FL and TX; mailbox must be in the same state <Src href={S.vpmRa} /></td></tr>
+      <tr><td>Forwarding</td><td>Per location, e.g. $4.00 or $5.00 per shipping bundle on the plans below</td><td>Postage marked up 10% to 20%, plus $0.50 per mail or $3.75 per package handling <Src href={S.vpmShipPrices} /></td></tr>
+      <tr><td>Physical storage</td><td>Free period "varies by location" <Src href={S.atmRenterFaq} /></td><td>30 days free for mail and packages on all plans <Src href={S.vpmPricing} /></td></tr>
+      <tr><td>Scan storage</td><td>Kept while the account is active <Src href={S.atmRenterFaq} /></td><td>Unlimited digital storage <Src href={S.vpmPricing} /></td></tr>
+      <tr><td>Recipients</td><td>Per location: 1 to 4 on the plans below</td><td>2 on Starter; $10 per additional recipient <Src href={S.vpmPricing} /></td></tr>
+      <tr><td>Refunds and terms</td><td>Full refund within 30 days only if the mailbox hasn't received mail or been used; one-month minimum <Src href={S.atmRenterFaq} /></td><td>30-day money-back guarantee; no contracts, setup fees or cancellation fees <Src href={S.vpmPricing} /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Same city, both providers</h2>
+  <p>VPM has one business address in each of five cities <Src href={S.vpmAddresses} />. Here is the VPM address next to the cheapest-listed Anytime Mailbox plan at an Anytime location in the same city, as shown on December 9, 2026.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>City</th><th>VPM address (Starter $20/mo)</th><th>Anytime Mailbox location</th><th>Entry plan (yearly)</th><th>Mail / scans included</th><th>Forwarding</th></tr></thead>
+    <tbody>
+      <tr><td>Claymont, DE</td><td>2093 Philadelphia Pike <Src href={S.vpmClaymont} /></td><td>2803 Philadelphia Pike (Global Express)</td><td>Bronze+ $9.99 ($109.99)</td><td>30 items, 10 pages a month</td><td>$4.00 per bundle <Src href={S.atmClaymont} /></td></tr>
+      <tr><td>Henderson, NV</td><td>1887 Whitney Mesa Drive <Src href={S.vpmHenderson} /></td><td>2880 Bicentennial Pkwy (PostNet NV175)</td><td>Bronze $9.99 ($109.99)</td><td>30 items, 5 pages a month</td><td>$5.00 per bundle <Src href={S.atmHenderson} /></td></tr>
+      <tr><td>Keller, TX</td><td>1710 Keller Parkway <Src href={S.vpmKeller} /></td><td>2041 Rufe Snow Dr (KD Shipping Plus)</td><td>Bronze+ $11.99 ($129.99)</td><td>30 items, 5 pages a month</td><td>$5.00 per bundle <Src href={S.atmKeller} /></td></tr>
+      <tr><td>Covina, CA</td><td>440 N Barranca Ave <Src href={S.vpmCovina} /></td><td>200 E Rowland St (The Pack and Ship Store)</td><td>Bronze+ $9.99 ($109.99)</td><td>30 items, 5 pages a month</td><td>$5.00 each <Src href={S.atmCovina} /></td></tr>
+      <tr><td>Brandon, FL</td><td>1032 East Brandon Blvd <Src href={S.vpmBrandon} /></td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+    </tbody>
+  </table></div>
+  <p>We didn't find a Brandon location on Anytime Mailbox's Florida list tonight. Anytime Mailbox's overage, storage, shredding and check fees sit under each plan's "Full Details" link, so open that before you sign up <Src href={S.atm} />.</p>
+
+  <h2>Worked example: a Delaware LLC that gets 20 letters a month</h2>
+  <ul>
+    <li><strong>VPM Starter, Claymont:</strong> $20 a month covers 25 envelope scans and 10 content scans, and VPM acts as your Delaware registered agent at no charge if the LLC is added as a recipient <Src href={S.vpmPricing} /> <Src href={S.vpmRa} label="RA" />. Total <strong>$20</strong>.</li>
+    <li><strong>Anytime Mailbox, Claymont Bronze+:</strong> $9.99 a month covers 30 items and 10 scanned pages <Src href={S.atmClaymont} />. Anytime Mailbox doesn't list a registered agent service, so you'd add one from another company. VPM says its free service saves "$100 or more annually compared to a dedicated registered agent service" <Src href={S.vpmRa} />.</li>
+  </ul>
+  <p>Without the registered agent need, the same 20 letters cost about half as much at the Anytime location, as long as you open fewer than 10 pages a month.</p>
+
+  <h2>Can I use either for an LLC or a bank?</h2>
+  <p>Anytime Mailbox says it doesn't recommend using its address as your official business address, because some states and institutions have restrictions <Src href={S.atmRenterFaq} />. VPM says its virtual mailbox "won't work for banking, lease agreements, or utility bills" and points customers who need those to its TruLease physical-address product <Src href={S.vpmPricing} />. For the state rules, see <a href="/virtual-mailbox-for-llc/">virtual mailbox for an LLC</a> and <a href="/virtual-mailbox-for-bank-account/">opening a bank account</a>; for TruLease see <a href="/virtual-post-mail-trulease/">Virtual Post Mail TruLease</a>.</p>
+
+  <h2>Which to pick</h2>
+  <ul>
+    <li><strong>Pick Anytime Mailbox</strong> if you want the lowest monthly bill, need a city VPM doesn't serve, or rarely open mail. Compare two or three nearby locations; plans and fees vary.</li>
+    <li><strong>Pick Virtual Post Mail</strong> if you have an LLC in California, Nevada, Delaware, Florida or Texas and want the registered agent included, deposit checks, or want one fee list with unlimited scan storage <Src href={S.vpmPricing} />.</li>
+  </ul>
+  <ul>
+    <li><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></li>
+    <li><Aff id="anytimemailbox" href="https://www.anytimemailbox.com/l/usa" text="Anytime Mailbox locations" /></li>
+  </ul>
+  <p>More: <a href="/anytime-mailbox-pricing/">Anytime Mailbox pricing</a> · <a href="/virtual-post-mail-pricing/">Virtual Post Mail pricing</a> · <a href="/anytime-mailbox-vs-us-global-mail/">Anytime Mailbox vs US Global Mail</a> · <a href="/virtual-post-mail-vs-traveling-mailbox/">Virtual Post Mail vs Traveling Mailbox</a> · <a href="/virtual-mailbox-check-deposit-fees/">check deposit fees</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

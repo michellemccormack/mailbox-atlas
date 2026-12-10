@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Professional License Address of Record: Can It Be a Virtual Mailbox? (California, Texas, Florida)';
+const description = 'Licensing boards publish your address of record, so many licensees want a mailbox address there instead of home. What California law, the Medical Board of California, Texas TDLR and Florida health boards say about mailing vs public and physical addresses. Checked Dec 9, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-09"};
+---
+<Base title={title} description={description} updated="2026-12-09" schema={schema}>
+  <h1>Professional license address of record: can it be a virtual mailbox?</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Usually yes for the <strong>mailing address</strong> where renewal notices go, but expect a second, physical address too. California requires many boards to publish your address of record and to let you use "a post office box number or other alternate address" instead of home, while letting the board demand a private physical address <Src href={S.caBpc27} />. The Medical Board of California says the street address of a private mailbox service can't be that confidential street address <Src href={S.caMbcAddress} />. Texas TDLR and Florida's health boards take mailing addresses that aren't physical, but want a real street or business address for the public or practice line <Src href={S.txTdlrWwd016} /> <Src href={S.flMhpApp} label="FL" />.</p></div>
+  <p class="lede">We read California Business and Professions Code section 27, the Medical Board of California's change-of-address guidance, a current Texas Department of Licensing and Regulation change form and Florida's address-of-record statute and a Florida Department of Health application on December 9, 2026. Rules differ by board, so check yours. This isn't legal advice.</p>
+
+  <h2>Three states at a glance</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>Mailing / address of record</th><th>Second address required</th><th>What's public</th></tr></thead>
+    <tbody>
+      <tr><td>California (B&amp;P 27 boards)</td><td>Board "shall allow" a P.O. box or other alternate address instead of home <Src href={S.caBpc27} /></td><td>Board may require a physical business or residence address for internal use only <Src href={S.caBpc27} /></td><td>Address of record, disclosed on the internet <Src href={S.caBpc27} /></td></tr>
+      <tr><td>Medical Board of California</td><td>Address of record used for licenses, renewal notices and all official mail <Src href={S.caMbcAddress} /></td><td>If it's a P.O. box, a confidential street address is required; a private mailbox service's street address may not be used for it <Src href={S.caMbcAddress} /></td><td>Address of record, on request and on the board's website <Src href={S.caMbcAddress} /></td></tr>
+      <tr><td>Texas TDLR (form WWD-LIC-016)</td><td>"The address where you receive mail. This address can be a post office box." <Src href={S.txTdlrWwd016} /></td><td>Business physical address; "cannot be a PO Box" <Src href={S.txTdlrWwd016} /></td><td>Business address, on TDLR's public license search <Src href={S.txTdlrWwd016} /></td></tr>
+      <tr><td>Florida health boards</td><td>Mailing address used for documents and renewals <Src href={S.flMhpApp} /></td><td>Practice location address; "must be a street address" <Src href={S.flMhpApp} /></td><td>Practice location, shown as the "address of record" online <Src href={S.flMhpApp} /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>California: the address of record is public</h2>
+  <p>Section 27 lists the boards it covers, including the Board of Behavioral Sciences, Dental Board, Board of Psychology, Board of Accountancy, Contractors State License Board, Board of Barbering and Cosmetology and the State Board of Chiropractic Examiners. Each "shall disclose a licensee's address of record," and each "shall allow" a P.O. box or other alternate address in place of your home <Src href={S.caBpc27} />. That's why many California licensees put a mailbox address there.</p>
+  <p>The catch is the private address. Section 27 lets a board also require a physical business or residence address for internal use only <Src href={S.caBpc27} />. The Medical Board of California, which isn't on the section 27 list but has its own rule, requires that confidential street address when the address of record is a P.O. box, and says "The street address of a private mailbox service may not be used as a confidential street address" <Src href={S.caMbcAddress} />. It also suggests using "an office, employer's address, or a post office box as the address of record" because the address is released to anyone who asks <Src href={S.caMbcAddress} />.</p>
+
+  <h2>Texas: mailing address yes, business address no</h2>
+  <p>On TDLR's notice-of-change form for well drillers and pump installers (rev. Jul 2026), the mailing address "can be a post office box," while the business address must be a physical address, "cannot be a PO Box," and "will be available on TDLR's public license search" <Src href={S.txTdlrWwd016} />. A virtual mailbox fits the mailing line. Putting it on the business line would show a mail center as your business location, which the form's "physical address" wording doesn't allow for. Other TDLR programs use their own forms, so read the one for your license.</p>
+
+  <h2>Florida: renewals go to your mailing address</h2>
+  <p>Florida law makes each health licensee "solely responsible" for telling the Department of Health in writing about the current mailing address and place of practice; failing to report a change can lead to discipline, and regular mail to your last address of record counts as notice <Src href={S.flStat456035} />. On the application for clinical social work, marriage and family therapy and mental health counseling licenses, the mailing address gets renewals, and the practice location address, which "must be a street address," is shown online as your address of record <Src href={S.flMhpApp} />. If you give only one address, it's used for both <Src href={S.flMhpApp} />, so give two if you don't want your mailing address public.</p>
+
+  <h2>Don't miss a renewal notice</h2>
+  <p>Every board above mails renewals and official notices to the address you file, and Florida treats regular mail to that address as adequate notice <Src href={S.flStat456035} />. A virtual mailbox scans the envelope when it arrives, which helps if you travel. Turn on alerts, and update the board within its deadline when you switch mailbox providers (the Medical Board of California says 30 days <Src href={S.caMbcAddress} />). See <a href="/switch-virtual-mailbox-location/">switching mailbox locations</a>.</p>
+  <p>Providers that publish one flat price list and scan on request: <Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" />, <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" />, <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" />. Compare them on the <a href="/virtual-mailbox-pricing-comparison/">pricing comparison</a>.</p>
+
+  <p>More: <a href="/virtual-mailbox-drivers-license/">driver's license address</a> · <a href="/sales-tax-permit-virtual-mailbox-address/">sales tax permit address</a> · <a href="/virtual-mailbox-for-llc/">virtual mailbox for an LLC</a> · <a href="/how-to-write-virtual-mailbox-address/">how to write a mailbox address</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

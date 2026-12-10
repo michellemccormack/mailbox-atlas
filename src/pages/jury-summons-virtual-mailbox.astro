@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import { S } from '../data/sources.js';
+const title = 'Jury Summons at a Virtual Mailbox: South Dakota, Texas and Florida Rules';
+const description = 'If your driver\'s license or voter address is a mail-forwarding address, jury summonses go there too. What the South Dakota, Texas and Florida courts say about who is qualified, where jury lists come from, excuses for travel, and what to do if you no longer live in the county. Checked Dec 9, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-09"};
+---
+<Base title={title} description={description} updated="2026-12-09" schema={schema}>
+  <h1>Jury summons at a virtual mailbox</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Courts mail summonses to the address on the lists they draw from, which in Texas and Florida include driver's license and ID records <Src href={S.txJuryService} /> <Src href={S.flStat40011} label="FL" />. If that address is your mailbox, the summons arrives there and you still have to answer it. All three states require jurors to be residents of the county that summons them <Src href={S.sdJurors} /> <Src href={S.txJuryService} label="TX" /> <Src href={S.flStat4001} label="FL" />. Travel isn't an automatic excuse: South Dakota asks for a written request that the presiding judge must approve <Src href={S.sdJurors} />.</p></div>
+  <p class="lede">South Dakota, Texas and Florida are the states full-time travelers most often use as their legal home through a mail-forwarding address (see <a href="/virtual-mailbox-for-rvers/">virtual mailbox for RVers</a>). We read the South Dakota Unified Judicial System's juror pages, the Texas Judicial Branch's jury service page and Florida Statutes sections 40.01 and 40.011 on December 9, 2026. This isn't legal advice; follow the instructions on your summons.</p>
+
+  <h2>Three states at a glance</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>Residency rule</th><th>Where the jury list comes from</th><th>Can't make it?</th></tr></thead>
+    <tbody>
+      <tr><td>South Dakota</td><td>Jurors must be "County residents" <Src href={S.sdJurors} /></td><td>—</td><td>Written request to the clerk of courts; the presiding judge must approve. Unavailable dates can be entered on the online questionnaire <Src href={S.sdJurors} /></td></tr>
+      <tr><td>Texas</td><td>"a resident of this state and of the county in which you are to serve" <Src href={S.txJuryService} /></td><td>People in the county who are registered to vote or hold a Texas driver's license or ID card <Src href={S.txJuryService} /></td><td>Listed exemptions (e.g. over 75, active-duty military deployed away from home station) or a hardship excuse heard by the judge <Src href={S.txJuryService} /></td></tr>
+      <tr><td>Florida</td><td>"legal residents of this state and their respective counties" <Src href={S.flStat4001} /></td><td>Quarterly driver's license and ID card list of people "who reside in that county" <Src href={S.flStat40011} /></td><td>—</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Why the summons comes to your mailbox</h2>
+  <p>Texas counties get their juror list from the Secretary of State: people in the county who are registered to vote, hold a Texas driver's license or hold a Texas ID card. "Citizens on the list are randomly selected and mailed a summons" <Src href={S.txJuryService} />. Florida's Department of Highway Safety and Motor Vehicles sends each county clerk a quarterly list of licensed drivers and ID cardholders who reside in that county <Src href={S.flStat40011} />. If your license shows your mail-forwarding address, that's the county and address the court uses. For what goes on the license itself, see <a href="/virtual-mailbox-drivers-license/">driver's license and a virtual mailbox</a>.</p>
+
+  <h2>Responding while you're on the road</h2>
+  <ul>
+    <li><strong>Open and scan it.</strong> A summons has a response deadline. Ask your mailbox provider to scan anything from a court as soon as it arrives.</li>
+    <li><strong>South Dakota:</strong> complete either the paper form or the online questionnaire at ujsjurors.sd.gov, not both. Your juror number and security code are printed on the summons <Src href={S.sdJurors} />. Enter dates you're unavailable online or tell the clerk; "You may be asked to provide written verification" <Src href={S.sdJurors} />.</li>
+    <li><strong>Texas:</strong> return the questionnaire by mail or bring it with you; counties using I-Jury let you respond and submit scheduling conflicts online <Src href={S.txJuryService} />.</li>
+    <li><strong>Don't ignore it.</strong> In South Dakota, a person who is summoned and fails to appear "is guilty of contempt of court and may be fined, or imprisoned in the county jail, or both" <Src href={S.sdJurors} />. In Texas, failing to answer a summons as directed can bring a contempt fine of $100 to $1,000 <Src href={S.txJuryService} />.</li>
+  </ul>
+
+  <h2>If you no longer live in that county</h2>
+  <p>South Dakota's juror site says to contact the clerk of courts in the county on your summons "if you no longer reside in the county listed on your summons"; county clerks handle excusals, scheduling and residency matters <Src href={S.sdJurorsContact} />. Texas and Florida tie qualification to residence in the county <Src href={S.txJuryService} /> <Src href={S.flStat4001} label="FL" />. If you've moved your legal home, update your license and voter registration so the lists catch up; see <a href="/virtual-mailbox-voter-registration/">voter registration with a virtual mailbox</a> and <a href="/change-address-to-virtual-mailbox/">changing your address to a virtual mailbox</a>.</p>
+
+  <h2>Juror pay, if you serve</h2>
+  <p>South Dakota pays $10 a day for reporting, or $50 a day if you're selected for a case, plus $0.76 a mile round trip from your residence <Src href={S.sdJurors} />. Texas counties pay at least $20 for the first day and at least $58 for each day after <Src href={S.txJuryService} />.</p>
+
+  <p>More: <a href="/virtual-mailbox-for-rvers/">virtual mailbox for RVers</a> · <a href="/virtual-mailbox-vehicle-registration/">vehicle registration</a> · <a href="/irs-refund-check-notices-virtual-mailbox/">IRS notices at a virtual mailbox</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
