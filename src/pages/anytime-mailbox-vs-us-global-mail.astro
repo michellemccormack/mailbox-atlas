@@ -5,11 +5,11 @@ import Aff from '../components/Aff.astro';
 import { S } from '../data/sources.js';
 const title = 'Anytime Mailbox vs US Global Mail: Per-Location Plans or One Price List?';
 const description = 'Anytime Mailbox plans are set by each local mail center (we saw $5.99 to $69.99 a month across five locations tonight); US Global Mail starts at $25 a month ($21 billed annually) with free check deposits. Fees, scans, storage and refunds from both companies\' own pages. Checked Dec 8, 2026.';
-const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-08"};
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-09"};
 ---
-<Base title={title} description={description} updated="2026-12-08" schema={schema}>
+<Base title={title} description={description} updated="2026-12-09" schema={schema}>
   <h1>Anytime Mailbox vs US Global Mail</h1>
-  <div class="answer"><p><strong>Short answer:</strong> Anytime Mailbox is a marketplace of independent mail centers, so the price, scan allowance and fees depend on the address you pick. Its own FAQ says the cheapest plans are $4.99 and the average is $9.99 a month <Src href={S.atm} />. US Global Mail runs its own facilities and publishes one price list: $25 a month, or $21 a month billed annually, on its entry plan, with check deposits at no handling fee <Src href={S.usgm} />. Pick Anytime Mailbox for the lowest price or a specific city; pick US Global Mail for predictable fees and checks.</p></div>
+  <div class="answer"><p><strong>Short answer:</strong> Anytime Mailbox is a marketplace of independent mail centers, so the price, scan allowance and fees depend on the address you pick. Its own FAQ says the cheapest plans are $4.99 and the average is $9.99 a month <Src href={S.atm} />, though the lowest location price we found on December 9 was $5.99 <Src href={S.atmFl} label="Florida" />. US Global Mail runs its own facilities and publishes one price list: $25 a month, or $21 a month billed annually, on its entry plan, with check deposits at no handling fee <Src href={S.usgm} />. Pick Anytime Mailbox for the lowest price or a specific city; pick US Global Mail for predictable fees and checks.</p></div>
   <p class="lede">We read both companies' pricing pages and five Anytime Mailbox location pages on December 8, 2026. Anytime Mailbox figures below are for those exact addresses; other locations will differ.</p>
 
   <h2>Side by side</h2>
@@ -17,7 +17,7 @@ const schema = {"@context":"https://schema.org","@type":"Article","headline":tit
     <thead><tr><th></th><th>Anytime Mailbox</th><th>US Global Mail</th></tr></thead>
     <tbody>
       <tr><td>Who sets the price</td><td>Each mail center operator; plans and extra-action fees shown per location <Src href={S.atm} /></td><td>US Global Mail; entry price "*varies by address" <Src href={S.usgm} /></td></tr>
-      <tr><td>Entry price</td><td>"Cheapest" $4.99, average $9.99 a month, vanity addresses up to $50 <Src href={S.atm} /></td><td>Occasional $25 a month, $21 billed annually <Src href={S.usgm} /></td></tr>
+      <tr><td>Entry price</td><td>FAQ: "cheapest" $4.99, average $9.99 a month, vanity addresses up to $50 <Src href={S.atm} />; lowest location price we found on Dec 9: $5.99 <Src href={S.atmFl} label="Florida" /></td><td>Occasional $25 a month, $21 billed annually <Src href={S.usgm} /></td></tr>
       <tr><td>Locations</td><td>2,103 U.S. locations listed in the site's location menu tonight <Src href={S.atmLocations} /></td><td>Address chosen at signup; price shown before you commit <Src href={S.usgm} /></td></tr>
       <tr><td>Opening and scanning</td><td>Per location: included pages, or a per-item or per-page fee <Src href={S.atmNy38} /></td><td>$2 per mail on Occasional; 360 a year on Scale ($65, or $49 annually); $3 per extra open-and-scan <Src href={S.usgm} /></td></tr>
       <tr><td>Check deposit</td><td>"Select locations offer check deposit"; fee set by the location <Src href={S.atm} /></td><td>"Free check deposits" on every plan <Src href={S.usgm} /> <Src href={S.usgmCheck} label="how it works" /></td></tr>

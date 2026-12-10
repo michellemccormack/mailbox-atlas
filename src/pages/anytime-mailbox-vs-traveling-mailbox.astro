@@ -5,9 +5,9 @@ import Aff from '../components/Aff.astro';
 import { S } from '../data/sources.js';
 const title = 'Anytime Mailbox vs Traveling Mailbox: Per-Location Pricing or One $15 Plan?';
 const description = 'Anytime Mailbox prices vary by mail center ($5.99 to $14.99 entry plans at five addresses we checked); Traveling Mailbox is $15 a month for 40 envelopes and 35 page scans, with $2-per-shipment forwarding and $4.95 check deposits. From both companies\' own pages. Checked Dec 8, 2026.';
-const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-08"};
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-09"};
 ---
-<Base title={title} description={description} updated="2026-12-08" schema={schema}>
+<Base title={title} description={description} updated="2026-12-09" schema={schema}>
   <h1>Anytime Mailbox vs Traveling Mailbox</h1>
   <div class="answer"><p><strong>Short answer:</strong> Traveling Mailbox has one price list: the Basic plan is $15 a month for 40 incoming envelopes, 35 page scans and 3 recipients, with forwarding at postage + $2 per shipment <Src href={S.tmb} />. Anytime Mailbox lets each local mail center set its own plans, so an entry plan can cost less than $15 but include fewer scans, one recipient, or a per-page fee <Src href={S.atm} /> <Src href={S.atmNy38} label="example" />. If you open several letters a month, Traveling Mailbox is usually the simpler bill; if you just need an address in a specific city, Anytime Mailbox can be cheaper.</p></div>
   <p class="lede">We read Traveling Mailbox's pricing page, Anytime Mailbox's FAQ and five Anytime Mailbox location pages on December 8, 2026. Anytime Mailbox numbers apply to those addresses only.</p>
@@ -16,7 +16,7 @@ const schema = {"@context":"https://schema.org","@type":"Article","headline":tit
   <div class="tablewrap"><table>
     <thead><tr><th></th><th>Anytime Mailbox</th><th>Traveling Mailbox</th></tr></thead>
     <tbody>
-      <tr><td>Entry price</td><td>Set per location; "cheapest" $4.99, average $9.99 a month <Src href={S.atm} /></td><td>Basic $15 a month; Extended $25; Small Business $55 <Src href={S.tmb} /></td></tr>
+      <tr><td>Entry price</td><td>Set per location; its FAQ says "cheapest" $4.99, average $9.99 a month <Src href={S.atm} />; the lowest location price we found on Dec 9 was $5.99 <Src href={S.atmFl} label="Florida" /></td><td>Basic $15 a month; Extended $25; Small Business $55 <Src href={S.tmb} /></td></tr>
       <tr><td>Mail and scans included</td><td>Per location (for example 30 items and 5 pages a month at Sanford, FL) <Src href={S.atmSanfordFl} /></td><td>40 envelopes and 35 page scans on Basic; junk you mark doesn't count <Src href={S.tmb} /></td></tr>
       <tr><td>Over the allowance</td><td>Set by the operator, shown under "Full Details" <Src href={S.atm} /></td><td>$0.25 per extra envelope, $0.50 per extra page scan <Src href={S.tmb} /></td></tr>
       <tr><td>Unused scans</td><td>—</td><td>Roll over on Extended and Small Business <Src href={S.tmb} /></td></tr>

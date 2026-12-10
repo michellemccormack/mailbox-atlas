@@ -5,9 +5,9 @@ import Aff from '../components/Aff.astro';
 import { S } from '../data/sources.js';
 const title = 'Best Virtual Mailbox for a Small Business: Check Deposits, Registered Agent, Phone and Address Type';
 const description = 'One decision table for small businesses: starting price, check deposit fee, registered agent, phone or receptionist, and what kind of address you get, for US Global Mail, Traveling Mailbox, Virtual Post Mail, Opus, iPostal1 and Anytime Mailbox. From each provider\'s own pages, checked Dec 7, 2026.';
-const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-07"};
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-09"};
 ---
-<Base title={title} description={description} updated="2026-12-07" schema={schema}>
+<Base title={title} description={description} updated="2026-12-09" schema={schema}>
   <h1>Best virtual mailbox for a small business</h1>
   <p class="lede">For a business, the cheapest mailbox isn't always the best one. What usually decides it is how you deposit checks, whether you need a registered agent, whether you also need a phone line answered, and whether the address will be accepted where you plan to use it. This table puts those side by side for six services, using each company's own pages on December 7, 2026.</p>
 
@@ -20,7 +20,7 @@ const schema = {"@context":"https://schema.org","@type":"Article","headline":tit
       <tr><td><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></td><td>$20/mo <Src href={S.vpmPricing} /></td><td>$10 per deposit (postage included), $1.50 per extra check <Src href={S.vpmPricing} /></td><td>Free in CA, DE, FL, NV and TX <Src href={S.vpmRa} /></td><td>—</td><td>A commercial business address; VPM says it "is not a physical address" and points to TruLease for that <Src href={S.vpmPricing} /></td></tr>
       <tr><td><Aff id="opus" href="https://www.opusvirtualoffices.com/" text="Opus Virtual Offices" /></td><td>Business address $59/mo; virtual office $99/mo <Src href={S.opusBizAddr} /></td><td>—</td><td>$10/mo add-on in the state of your office <Src href={S.opusServices} /></td><td>The $99 virtual office adds a phone and fax number, live receptionist and voicemail to email <Src href={S.opusBizAddr} /></td><td>A commercial street address in a staffed office building, with its own suite number <Src href={S.opusBizAddr} /></td></tr>
       <tr><td><Aff id="ipostal1" href="https://ipostal1.com/" text="iPostal1" /></td><td>$14.99/mo for 30 items; varies by location <Src href={S.ipVba} /></td><td>$4.95 for up to 5 checks, plus scans and tracked shipping (most locations) <Src href={S.ipVba} /></td><td>$99/year add-on with any business plan, in 29 listed states and D.C. <Src href={S.ipVba} /></td><td>Call answering add-on from $49/mo <Src href={S.ipVba} /></td><td>A "real physical street address" <Src href={S.ipVba} /></td></tr>
-      <tr><td><Aff id="anytimemailbox" href="https://www.anytimemailbox.com/" text="Anytime Mailbox" /></td><td>From $4.99; "on average" $9.99; up to $50 for vanity addresses <Src href={S.atm} /></td><td>At select locations; fees set by each location <Src href={S.atm} /></td><td>—</td><td>—</td><td>A street address at one of 2,500+ locations <Src href={S.atm} /></td></tr>
+      <tr><td><Aff id="anytimemailbox" href="https://www.anytimemailbox.com/" text="Anytime Mailbox" /></td><td>From $5.99 at the cheapest location we found <Src href={S.atmFl} label="Florida" />; "on average" $9.99; up to $50 for vanity addresses <Src href={S.atm} /></td><td>At select locations; fees set by each location <Src href={S.atm} /></td><td>—</td><td>—</td><td>A street address at one of 2,500+ locations <Src href={S.atm} /></td></tr>
     </tbody>
   </table></div>
   <p class="meta">A dash means the provider's pages we checked don't list it. Anytime Mailbox says, "We don't recommend using your Anytime Mailbox address as your official business address," because some states and institutions restrict it <Src href={S.atm} />.</p>

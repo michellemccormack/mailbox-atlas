@@ -74,6 +74,7 @@ export const S = {
   // Added 2026-11-23 nightly (fetched that day; notes in research/2026-11-23)
   atmTx: 'https://www.anytimemailbox.com/l/usa/texas',
   atmFl: 'https://www.anytimemailbox.com/l/usa/florida',
+  atmVa: 'https://www.anytimemailbox.com/l/usa/virginia',
   atmDe: 'https://www.anytimemailbox.com/l/usa/delaware',
   atmWy: 'https://www.anytimemailbox.com/l/usa/wyoming',
   atmCa: 'https://www.anytimemailbox.com/l/usa/california',

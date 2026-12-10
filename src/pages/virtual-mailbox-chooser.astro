@@ -107,7 +107,7 @@ const schema = [
         T.forEach(function(t){var c=t[1]+over(q.m,t[0])*0.35+q.o*per+chk;var nm=(q.office?'Virtual Office':(q.biz?'Virtual Business Address':'Virtual Mailing Address'))+', '+t[0]+' items (from $'+t[1]+')';
           if(!best||c<best.cost)best={cost:c,plan:nm,parts:[over(q.m,t[0])?over(q.m,t[0])+' extra items × $0.35':'',q.o?q.o+' open-and-scans × '+money(per):'',q.c?'check deposit $4.95 per 5 checks, plus check scans':''],notes:q.biz||q.office?[]:['Virtual Mailing Address plans are for personal use only.'],from:true};});
         return best;},
-      anytimemailbox:function(q){return {cost:null,from:true,plan:'Plans start at $4.99; each location sets its own',notes:['Allowances, scan fees and check deposit are set by each mail center, so we can\'t estimate your total. About half of U.S. locations start between $8 and $9.99.']};},
+      anytimemailbox:function(q){return {cost:null,from:true,plan:'Plans start at $5.99; each location sets its own',notes:['Allowances, scan fees and check deposit are set by each mail center, so we can\'t estimate your total. About half of U.S. locations start between $8 and $9.99.']};},
       stable:function(q){var c=59+over(q.m,30)*3+(q.c?q.c*3:0);return {cost:c,plan:'Grow ($59 monthly, $49 billed yearly)',parts:[over(q.m,30)?over(q.m,30)+' pieces over 30 × $3':'','open-and-scan free',q.c?q.c+' checks × "as low as $3"':''],notes:['Unlimited names.'],annual:49};},
       earthclassmail:function(q){var T=[['Starter MailBox',39,5,2],['Essentials MailBox',59,25,5],['Premium MailBox',119,50,15],['Startup MailRoom',179,80,25],['Business MailRoom',299,150,50]];var best=null;
         var chk=q.c?Math.min(q.c*10,39+over(q.c,5)*2):0; var pgx=q.pg>20?(q.pg-20)*0.15*q.o:0;
