@@ -75,6 +75,8 @@ export const S = {
   atmTx: 'https://www.anytimemailbox.com/l/usa/texas',
   atmFl: 'https://www.anytimemailbox.com/l/usa/florida',
   atmVa: 'https://www.anytimemailbox.com/l/usa/virginia',
+  atmReferral: 'https://www.anytimemailbox.com/renter-referral-program',
+  atmRenterFaq: 'https://www.anytimemailbox.com/renter/faq',
   atmDe: 'https://www.anytimemailbox.com/l/usa/delaware',
   atmWy: 'https://www.anytimemailbox.com/l/usa/wyoming',
   atmCa: 'https://www.anytimemailbox.com/l/usa/california',

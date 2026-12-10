@@ -1,0 +1,88 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Anytime Mailbox Coupons, Promo Codes and Discounts: What Actually Exists (Plus the 25 Cheapest Locations)';
+const description = 'No Anytime Mailbox coupon code is published on its homepage, renter FAQ or referral page. What does exist: a Give $10, Get $10 referral, yearly billing that saves $10 to $26 a year at the locations we checked, a 30-day refund window, and 25 locations that start under $8 a month. Checked Dec 9, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-09"};
+---
+<Base title={title} description={description} updated="2026-12-09" schema={schema}>
+  <h1>Anytime Mailbox coupons, promo codes and discounts</h1>
+  <div class="answer"><p><strong>Short answer:</strong> We found no promo or coupon code on Anytime Mailbox's homepage, renter FAQ or referral page on December 9, 2026 <Src href={S.atm} /> <Src href={S.atmRenterFaq} label="FAQ" /> <Src href={S.atmReferral} label="referral" />. The savings that are published are a "Give $10, Get $10" Amazon gift card referral, yearly billing, a 30-day refund window if you haven't used the mailbox, and picking one of the cheapest locations. Coupon-code sites list codes that we couldn't verify, so we don't repeat them.</p></div>
+  <p class="lede">Anytime Mailbox is a marketplace of independent mail centers, so the biggest lever on price is which address you choose. Its own FAQ says "Our cheapest virtual mailbox plans are $4.99" and "On average, our plans cost $9.99 per month" <Src href={S.atm} />. As of December 9, the lowest starting price we found at any U.S. location is $5.99 <Src href={S.atmFl} label="Florida" />.</p>
+
+  <h2>What Anytime Mailbox publishes</h2>
+  <ul>
+    <li><strong>Give $10, Get $10.</strong> "Invite a friend to sign up for Anytime Mailbox and you'll both receive a $10 Amazon Gift Card" <Src href={S.atmReferral} />. The terms say the friend has to be "a paying Anytime Mailbox customer for at least 3 months," each referrer can earn at most 10 rewards a month, and rewards "should post to your account within approximately twenty-four (24) hours, but may take up to two weeks." Anytime Mailbox may change or end the program at any time <Src href={S.atmReferral} label="terms" />.</li>
+    <li><strong>Refund window.</strong> If you haven't used the mailbox to receive mail or for any other purpose, you may get a full refund within the first 30 days. There are no refunds after 30 days or once mail has been received <Src href={S.atmRenterFaq} />.</li>
+    <li><strong>"1 Month Free" tags on some plans.</strong> On December 9 the Austin 9th Street location page showed "1 Month Free" on each of its three plans <Src href={S.atmAustin} />. The plan card doesn't show the conditions, so check them at checkout. Other locations may or may not carry a tag like this.</li>
+  </ul>
+
+  <h2>Yearly billing saves a little</h2>
+  <p>Most plan cards show a yearly price next to the monthly one. Here is what the yearly price saves against 12 monthly payments at five plans, as shown on the location pages on December 9:</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Location and plan</th><th>Monthly</th><th>Yearly</th><th>12 × monthly</th><th>Saved</th></tr></thead>
+    <tbody>
+      <tr><td>Arlington, VA, Silver</td><td>$14.99</td><td>$164.99</td><td>$179.88</td><td>$14.89 <Src href={S.atmArlington} /></td></tr>
+      <tr><td>Omaha, NE, Bronze+</td><td>$9.99</td><td>$109.99</td><td>$119.88</td><td>$9.89 <Src href={S.atmOmaha} /></td></tr>
+      <tr><td>Washington, DC (H St NE), Bronze</td><td>$9.99</td><td>$109.99</td><td>$119.88</td><td>$9.89 <Src href={S.atmDc} /></td></tr>
+      <tr><td>Austin, TX (9th St), "Just an Address"</td><td>$7.99</td><td>$79.90</td><td>$95.88</td><td>$15.98 <Src href={S.atmAustin} /></td></tr>
+      <tr><td>Austin, TX (9th St), "Address Pro"</td><td>$12.99</td><td>$129.99</td><td>$155.88</td><td>$25.89 <Src href={S.atmAustin} /></td></tr>
+    </tbody>
+  </table></div>
+  <p>Paying yearly saves roughly one to two months at these locations. It also means paying up front, and the refund window above is only 30 days.</p>
+
+  <h2>The 25 cheapest locations right now</h2>
+  <p>On December 9, 2026 we read the "starting from" price on all of Anytime Mailbox's U.S. state pages. These 25 locations start under $8 a month. Each location sets its own plan, so the cheapest plan may include no mail at all, and scans can cost extra <Src href={S.atmLocations} label="locations" />.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Location</th><th>City</th><th>Starts at</th><th>Plan page</th></tr></thead>
+    <tbody>
+      <tr><td>Fort Walton Beach - Lewis Turner Blvd</td><td>Fort Walton Beach, FL</td><td>$5.99</td><td><Src href="https://www.anytimemailbox.com/s/fort-walton-beach-1992-lewis-turner-blvd" label="page" /></td></tr>
+      <tr><td>Newark - Drummond Shpg Ctr</td><td>Newark, DE</td><td>$6.99</td><td><Src href="https://www.anytimemailbox.com/s/newark-11-polly-drummond-shpg-ctr" label="page" /></td></tr>
+      <tr><td>Sioux Falls - Louise Ave</td><td>Sioux Falls, SD</td><td>$6.99</td><td><Src href="https://www.anytimemailbox.com/s/sioux-falls-5013-s-louise-avenue" label="page" /></td></tr>
+      <tr><td>Orlando - Avalon Park</td><td>Orlando, FL</td><td>$7.00</td><td><Src href="https://www.anytimemailbox.com/s/orlando-3564-avalon-park-e-blvd" label="page" /></td></tr>
+      <tr><td>Fort Mill - Pleasant Rd</td><td>Fort Mill, SC</td><td>$7.00</td><td><Src href="https://www.anytimemailbox.com/s/fort-mill-2764-pleasant-road" label="page" /></td></tr>
+      <tr><td>Davie - Flamingo Rd</td><td>Davie, FL</td><td>$7.80</td><td><Src href="https://www.anytimemailbox.com/s/davie-4301-s-flamingo-road" label="page" /></td></tr>
+      <tr><td>Wickenburg</td><td>Wickenburg, AZ</td><td>$7.99</td><td><Src href="https://www.anytimemailbox.com/s/wickenburg-340-w-wickenburg-way" label="page" /></td></tr>
+      <tr><td>Little Rock</td><td>Little Rock, AR</td><td>$7.99</td><td><Src href="https://www.anytimemailbox.com/s/little-rock-6834-cantrell-road" label="page" /></td></tr>
+      <tr><td>Anaheim - Center St</td><td>Anaheim, CA</td><td>$7.99</td><td><Src href="https://www.anytimemailbox.com/s/anaheim-201-e-center-street" label="page" /></td></tr>
+      <tr><td>Anaheim - S Euclid Street</td><td>Anaheim, CA</td><td>$7.99</td><td><Src href="https://www.anytimemailbox.com/s/anaheim-2054-s-euclid-street" label="page" /></td></tr>
+      <tr><td>Fresno - First St</td><td>Fresno, CA</td><td>$7.99</td><td><Src href="https://www.anytimemailbox.com/s/fresno-5730-n-first-st" label="page" /></td></tr>
+      <tr><td>Laguna Niguel - Alicia Pkwy</td><td>Laguna Niguel, CA</td><td>$7.99</td><td><Src href="https://www.anytimemailbox.com/s/laguna-niguel-30025-alicia-pkwy" label="page" /></td></tr>
+      <tr><td>Laguna Niguel - Aliso Creek Rd</td><td>Laguna Niguel, CA</td><td>$7.99</td><td><Src href="https://www.anytimemailbox.com/s/laguna-niguel-23986-aliso-creek-road" label="page" /></td></tr>
+      <tr><td>Lake Forest</td><td>Lake Forest, CA</td><td>$7.99</td><td><Src href="https://www.anytimemailbox.com/s/lake-forest-22365-el-toro-road" label="page" /></td></tr>
+      <tr><td>San Marcos - Woodland Pkwy (979)</td><td>San Marcos, CA</td><td>$7.99</td><td><Src href="https://www.anytimemailbox.com/s/san-marcos-979-woodland-parkway" label="page" /></td></tr>
+      <tr><td>Santa Ana - Santa Ana Blvd</td><td>Santa Ana, CA</td><td>$7.99</td><td><Src href="https://www.anytimemailbox.com/s/santa-ana-600-w-santa-ana-blvd" label="page" /></td></tr>
+      <tr><td>Boca Raton - Glades Rd</td><td>Boca Raton, FL</td><td>$7.99</td><td><Src href="https://www.anytimemailbox.com/s/boca-raton-8903-glades-road" label="page" /></td></tr>
+      <tr><td>Pembroke Pines - Flamingo Rd</td><td>Pembroke Pines, FL</td><td>$7.99</td><td><Src href="https://www.anytimemailbox.com/s/pembroke-pines-2114-n-flamingo-road" label="page" /></td></tr>
+      <tr><td>Blairsville - Bracketts Way</td><td>Blairsville, GA</td><td>$7.99</td><td><Src href="https://www.anytimemailbox.com/s/blairsville-178-bracketts-way" label="page" /></td></tr>
+      <tr><td>North Las Vegas - N Commerce St</td><td>North Las Vegas, NV</td><td>$7.99</td><td><Src href="https://www.anytimemailbox.com/s/north-las-vegas-6355-n-commerce-street" label="page" /></td></tr>
+      <tr><td>Mooresville - Argus Lane</td><td>Mooresville, NC</td><td>$7.99</td><td><Src href="https://www.anytimemailbox.com/s/mooresville-112-argus-lane" label="page" /></td></tr>
+      <tr><td>Mooresville - Brawley School Rd</td><td>Mooresville, NC</td><td>$7.99</td><td><Src href="https://www.anytimemailbox.com/s/mooresville-631-brawley-school-road" label="page" /></td></tr>
+      <tr><td>Mooresville - Charlotte Hwy</td><td>Mooresville, NC</td><td>$7.99</td><td><Src href="https://www.anytimemailbox.com/s/mooresville-2785-charlotte-hwy" label="page" /></td></tr>
+      <tr><td>Austin - 9th Street</td><td>Austin, TX</td><td>$7.99</td><td><Src href="https://www.anytimemailbox.com/s/austin-605-w-9th-street" label="page" /></td></tr>
+      <tr><td>Cheyenne - South Greeley Hwy</td><td>Cheyenne, WY</td><td>$7.99</td><td><Src href="https://www.anytimemailbox.com/s/cheyenne-1501-south-greeley-hwy" label="page" /></td></tr>
+    </tbody>
+  </table></div>
+  <p class="meta">Method: starting prices come from the state pages (for example <a href="https://www.anytimemailbox.com/l/usa/florida" target="_blank" rel="noopener">Florida</a> and <a href="https://www.anytimemailbox.com/l/usa/california" target="_blank" rel="noopener">California</a>). Prices change, so confirm on the plan page before you sign up.</p>
+  <p>The low price can hide per-item fees. At Austin's "Just an Address" plan, each incoming item is $1.44, opening is $0.18 and forwarding is $5.00 <Src href={S.atmAustin} />. See <a href="/anytime-mailbox-pricing/">why Anytime Mailbox prices range so widely</a> and <a href="/cheapest-virtual-mailbox-by-state/">the cheapest address by state</a>.</p>
+
+  <h2>Flat-price alternatives</h2>
+  <p>If the cheap Anytime Mailbox location is not in your city, or you open a lot of mail, three providers publish one price list:</p>
+  <ul>
+    <li><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" />: $25 a month, or $21 a month billed annually, "*varies by address" <Src href={S.usgm} />. See <a href="/anytime-mailbox-vs-us-global-mail/">Anytime Mailbox vs US Global Mail</a>.</li>
+    <li><Aff id="travelingmailbox" href="https://travelingmailbox.com/" text="Traveling Mailbox" />: Basic $15 a month <Src href={S.tmb} />. See <a href="/anytime-mailbox-vs-traveling-mailbox/">Anytime Mailbox vs Traveling Mailbox</a>.</li>
+    <li><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" />: Starter $20 a month <Src href={S.vpmPricing} />. See <a href="/anytime-mailbox-vs-virtual-post-mail/">Anytime Mailbox vs Virtual Post Mail</a>.</li>
+  </ul>
+
+  <h2>How to pay less at Anytime Mailbox</h2>
+  <ol>
+    <li>Compare the full plan, not the starting price, at two or three nearby locations <Src href={S.atm} />.</li>
+    <li>Multiply the per-page or per-item scan fee by the letters you open.</li>
+    <li>Check the plan card for a "1 Month Free" tag, and read its conditions at checkout.</li>
+    <li>Do the yearly math: it saved $10 to $26 a year at the five plans above.</li>
+    <li>Ask a current customer for a referral link. The reward is an Amazon gift card, not an account credit <Src href={S.atmReferral} />.</li>
+  </ol>
+  <p>More: <a href="/anytime-mailbox-pricing/">Anytime Mailbox pricing</a> · <a href="/cheapest-virtual-mailbox/">cheapest virtual mailbox</a> · <a href="/virtual-mailbox-pricing-comparison/">all providers compared</a> · <a href="/ipostal1-vs-anytime-mailbox/">iPostal1 vs Anytime Mailbox</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

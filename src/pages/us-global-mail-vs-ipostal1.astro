@@ -1,0 +1,58 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'US Global Mail vs iPostal1: $25 Flat-Price Plans or 4,250 Locations From $9.99?';
+const description = 'US Global Mail (from $25/mo, $21 billed annually, unlimited incoming mail) vs iPostal1 (from $9.99/mo for 30 items, $2.25 per scan): scans, check deposits, forwarding, storage, registered agent and Form 1583, from both companies\' own pages. Checked Dec 9, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-09"};
+---
+<Base title={title} description={description} updated="2026-12-09" schema={schema}>
+  <h1>US Global Mail vs iPostal1</h1>
+  <div class="answer"><p><strong>Short answer:</strong> iPostal1 is cheaper to start ($9.99 a month for 30 items, personal use) but charges $2.25 each time you open a letter and $4.95 to deposit up to 5 checks <Src href={S.ipVma} />. US Global Mail starts at $25 a month ($21 billed annually), has no handling fee on check deposits or forwarding, and allows unlimited incoming mail on every plan <Src href={S.usgm} /> <Src href={S.usgmCheck} label="checks" /> <Src href={S.usgmFeatures} label="features" />. If you open a few letters a month, iPostal1 costs less. If you open many or deposit checks every month, the gap closes.</p></div>
+  <p class="lede">These two are built differently. iPostal1 lists 4,250+ mailbox locations in the U.S. and abroad, and the price depends on the address you pick <Src href={S.ipFaq} />. US Global Mail sells three published plans, each marked "*varies by address" <Src href={S.usgm} />. Everything below was read from both companies' own pages on December 9, 2026.</p>
+
+  <h2>Fee by fee</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>US Global Mail</th><th>iPostal1</th></tr></thead>
+    <tbody>
+      <tr><td>Entry price</td><td>Occasional $25/mo, or $21/mo billed annually; Scale $65 ($49); Teams $129 ($99) <Src href={S.usgm} /></td><td>Personal 30 items $9.99/mo or $99/yr; business 30 items $14.99/mo or $149/yr, Standard address <Src href={S.ipVma} /> <Src href={S.ipVba} label="business" /></td></tr>
+      <tr><td>Price depends on address</td><td>Yes: every price is marked "*varies by address" <Src href={S.usgm} /></td><td>Yes: Select +$10, Premium +$20, Prestige +$30; roughly 90% of locations are Standard <Src href={S.ipFaq} /></td></tr>
+      <tr><td>Incoming mail</td><td>"Unlimited incoming mail on every plan" <Src href={S.usgmFeatures} /></td><td>30, 60, 120 or 240 items a month by plan, then $0.35 per extra item <Src href={S.ipVma} /></td></tr>
+      <tr><td>Opening and scanning</td><td>$2 per mail on Occasional; 360 a year on Scale and 1,200 on Teams; $3 per extra <Src href={S.usgm} /></td><td>$2.25 for an envelope up to 10 pages, then $0.25 a page; bundles of $10 for 5, $18 for 10 or $30 for 20 <Src href={S.ipVma} /></td></tr>
+      <tr><td>Envelope images</td><td>Outside-of-envelope scans free and unlimited <Src href={S.usgm} /></td><td>An envelope image of every item is included <Src href={S.ipVma} /></td></tr>
+      <tr><td>Names on the box</td><td>5 / 10 / 25 by plan; $5 each after that <Src href={S.usgm} /></td><td>Up to 6 recipient names; no company name on personal plans <Src href={S.ipVma} /> <Src href={S.ipFaq} label="FAQ" /></td></tr>
+      <tr><td>Check deposit</td><td>No handling fee, by mail or by uploading the scan to your bank; you pay shipping <Src href={S.usgmCheck} /></td><td>$4.95 for up to 5 checks, plus check scans and trackable shipping, at most locations <Src href={S.ipVma} /></td></tr>
+      <tr><td>Forwarding</td><td>No handling fee; negotiated FedEx, DHL and UPS rates (USPS isn't discounted) <Src href={S.usgmShipCost} /></td><td>Live shipping price for the carrier you pick; consolidating letters is free, $1.95 per package consolidated <Src href={S.ipVma} /></td></tr>
+      <tr><td>Free storage</td><td>30 days (60 on Teams), then $0.05 per letter per day and $0.10 per lb per day for packages <Src href={S.usgm} /></td><td>30 days for letters and packages under 12×12×12 in.; shorter for bigger packages; then $1.10 per item or per lb <Src href={S.ipVma} /></td></tr>
+      <tr><td>Registered agent</td><td>Not offered <Src href={S.usgmUse} /></td><td>Add-on, $99 a year on business plans, 25 states + DC listed <Src href={S.ip} /></td></tr>
+      <tr><td>Form 1583</td><td>Pre-filled; optional virtual notary session "for a fee" at set-up, fee not listed <Src href={S.usgm1583} /></td><td>Online notary $25, or sign in person where the mail center allows it <Src href={S.ipFaq} /></td></tr>
+      <tr><td>Refunds</td><td>30-day money-back guarantee; monthly plans cancel immediately <Src href={S.usgm} /></td><td>Full refund in the first 30 days "upon request, if account not used"; plans renew unless canceled before the billing date <Src href={S.ipVma} /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Worked examples</h2>
+  <p>These use published prices only, at a Standard iPostal1 address. Postage and the first-month Form 1583 cost aren't included.</p>
+  <h3>A household: 20 letters, 5 opened (under 10 pages each), 1 check a month</h3>
+  <ul>
+    <li><strong>iPostal1 personal 30-item plan:</strong> $9.99 + 5 × $2.25 = <strong>$21.24</strong>, plus $4.95 for the check deposit and the check scan and shipping <Src href={S.ipVma} />.</li>
+    <li><strong>US Global Mail Occasional:</strong> $25 + 5 × $2 = <strong>$35</strong> monthly, or $21 + $10 = <strong>$31</strong> billed annually, plus shipping for the check <Src href={S.usgm} /> <Src href={S.usgmCheck} label="checks" />.</li>
+  </ul>
+  <h3>A small business: 60 pieces, 30 opened, 4 checks a month</h3>
+  <ul>
+    <li><strong>iPostal1 business 60-item plan:</strong> $19.99 + 30 × $2.25 = <strong>$87.49</strong>. Prepaying scans in bundles ($30 for 20, $18 for 10) brings the 30 opens to $48, or <strong>$67.99</strong> in total <Src href={S.ipVba} /> <Src href={S.ipVma} label="bundles" />. One $4.95 deposit covers the 4 checks, plus scans and shipping.</li>
+    <li><strong>US Global Mail Scale:</strong> 30 opens a month fits inside 360 a year, so <strong>$65</strong> monthly or <strong>$49</strong> billed annually, with no handling fee on the checks <Src href={S.usgm} /> <Src href={S.usgmCheck} label="checks" />.</li>
+  </ul>
+  <p>At this volume iPostal1 with prepaid bundles is close to US Global Mail's monthly price, and US Global Mail's annual price is lower. Scans are the swing factor: US Global Mail's Scale plan includes them, and iPostal1 charges per order.</p>
+
+  <h2>Which to pick</h2>
+  <ul>
+    <li><strong>Pick iPostal1</strong> if you want a specific city or a cheap personal address, open few letters, or want a registered agent add-on on the same account <Src href={S.ipVma} /> <Src href={S.ip} label="RA" />.</li>
+    <li><strong>Pick US Global Mail</strong> if you open most of your mail, deposit checks, ship packages abroad or want a bill that doesn't change with volume <Src href={S.usgm} /> <Src href={S.usgmFeatures} label="features" />.</li>
+  </ul>
+  <ul>
+    <li><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /></li>
+    <li><Aff id="ipostal1" href="https://ipostal1.com/" text="iPostal1" /></li>
+  </ul>
+  <p>More: <a href="/us-global-mail-pricing/">US Global Mail pricing</a> · <a href="/ipostal1-pricing/">iPostal1 pricing explained</a> · <a href="/ipostal1-vs-anytime-mailbox/">iPostal1 vs Anytime Mailbox</a> · <a href="/ipostal1-vs-virtual-post-mail/">iPostal1 vs Virtual Post Mail</a> · <a href="/virtual-mailbox-check-deposit-fees/">check deposit fees</a> · <a href="/virtual-mailbox-pricing-comparison/">all providers compared</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
