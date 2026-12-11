@@ -3,12 +3,13 @@ import Base from '../layouts/Base.astro';
 import Src from '../components/Src.astro';
 import Aff from '../components/Aff.astro';
 import { S } from '../data/sources.js';
-const title = 'Earth Class Mail Pricing (Now LegalZoom Virtual Mail): Every Plan and Fee';
-const description = 'Earth Class Mail is now sold as LegalZoom Virtual Mail. All five business plans ($39 to $299/mo), the personal plans, the $3 overage, storage, shipping, check deposit and cancellation fees, from LegalZoom\'s own pages, checked Nov 21, 2026.';
-const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-11-21"};
+const title = 'LegalZoom Virtual Mail (Earth Class Mail) Pricing: Plans, Overage and Every Fee';
+const description = 'Earth Class Mail is now sold as LegalZoom Virtual Mail. All five business plans ($39 to $299/mo), the personal plans, the $3 overage, storage, shipping, check deposit and cancellation fees, from LegalZoom\'s own pages. Prices matched on Dec 11, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-11"};
 ---
-<Base title={title} description={description} updated="2026-11-21" schema={schema}>
+<Base title={title} description={description} updated="2026-12-11" schema={schema}>
   <h1>Earth Class Mail pricing, now LegalZoom Virtual Mail</h1>
+  <div class="answer"><p><strong>Short answer:</strong> LegalZoom Virtual Mail (formerly Earth Class Mail) costs $39 a month for Starter (5 items), $59 for Essentials (25), $119 for Premium (50), $179 for Startup (80) and $299 for Business (150); each item over the limit is $3 <Src href={S.ecm} label="Virtual Mail pricing" />. Higher plans differ in monthly volume, recipients and user seats. We found no price increase: on December 11, 2026 the plan prices and the overage, storage, forwarding, check-deposit and shredding fees below matched what we recorded on November 21. Domestic forwarding is $1.25 per shipment plus postage and $1 per item in the box, and shredding is listed as free <Src href={S.ecm} />.</p></div>
   <p class="lede">If you look up Earth Class Mail's prices today, you end up on LegalZoom. The plans start at $39 a month, but only 5 pieces of mail a month are included at that price, and every extra piece costs $3. Here is the full fee schedule as LegalZoom published it on November 21, 2026.</p>
 
   <h2>What changed: the brand and the web address</h2>
@@ -96,5 +97,5 @@ const schema = {"@context":"https://schema.org","@type":"Article","headline":tit
   <ul>
     <li><Aff id="earthclassmail" href="https://www.earthclassmail.com/" text="Earth Class Mail / LegalZoom Virtual Mail" /></li>
   </ul>
-  <p>More: <a href="/earth-class-mail-alternatives/">cheaper Earth Class Mail alternatives</a> · <a href="/virtual-mailbox-pricing-comparison/">all providers compared</a> · <a href="/virtual-mailbox-check-deposit-fees/">check deposit fees</a> · <a href="/virtual-mailbox-for-llc/">virtual mailbox for an LLC</a> · <a href="/">Mailbox Atlas home</a></p>
+  <p>More: <a href="/earth-class-mail-alternatives/">cheaper Earth Class Mail alternatives</a> · <a href="/virtual-mailbox-pricing-comparison/">all providers compared</a> · <a href="/virtual-mailbox-check-deposit-fees/">check deposit fees</a> · <a href="/virtual-mailbox-for-llc/">virtual mailbox for an LLC</a> · <a href="/">Mailbox Atlas home</a> · <a href="/virtual-mailbox-mail-shredding/">Mail shredding at virtual mailboxes: fees and policies</a></p>
 </Base>

@@ -3,14 +3,14 @@ import Base from '../layouts/Base.astro';
 import Src from '../components/Src.astro';
 import Aff from '../components/Aff.astro';
 import { S } from '../data/sources.js';
-const title = 'The Cheapest Virtual Mailbox in 2026 (and When It Stops Being Cheap)';
-const description = 'The lowest advertised virtual mailbox prices: Anytime Mailbox from $5.99, PhysicalAddress.com from $7.98, PostScan Mail from $8.33 a month billed annually, iPostal1 from $9.99, Traveling Mailbox $15 with scans included. Which one is cheapest depends on how much mail you open.';
+const title = 'Cheapest Virtual Mailbox in 2026: Anytime Mailbox From $5.99, and the Catch';
+const description = 'Anytime Mailbox is the cheapest virtual mailbox we found, from $5.99 a month at its lowest-priced location (checked Dec 11, 2026), and we found no unlisted deals or sales. The lowest advertised prices: Anytime Mailbox from $5.99, PhysicalAddress.com from $7.98, PostScan Mail from $8.33 a month billed annually, iPostal1 from $9.99, Traveling Mailbox $15 with scans included. Which one is cheapest depends on how much mail you open.';
 const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-09"};
 ---
 <Base title={title} description={description} schema={schema}>
   <h1>The cheapest virtual mailbox</h1>
   <div class="answer"><p><strong>Short answer:</strong> Anytime Mailbox has the lowest prices, from $5.99 a month at the cheapest location we found (its FAQ says $4.99), but each location sets its own plans. PhysicalAddress.com Plan 30 starts at $7.98, PostScan Mail at $8.33 a month billed yearly, and iPostal1 at $9.99. If you open several letters a month, PhysicalAddress.com Plan 30 includes 10 content scans, and Traveling Mailbox Basic ($15 with 35 page scans and no notary) can still cost less overall once you outgrow those allowances. <Src href={S.atm} /><Src href={S.atmFl} label="Florida" /><Src href={S.paPricing} /><Src href={S.psm} /><Src href={S.ip} /><Src href={S.tmb} /></p></div>
-  <p class="lede">The lowest price is at Anytime Mailbox: its FAQ says "Our cheapest virtual mailbox plans are $4.99" <Src href={S.atm} />, but the cheapest location we found on December 9, 2026 starts at $5.99 <Src href={S.atmFl} label="Florida" />. But the cheapest plan only stays cheapest if you rarely open mail. Prices below were checked on November 19, 2026 (Anytime Mailbox rechecked December 9), with PhysicalAddress.com added from its own pages on November 25, 2026.</p>
+  <p class="lede">The lowest price is at Anytime Mailbox: its FAQ says "Our cheapest virtual mailbox plans are $4.99" <Src href={S.atm} />, but the cheapest location we found on December 9, 2026 starts at $5.99 <Src href={S.atmFl} label="Florida" />. But the cheapest plan only stays cheapest if you rarely open mail. Prices below were checked on November 19, 2026 (Anytime Mailbox rechecked December 9), with PhysicalAddress.com added from its own pages on November 25, 2026. We found no "unlisted deal" or sale page on Anytime Mailbox's homepage on December 11, 2026 <Src href={S.atm} />; the savings it does publish are in <a href="/anytime-mailbox-coupons-and-discounts/">Anytime Mailbox coupons and discounts</a>.</p>
 
   <p>Want your own number? The <a href="/virtual-mailbox-chooser/">virtual mailbox chooser</a> works out a monthly cost for your mail volume, scans and checks.</p>
 
@@ -45,5 +45,5 @@ const schema = {"@context":"https://schema.org","@type":"Article","headline":tit
     <li><Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /></li>
   </ul>
   <p>Full table: <a href="/virtual-mailbox-pricing-comparison/">virtual mailbox pricing compared</a>. Why Anytime Mailbox locations range from $5.99 to $99.99: <a href="/anytime-mailbox-pricing/">Anytime Mailbox pricing</a> and <a href="/anytime-mailbox-coupons-and-discounts/">Anytime Mailbox coupons and discounts</a>. iPostal1's full fee list: <a href="/ipostal1-pricing/">iPostal1 pricing explained</a>. PhysicalAddress.com plans and city prices: <a href="/physicaladdress-pricing/">PhysicalAddress.com pricing</a>. Cheapest address in Texas, Florida, Delaware, Wyoming, California or New York: <a href="/cheapest-virtual-mailbox-by-state/">cheapest virtual mailbox by state</a>.</p>
-  <p>More: <a href="/anytime-mailbox-vs-us-global-mail/">Anytime Mailbox vs US Global Mail</a> · <a href="/anytime-mailbox-vs-traveling-mailbox/">Anytime Mailbox vs Traveling Mailbox</a></p>
+  <p>More: <a href="/anytime-mailbox-vs-us-global-mail/">Anytime Mailbox vs US Global Mail</a> · <a href="/anytime-mailbox-vs-traveling-mailbox/">Anytime Mailbox vs Traveling Mailbox</a> · <a href="/virtual-mailbox-mail-shredding/">Mail shredding at virtual mailboxes: fees and policies</a></p>
 </Base>

@@ -3,12 +3,13 @@ import Base from '../layouts/Base.astro';
 import Src from '../components/Src.astro';
 import Aff from '../components/Aff.astro';
 import { S } from '../data/sources.js';
-const title = 'Anytime Mailbox Pricing: Why It Ranges From $5.99 to $99.99 a Month';
-const description = 'We read the starting price of all 2,095 U.S. Anytime Mailbox locations: median $10.99, about half at $9.99 or less, lowest $5.99 (rechecked Dec 9). Why prices differ, and what the plans at five real locations include.';
+const title = 'Anytime Mailbox Pricing and Deals: From $5.99 to $99.99 a Month';
+const description = 'Anytime Mailbox has no single price: each location sets its own. We read all 2,095 U.S. locations: lowest $5.99 a month, median $10.99, about half under $10. We found no "bargain" or "unlisted deal" program. How to pay less, and what plans at five locations include.';
 const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-09"};
 ---
 <Base title={title} description={description} updated="2026-12-09" schema={schema}>
   <h1>Anytime Mailbox pricing: why it ranges so widely</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Anytime Mailbox has no one price, because each location's operator sets its own plans. The lowest starting price we found is <strong>$5.99 a month</strong> (Fort Walton Beach, FL, checked December 11, 2026), the median across the 2,089 monthly-priced U.S. locations is <strong>$10.99</strong>, and about half start under $10. On December 11, 2026 we found no "bargain," "unlisted deal" or price-drop program on Anytime Mailbox's homepage <Src href={S.atm} />. The savings it does publish (a referral, yearly billing and a 30-day refund window) are on our <a href="/anytime-mailbox-coupons-and-discounts/">coupons and discounts page</a>, and the cheapest locations are listed there too <Src href={S.atmFl} label="Florida" />.</p></div>
   <p class="lede">Anytime Mailbox doesn't have one price list. Each location is run by an independent mail center operator who sets their own plans and per-item fees. So "from $9.99" can mean 15 or 100 items a month, and $0.18 or $1.00 per scanned page. On November 20, 2026 we read the "starting from" price of every U.S. location on Anytime Mailbox's state pages, and the full plans at five of them.</p>
 
   <h2>What Anytime Mailbox itself says</h2>
