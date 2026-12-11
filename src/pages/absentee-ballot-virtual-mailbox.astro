@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Absentee and Mail-In Ballots at a Virtual Mailbox: Scanning Bans and Texas, Florida, South Dakota Rules';
+const description = 'Can your mail ballot go to a virtual mailbox? Why providers won\'t scan ballots, Texas\'s rule that an out-of-county ballot must go to an address outside the county, Florida\'s written-request rule, and South Dakota\'s federal-voter designation. Checked Dec 10, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-10"};
+---
+<Base title={title} description={description} updated="2026-12-10" schema={schema}>
+  <h1>Absentee and mail-in ballots at a virtual mailbox</h1>
+  <div class="answer"><p><strong>Short answer:</strong> A mailbox can receive a ballot, but it can't scan it for you to vote from: Stable says ballots "must remain sealed to stay valid" <Src href={S.stableScanNotice} />, and Virtual Post Mail's terms list voting ballots among mail it won't scan <Src href={S.vpmTerms} />. Plan to have the sealed ballot forwarded. Where it can be mailed depends on your state: in Texas, a voter absent from their county must have the ballot sent to an address outside that county <Src href={S.txElec86} />, and in Florida a ballot sent anywhere other than the address on file needs a signed written request <Src href={S.flStat10162} />.</p></div>
+  <p class="lede">This page is about the ballot itself. For which address goes on your voter registration, see <a href="/virtual-mailbox-voter-registration/">voter registration with a virtual mailbox</a>. We read the Texas Election Code chapter 86, Florida Statutes section 101.62, the South Dakota Secretary of State's absentee voting page and mailbox providers' own pages on December 10, 2026. This isn't legal advice; your election office has the final word.</p>
+
+  <h2>Why your mailbox won't scan a ballot</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Provider</th><th>What it says about ballots</th></tr></thead>
+    <tbody>
+      <tr><td><Aff id="stable" href="https://www.usestable.com/" text="Stable" /></td><td>"Mail-in and absentee ballots must remain sealed to stay valid. We recommend shipping the ballot to yourself directly" <Src href={S.stableScanNotice} /></td></tr>
+      <tr><td><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></td><td>Mail types that "will not be scanned" include "voting ballots" <Src href={S.vpmTerms} /></td></tr>
+      <tr><td><Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /></td><td>Ask your election office whether it can send your ballot to your Traveling Mailbox address and "whether onward forwarding is permitted"; "Do not assume a scanned copy can replace the original or be used to vote" <Src href={S.tmbVoting} /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Three states compared</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>Where the ballot is mailed</th><th>Using a different address</th><th>Mailbox-specific rule</th></tr></thead>
+    <tbody>
+      <tr><td>Texas</td><td>The address where you're registered, or your registered mailing address if different <Src href={S.txElec86} /></td><td>If you vote by mail because you'll be away from your county, "the address must be an address outside the voter's county of residence." An application listing any other address is rejected <Src href={S.txElec86} /></td><td>—</td></tr>
+      <tr><td>Florida</td><td>The voter's address on file in the Florida Voter Registration System <Src href={S.flStat10162} /></td><td>"the request must be made in writing," signed, with your Florida driver license number, Florida ID number or last four of your Social Security number. Military and overseas voters are exempt from the written-request rule <Src href={S.flStat10162} /></td><td>The supervisor must cancel your ballot request if first-class or nonforwardable election mail comes back undeliverable <Src href={S.flStat10162} /></td></tr>
+      <tr><td>South Dakota</td><td>The county election official mails a paper ballot after you mail in your original, signed application <Src href={S.sdAbsentee} /></td><td>Only voters covered by the Uniformed and Overseas Absentee Voting Act may send the application by fax or email <Src href={S.sdAbsentee} /></td><td>Registering or applying with a CMRA, mail-forwarding or post office box address, without describing where you actually live, gets you "designated as a federal voter" <Src href={S.sdAbsentee} /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>The Texas catch for travelers</h2>
+  <p>Say you keep a Texas mail-forwarding address in the county you call home (see <a href="/virtual-mailbox-for-rvers/">virtual mailbox for RVers</a>). If you apply to vote by mail on the ground that you'll be absent from that county, Texas law says the ballot has to go to an address outside the county, and the clerk "may not knowingly mail the materials to an address other than that prescribed" <Src href={S.txElec86} />. In that case a mailbox inside your home county doesn't work as the ballot address; you'd list where you'll actually be.</p>
+
+  <h2>Timing</h2>
+  <ul>
+    <li><strong>Count the extra legs.</strong> Traveling Mailbox suggests allowing time "for delivery to your mailbox, processing, forwarding to you, and return delivery to the election office" <Src href={S.tmbVoting} />. Forwarding speeds and costs are on <a href="/virtual-mailbox-forwarding-fees/">mail forwarding fees</a>.</li>
+    <li><strong>Know the return deadline.</strong> In South Dakota, your voted ballot "MUST be received by your County Election Official on Election Day in enough time to deliver your ballot to your voting precinct before the polls close" <Src href={S.sdAbsentee} />.</li>
+    <li><strong>Keep your address current.</strong> In Florida, returned election mail cancels your vote-by-mail request <Src href={S.flStat10162} />. If you close or move your mailbox, update your election office first; see <a href="/switch-virtual-mailbox-location/">switching mailbox locations</a>.</li>
+  </ul>
+
+  <p>More: <a href="/virtual-mailbox-voter-registration/">voter registration</a> · <a href="/jury-summons-virtual-mailbox/">jury summons</a> · <a href="/virtual-mailbox-drivers-license/">driver's license address</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

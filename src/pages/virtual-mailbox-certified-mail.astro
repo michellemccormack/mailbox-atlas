@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Certified Mail, Signatures and Postage Due at a Virtual Mailbox: Who Signs and What It Costs';
+const description = 'Who signs for Certified Mail, Registered Mail and signature-required packages at a virtual mailbox, whether you can refuse it, and what postage-due mail costs. USPS rules plus US Global Mail, Traveling Mailbox, Virtual Post Mail and Stable policies, checked Dec 10, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-10"};
+---
+<Base title={title} description={description} updated="2026-12-10" schema={schema}>
+  <h1>Certified mail, signatures and postage due at a virtual mailbox</h1>
+  <div class="answer"><p><strong>Short answer:</strong> The mail center signs for you. USPS lets an addressee's authorized agent sign for accountable mail such as Certified and Registered Mail <Src href={S.uspsAccountable} />, and your Form 1583 makes the mail center that agent. US Global Mail says it signs for Certified and Registered Mail "at no extra charge" <Src href={S.usgmRegCert} />, Traveling Mailbox accepts "registered, insured, and certified items along with those requiring a signature" <Src href={S.tmbTos} />, and Virtual Post Mail signs for Certified, Express, signature-required Priority and Registered Mail <Src href={S.vpmSign} />. Once it's signed for, you can't refuse it <Src href={S.uspsAccountable} />. Postage-due mail has to be paid before USPS hands it over <Src href={S.uspsPostageDue} />; Virtual Post Mail charges $5 plus the postage plus 5% <Src href={S.vpmCustomPricing} />.</p></div>
+  <p class="lede">Certified letters are how many landlords, courts, banks and government offices prove they sent something. If you travel or live abroad, nobody is home to sign, so this is one of the main reasons people get a staffed mailbox address. We read USPS's accountable-mail and postage-due pages, the Domestic Mail Manual section on mail receiving agencies, and each provider's own terms and help pages on December 10, 2026.</p>
+
+  <h2>What counts as signature mail</h2>
+  <p>USPS calls it "accountable mail": items that need "a signature and/or payment of fees from the recipient or the recipient's agent before delivery can be completed." The list includes Certified Mail, Registered Mail, Signature Confirmation, Adult Signature, insured mail over $500, COD, Priority Mail Express (unless the signature is waived) and Postage Due <Src href={S.uspsAccountable} />. Certified Mail "requires a signature from the addressee" and gives the sender a mailing receipt and, if bought, a return receipt <Src href={S.uspsCertified} />. Restricted Delivery is stricter: USPS delivers it only "to the addressee or person authorized in writing as the addressee's agent" <Src href={S.dmm508} />.</p>
+
+  <h2>Provider policies compared</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Provider</th><th>Signs for incoming Certified / Registered?</th><th>Restricted Delivery</th><th>Send outbound mail Certified?</th><th>Postage-due fee</th></tr></thead>
+    <tbody>
+      <tr><td><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /></td><td>Yes, "at no extra charge"; the item then shows in your account to scan, forward or hold <Src href={S.usgmRegCert} /></td><td>—</td><td>—</td><td>—</td></tr>
+      <tr><td><Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /></td><td>Yes: "will accept all mail, including registered, insured, and certified items along with those requiring a signature" <Src href={S.tmbTos} /></td><td>—</td><td>No: "USPS Certified Mail is not available as an outbound shipping option" <Src href={S.tmbShipCarriers} /></td><td>—</td></tr>
+      <tr><td><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></td><td>Yes: Certified, Express, Priority with signature required, and Registered Mail; courier packages too <Src href={S.vpmSign} /></td><td>"may be able to sign" if you authorized it on Form 1583 <Src href={S.vpmSign} /></td><td>Yes, as an add-on; the cost is deducted from your account balance <Src href={S.vpmShipPrices} /></td><td>$5 handling fee + postage + 5% of the postage <Src href={S.vpmCustomPricing} /></td></tr>
+      <tr><td><Aff id="stable" href="https://www.usestable.com/" text="Stable" /></td><td>Only "when an employee of an Authorized Provider is present to receive" it <Src href={S.stableTerms} /></td><td>Same condition <Src href={S.stableTerms} /></td><td>—</td><td>—</td></tr>
+    </tbody>
+  </table></div>
+  <p>A dash means the provider's pages we checked don't say. iPostal1 and Anytime Mailbox addresses are independent mail centers, so ask the location before you rely on it for signature mail.</p>
+
+  <h2>Can you refuse a certified letter at a mailbox?</h2>
+  <p>Not after it's signed for. USPS: "Once accepted, an accountable mail item is considered delivered and cannot be refused. However, it can be returned to sender with new postage" <Src href={S.uspsAccountable} />. The Domestic Mail Manual also says Certified Mail, Registered Mail, insured mail, COD and Adult Signature pieces can't be marked "Refused" and returned postage-free after delivery <Src href={S.dmm508} />. And a mail receiving agency "may not refuse delivery of mail if the mail is for an addressee who is a customer or former customer (within the past 6 months)" <Src href={S.dmm508} />. Virtual Post Mail cites that rule and adds that refusing makes little difference to a sender who already has proof of mailing <Src href={S.vpmCertifiedRefuse} />. For returning other items, see <a href="/return-package-virtual-mailbox/">returning a package from a virtual mailbox</a>.</p>
+
+  <h2>Postage-due mail</h2>
+  <p>When a piece is short-paid, USPS delivers it postage due, and "The recipient must pay in cash for postage due mail before the mail is delivered." If nobody pays, it goes back to the sender marked "Returned for Additional Postage" <Src href={S.uspsPostageDue} />. At a mailbox, the mail center pays the carrier and bills you. Virtual Post Mail's published fee is a $5 handling fee plus the postage plus a 5% markup of the postage <Src href={S.vpmCustomPricing} />, so $2.00 of postage due costs $7.10. The other providers above don't publish a postage-due fee on the pages we checked.</p>
+
+  <h2>Tips</h2>
+  <ul>
+    <li><strong>Make sure the name is on your Form 1583.</strong> Mail for a name with no Form 1583 on file must go back to the Post Office endorsed "No Authorization to Receive Mail for this Addressee" <Src href={S.dmm508} />. That includes a business name or a family member. See <a href="/form-1583-for-business/">Form 1583 for a business</a>.</li>
+    <li><strong>Ask for a scan right away.</strong> Certified letters often start a deadline. Scan fees are on <a href="/virtual-mailbox-pricing-comparison/">the pricing comparison</a>.</li>
+    <li><strong>Need to send something certified?</strong> Traveling Mailbox doesn't offer it outbound <Src href={S.tmbShipCarriers} />; Virtual Post Mail does, at extra cost <Src href={S.vpmShipPrices} />.</li>
+    <li><strong>Court papers are different.</strong> In California and Florida, a process server can leave papers with your mail center; see <a href="/service-of-process-virtual-mailbox/">service of process at a virtual mailbox</a>.</li>
+  </ul>
+
+  <p>More: <a href="/virtual-mailbox-packages/">packages at a virtual mailbox</a> · <a href="/virtual-mailbox-forwarding-fees/">forwarding fees</a> · <a href="/virtual-mailbox-from-abroad/">a U.S. mailbox from abroad</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
