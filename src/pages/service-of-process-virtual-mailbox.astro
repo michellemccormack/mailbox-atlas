@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Can You Be Served Court Papers at a Virtual Mailbox? California and Florida Rules';
+const description = 'In California every private mailbox customer authorizes the mail center to accept service of process, and in Florida a process server can leave papers at a private mailbox or virtual office if it is the only address in public records. The statutes, what the mail center must do, and registered agents for businesses. Checked Dec 10, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-10"};
+---
+<Base title={title} description={description} updated="2026-12-10" schema={schema}>
+  <h1>Can you be served court papers at a virtual mailbox?</h1>
+  <div class="answer"><p><strong>Short answer:</strong> In California and Florida, yes, in some cases. California requires every private mailbox customer to sign an agreement making the mail center their "agent for service of process," and the mail center must accept papers for customers and for two years after they leave <Src href={S.caBpc175385} />. If a mailbox is the only address reasonably known, a California summons can be left there on the first attempt <Src href={S.caCcp41520} />. Florida allows substituted service on the person in charge of a private mailbox or virtual office when that's the only address discoverable through public records <Src href={S.flStat48031} />.</p></div>
+  <p class="lede">A mailbox address doesn't hide you from a lawsuit, and in these two states it can be where the lawsuit starts. We read California Business and Professions Code section 17538.5, California Code of Civil Procedure section 415.20 and Florida Statutes section 48.031 on the official legislature sites on December 10, 2026. This isn't legal advice; if you've been served, talk to a lawyer about your deadline.</p>
+
+  <h2>Two states compared</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>California</th><th>Florida</th></tr></thead>
+    <tbody>
+      <tr><td>When papers can be left at a mailbox</td><td>When "the only address reasonably known for the person to be served is a private mailbox obtained through a commercial mail receiving agency," on the first delivery attempt <Src href={S.caCcp41520} /></td><td>When "the only address for a person to be served which is discoverable through public records is a private mailbox, a virtual office, or an executive office or mini suite" <Src href={S.flStat48031} /></td></tr>
+      <tr><td>Who receives them</td><td>The mail center, as your agent for service of process <Src href={S.caBpc175385} /></td><td>"the person in charge of the private mailbox, virtual office, or executive office or mini suite" <Src href={S.flStat48031} /></td></tr>
+      <tr><td>Condition</td><td>You signed the agent agreement when you opened the mailbox <Src href={S.caBpc175385} /></td><td>Only if the process server determines you actually maintain a mailbox or office at that location <Src href={S.flStat48031} /></td></tr>
+      <tr><td>After you close the mailbox</td><td>The mail center must keep accepting service for two years after termination <Src href={S.caBpc175385} /></td><td>—</td></tr>
+      <tr><td>When service is complete</td><td>10 days after the mail center mails the papers to you <Src href={S.caBpc175385} /></td><td>—</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>California: what the mail center has to do</h2>
+  <p>Section 17538.5 says every person who gets private mailbox service from a California mail center "shall be required to sign an agreement, along with a USPS Form 1583, which authorizes the CMRA owner or operator to act as agent for service of process." When papers arrive, the mail center must:</p>
+  <ul>
+    <li>within 48 hours, put a copy of the papers, or a notice that they arrived, in your mailbox (unless your service already ended);</li>
+    <li>within five days, send all the documents by first-class mail to your last known home or personal address, with a certificate of mailing.</li>
+  </ul>
+  <p>Service "shall then be deemed perfected 10 days after the date of mailing." The law also requires the mail center to give your last known address to a judgment creditor who presents a certified copy of a judgment against you <Src href={S.caBpc175385} />. Virtual Post Mail's terms include this California acknowledgment, under which you "irrevocably authorize" it to act as your agent for service of process until two years after your service ends <Src href={S.vpmTerms} />.</p>
+  <p>Code of Civil Procedure section 415.20 is being rewritten: the current version runs until January 1, 2027, and a new version takes effect that day. Both keep the private-mailbox rule in subdivision (c). The new version also says a party shows reasonable diligence by attempting personal delivery "on at least three occasions on three different days at three different times" before using substituted service under subdivision (b) <Src href={S.caCcp41520} />.</p>
+
+  <h2>Florida: private mailboxes and virtual offices</h2>
+  <p>Florida's rule covers more than mailboxes. A "virtual office" is "an office that provides communications services, such as telephone or facsimile services, and address services without providing dedicated office space, and where all communications are routed through a common receptionist," and an executive office or mini suite is the same with dedicated office space <Src href={S.flStat48031} />. If you use one of these as your public address, see <a href="/virtual-office-vs-virtual-mailbox/">virtual office vs virtual mailbox</a>.</p>
+
+  <h2>Businesses: use a registered agent</h2>
+  <p>A company also names a registered agent with the state to receive legal papers, and some mailbox providers bundle one. Virtual Post Mail says its registered agent service, which receives service of process and state notices, is "Included FREE with all virtual mailbox plans," with served documents "scanned and available online the same day they are received" <Src href={S.vpmRaOverview} />. <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> state coverage and other options are on <a href="/virtual-mailbox-for-llc/">a virtual mailbox for an LLC</a>.</p>
+
+  <h2>If you use a mailbox address</h2>
+  <ul>
+    <li><strong>Keep your home address current with the mail center.</strong> In California the papers get mailed to your last known home address, and the acknowledgment you sign says you'll give prompt written notice of any change <Src href={S.caBpc175385} />.</li>
+    <li><strong>Watch for certified mail too.</strong> Many legal notices arrive by Certified Mail, which the mail center signs for and you can't refuse afterward; see <a href="/virtual-mailbox-certified-mail/">certified mail at a virtual mailbox</a>.</li>
+    <li><strong>Scan legal-looking mail the day it arrives.</strong> Response deadlines can start when service is complete, not when you read it.</li>
+  </ul>
+
+  <p>More: <a href="/jury-summons-virtual-mailbox/">jury summons at a virtual mailbox</a> · <a href="/foreign-llc-registration-virtual-mailbox/">registering an LLC in another state</a> · <a href="/virtual-mailbox-security-privacy/">security and privacy</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

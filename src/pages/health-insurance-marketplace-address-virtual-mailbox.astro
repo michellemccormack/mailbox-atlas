@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import { S } from '../data/sources.js';
+const title = 'HealthCare.gov Home Address vs Mailing Address: Using a Virtual Mailbox for Marketplace Coverage';
+const description = 'Your Marketplace plan options come from your home address, not your mailing address. What HealthCare.gov and the federal residency rule say about mailing addresses, living without a fixed address, county residency, and reporting a move within 30 days. Checked Dec 10, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-10"};
+---
+<Base title={title} description={description} updated="2026-12-10" schema={schema}>
+  <h1>HealthCare.gov home address vs mailing address</h1>
+  <div class="answer"><p><strong>Short answer:</strong> A virtual mailbox can be your Marketplace <em>mailing</em> address, but your <em>home</em> address is what decides which plans you can buy. HealthCare.gov asks for your home address "to show if you're a resident of the state where you're looking for coverage," and says that if your mailing address is different, "give a mailing address in the state you live in" <Src href={S.hcChecklist} />. Marketplace plans also require enrollees to live in the county where the plan is offered <Src href={S.cmsReportMove} />.</p></div>
+  <p class="lede">This matters most for people whose mail goes to a mailbox in one place while they live somewhere else: full-time travelers, people between homes, and anyone who moved and kept an old mailbox. We read HealthCare.gov's application checklist, eligibility and special enrollment pages, a CMS training module on reporting a move, and the federal residency rule (45 CFR 155.305) on December 10, 2026. State-run Marketplaces have their own sites; the residency standard in 45 CFR 155.305 is written for Exchanges generally.</p>
+
+  <h2>The two address fields</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Field</th><th>What it's for</th><th>Can it be a mailbox?</th></tr></thead>
+    <tbody>
+      <tr><td>Home address</td><td>Shows whether you're a resident of the state <Src href={S.hcChecklist} />; plans are sold by county <Src href={S.cmsReportMove} /></td><td>It should be where you live. A mailbox address would point to the mailbox's county, not yours</td></tr>
+      <tr><td>Mailing address</td><td>Where notices go. "This is usually the same as your home address. If it isn't, give a mailing address in the state you live in" <Src href={S.hcChecklist} /></td><td>Yes, ideally one in your home state <Src href={S.hcChecklist} /></td></tr>
+    </tbody>
+  </table></div>
+  <p>If anyone on your application has a different home or mailing address, you'll need theirs too <Src href={S.hcChecklist} />.</p>
+
+  <h2>No fixed address? The federal rule</h2>
+  <p>For adults 21 and over, the Marketplace you can use is the one for the area where you are living and "Intends to reside, including without a fixed address," or where you've arrived with a job commitment or to look for work <Src href={S.ecfr155305} />. Under-21s use the area where they reside (also "including without a fixed address") or a parent's or caretaker's area <Src href={S.ecfr155305} />. So you apply where you actually live and intend to stay, not where your mail lands. To get Marketplace coverage at all, you must "Live in the United States," which HealthCare.gov defines as being a U.S. resident for tax purposes <Src href={S.hcEligibility} />.</p>
+
+  <h2>When you move</h2>
+  <ul>
+    <li><strong>New county, same state:</strong> report it within 30 days, by updating your account profile and reporting a life change on your application <Src href={S.cmsReportMove} />.</li>
+    <li><strong>New state:</strong> update your profile, start a new application in the new state, and end coverage in the old one. Report the move within 30 days <Src href={S.cmsReportMove} />.</li>
+    <li><strong>How to report:</strong> online, by phone or with an assister, "but not by mail" <Src href={S.cmsReportMove} />.</li>
+    <li><strong>Special Enrollment Period:</strong> moving to a new home in a new ZIP code or county can qualify you; "Moving only for medical treatment or staying somewhere for vacation doesn't qualify" <Src href={S.hcSep} />.</li>
+  </ul>
+  <p>Changing where your mail goes, for example switching mailbox providers, isn't a move: only your mailing address changes, so update it in your profile. See <a href="/switch-virtual-mailbox-location/">switching mailbox locations</a>.</p>
+
+  <h2>Tips for mailbox users</h2>
+  <ul>
+    <li><strong>Pick a mailbox in your home state</strong> if you can, since HealthCare.gov asks for an in-state mailing address <Src href={S.hcChecklist} />. State-by-state prices are on <a href="/cheapest-virtual-mailbox-by-state/">the cheapest virtual mailbox by state</a>.</li>
+    <li><strong>Ask for scans of anything from the Marketplace</strong> so you see it wherever you are; open-and-scan costs are on <a href="/virtual-mailbox-pricing-comparison/">the pricing comparison</a>.</li>
+    <li><strong>On Medicare?</strong> "If you have Medicare coverage, you can't enroll in a Marketplace health or dental plan" <Src href={S.hcEligibility} />. For Medicare and Social Security mail, see <a href="/social-security-medicare-mail-virtual-mailbox/">Social Security and Medicare mail</a>.</li>
+  </ul>
+
+  <p>More: <a href="/virtual-mailbox-for-rvers/">virtual mailbox for RVers</a> · <a href="/virtual-mailbox-drivers-license/">driver's license address</a> · <a href="/virtual-mailbox-car-insurance-garaging-address/">car insurance garaging address</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
