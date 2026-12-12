@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import { S } from '../data/sources.js';
+const title = 'Resident Hunting and Fishing Licenses With a Mailbox Address: South Dakota, Texas and Florida Rules';
+const description = 'Can a full-time RVer or traveler with a mail-forwarding address buy a resident hunting or fishing license? What South Dakota GFP, Texas Parks and Wildlife and Florida FWC require to prove residency, checked Dec 11, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-11"};
+---
+<Base title={title} description={description} updated="2026-12-11" schema={schema}>
+  <h1>Resident hunting and fishing licenses with a mailbox address</h1>
+  <div class="answer"><p><strong>Short answer:</strong> A mailbox address alone won't get you a resident license in these three states. South Dakota requires a "domicile," meaning a home "in which the person physically lives," for 90 straight days before you apply <Src href={S.sdGfpResident} label="SD GFP" />. Texas requires that you lived "continuously in Texas for more than six months," and backup documents must show "a physical address in Texas" <Src href={S.txTpwdPurchase} label="TPWD" />. Florida accepts a Florida driver license or ID only if it has a Florida address and "Florida residency verified" by the DHSMV <Src href={S.flFwcResidency} label="FWC" />.</p></div>
+  <p class="lede">South Dakota, Texas and Florida are the usual domicile states for full-time RVers, and many use a mail-forwarding or virtual mailbox address there for their driver's license. A resident hunting license costs far less than a nonresident one, so the question comes up often. We read each state wildlife agency's own residency page on December 11, 2026.</p>
+
+  <h2>The three states side by side</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>South Dakota (GFP)</th><th>Texas (TPWD)</th><th>Florida (FWC)</th></tr></thead>
+    <tbody>
+      <tr><td>Time in the state</td><td>Domicile for at least 90 consecutive days right before you apply <Src href={S.sdGfpResident} label="SD GFP" /></td><td>Lived continuously in Texas for more than six months right before buying <Src href={S.txTpwdPurchase} label="TPWD" /></td><td>No waiting period stated; you must have "declared Florida as his or her only state of residence" <Src href={S.flFwcResidency} label="FWC" /></td></tr>
+      <tr><td>What counts as home</td><td>"Established, fixed and permanent home in which the person physically lives," and you intend to return when away <Src href={S.sdGfpResident} label="SD GFP" /></td><td>Supporting documents must show "a physical address in Texas" <Src href={S.txTpwdPurchase} label="TPWD" /></td><td>Florida address with residency verified by the DHSMV <Src href={S.flFwcResidency} label="FWC" /></td></tr>
+      <tr><td>Show at purchase</td><td>Valid SD driver's license or SD ID card (age 16+) <Src href={S.sdGfpResident} label="SD GFP" /></td><td>Valid Texas driver license or ID, not marked "temporary" or "limited term" <Src href={S.txTpwdPurchase} label="TPWD" /></td><td>Florida driver license or ID; or, without one, a voter card, declaration of domicile or homestead exemption <Src href={S.flFwcResidency} label="FWC" /></td></tr>
+      <tr><td>Other conditions</td><td>Transfer your driver's license and vehicle registrations to SD first; claim no residency or resident hunting privileges anywhere else <Src href={S.sdGfpResident} label="SD GFP" /></td><td>Proof of six months: a Texas license issued at least six months earlier plus two documents such as utility bills, pay stubs, a tax return or a voter or vehicle registration <Src href={S.txTpwdPurchase} label="TPWD" /></td><td>Landlord certification "is no longer accepted" as alternate proof <Src href={S.flFwcResidency} label="FWC" /></td></tr>
+      <tr><td>Military</td><td>Active-duty members stationed in SD, and certain SD residents serving elsewhere, are covered by exceptions <Src href={S.sdGfpResident} label="SD GFP" /></td><td>Active-duty U.S. Armed Forces members and dependents count as residents <Src href={S.txTpwdPurchase} label="TPWD" /></td><td>Active-duty members stationed in Florida, with spouses and dependents, with orders <Src href={S.flFwcResidency} label="FWC" /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>South Dakota: the 180-day rule for travelers</h2>
+  <p>South Dakota's rule matters most for full-timers. You lose resident hunting, fishing and trapping status if you reside "in any other state, territory, or country for an aggregate of 180 or more days in a calendar year," register to vote elsewhere, accept another state's driver's license, or buy another state's resident license <Src href={S.sdGfpResident} label="SD GFP" />. A license you already hold stays good until it expires <Src href={S.sdGfpResident} label="SD GFP" />. South Dakota's driver's license rules for mail-forwarding addresses are a separate test; see <a href="/virtual-mailbox-for-rvers/">virtual mailboxes for RVers</a>.</p>
+
+  <h2>Texas: the license date matters</h2>
+  <p>At the counter you only show a valid Texas driver license or ID <Src href={S.txTpwdPurchase} label="TPWD" />. But proof of six months' residence is a Texas license "originally issued ... at least six months before buying" plus two supporting documents, and "all documents must reflect the applicant's name and a physical address in Texas" <Src href={S.txTpwdPurchase} label="TPWD" />. Bills and pay stubs addressed to a mailbox don't show a physical address. Since August 3, 2026, buyers 17 and older must be physically present and show ID, and online buyers need their ID validated <Src href={S.txTpwdPurchase} label="TPWD" />.</p>
+
+  <h2>Florida: a declaration of domicile is an alternate proof</h2>
+  <p>If you don't have a Florida driver license or ID, FWC accepts a declaration of domicile from the county clerk <Src href={S.flFwcResidency} label="FWC" />. Under Florida law, that sworn statement says you reside in and keep "a place of abode" in the county as your permanent home <Src href={S.flStat22217} label="Fla. Stat. 222.17" />, so it needs a real home, not a mailbox. See <a href="/snowbird-two-state-address-virtual-mailbox/">snowbirds with homes in two states</a>.</p>
+
+  <h2>Related rules</h2>
+  <ul>
+    <li>For your driver's license itself, see <a href="/virtual-mailbox-drivers-license/">virtual mailbox addresses on a driver's license</a>.</li>
+    <li>Shipping a rifle or ammunition to yourself for a trip has its own USPS rules; see <a href="/virtual-mailbox-firearms-ammunition/">firearms and ammunition at a mailbox</a>.</li>
+  </ul>
+
+  <p>More: <a href="/virtual-mailbox-vehicle-registration/">vehicle registration at a mailbox address</a> · <a href="/virtual-mailbox-voter-registration/">voter registration</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
