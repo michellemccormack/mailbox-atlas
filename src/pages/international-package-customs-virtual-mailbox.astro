@@ -1,0 +1,47 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Ordering From Overseas to a U.S. Virtual Mailbox: Customs Duties, the End of De Minimis, and Who Pays';
+const description = 'Packages sent from abroad to a U.S. virtual mailbox no longer get the $800 de minimis exemption. What CBP says about duties, gifts and entry, and how iPostal1, Traveling Mailbox and Virtual Post Mail handle imports, checked Dec 11, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-11"};
+---
+<Base title={title} description={description} updated="2026-12-11" schema={schema}>
+  <h1>Ordering from overseas to a U.S. virtual mailbox: customs and duties</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Expect duty on almost anything you buy abroad and ship to your U.S. mailbox. CBP has suspended the duty-free de minimis exemption for merchandise valued at $800 or less "arriving via all modes, including the international postal network" <Src href={S.cbpEcomFaq} label="CBP FAQ" />. The duty is yours, not the mail center's: Traveling Mailbox says you are "solely responsible" for customs, duties and tariffs <Src href={S.tmbTos} />, and iPostal1 refuses all imported packages unless it gave written authorization first <Src href={S.ipDoNotShip} />. Bona fide gifts from friends or relatives worth up to $100 are still duty-free <Src href={S.cbpEcomFaq} label="CBP FAQ" /> <Src href={S.cbpGifts} label="CBP gifts" />.</p></div>
+  <p class="lede">Most of this site covers mail leaving the U.S. (see <a href="/shop-us-stores-from-abroad/">shopping U.S. stores from abroad</a>). This page is the other direction: a seller or a relative abroad sends a package to your U.S. mailbox address. We read CBP's e-commerce FAQ, CBP's gifts page, the Federal Register notice of October 22, 2026, and each provider's own terms and help pages on December 11, 2026.</p>
+
+  <h2>What changed for low-value packages</h2>
+  <ul>
+    <li><strong>No more $800 duty-free entry.</strong> The suspension applies to "products of all countries and all types of merchandise" valued at $800 or less, "unless specifically excepted pursuant to a separate authority" <Src href={S.cbpEcomFaq} label="CBP FAQ" />. For mail, the suspension took effect on June 24, 2026 <Src href={S.frDeMinimisOct2026} label="Federal Register" />.</li>
+    <li><strong>Full duties apply.</strong> "All applicable duties, taxes, fees, exactions, and charges must be paid," based on the tariff classification, country of origin and value <Src href={S.cbpEcomFaq} label="CBP FAQ" />.</li>
+    <li><strong>Mail has its own entry process.</strong> Since July 24, 2026, mail shipments valued at $2,500 or less can use a new postal informal entry; anything over $2,500 needs formal entry <Src href={S.cbpEcomFaq} label="CBP FAQ" />. CBP pushed one set of exclusions (for example, goods claiming free-trade-agreement treatment) to January 20, 2027 <Src href={S.frDeMinimisOct2026} label="Federal Register" />.</li>
+    <li><strong>Only the owner, the buyer or their broker can file.</strong> Entry "can only be made by an owner or purchaser of the merchandise being mailed to the United States, or a licensed customs broker properly designated by the owner, purchaser, or consignee" <Src href={S.cbpEcomFaq} label="CBP FAQ" />. A shipment without the required data or bond "will not be released from CBP custody" <Src href={S.cbpEcomFaq} label="CBP FAQ" />.</li>
+  </ul>
+
+  <h2>Gifts from family abroad</h2>
+  <p>The gift exemption is unchanged <Src href={S.cbpEcomFaq} label="CBP FAQ" />. CBP: "Gifts worth up to $100 may be sent, free of duty and tax, to friends and relatives in the United States, as long as the same person does not receive more than $100 worth of gifts in a single day" ($200 from an insular possession) <Src href={S.cbpGifts} label="CBP gifts" />. A real gift is something the giver owned and gave "without compensation"; anything bought, bartered, or "given" as a bonus with a purchase doesn't count <Src href={S.cbpEcomFaq} label="CBP FAQ" />. If one item in a consolidated gift package is over $100, "the entire package will be dutiable" <Src href={S.cbpGifts} label="CBP gifts" />. Note that CBP says a traveler "cannot send a gift package to yourself" <Src href={S.cbpGifts} label="CBP gifts" />.</p>
+
+  <h2>How mailbox providers handle imports</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Provider</th><th>Accepts packages shipped from abroad?</th><th>Who pays duties</th></tr></thead>
+    <tbody>
+      <tr><td><Aff id="ipostal1" href="https://ipostal1.com/" text="iPostal1" /></td><td>"All imported packages from outside of the USA received at any of our warehouses will be refused unless previous written authorization was granted" <Src href={S.ipDoNotShip} /></td><td>—</td></tr>
+      <tr><td><Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /></td><td>—</td><td>You: "not a customs agent or broker"; you are responsible for "any customs, duties, tariffs, taxes, return fees or other charges" <Src href={S.tmbTos} /></td></tr>
+      <tr><td><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></td><td>—</td><td>You: "we are not a customs broker"; you "retain responsibility for the legal aspects of your shipments" <Src href={S.vpmNotBroker} /></td></tr>
+      <tr><td><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /></td><td>Accepts packages from "all major carriers, including USPS, UPS, FedEx, DHL and Amazon" <Src href={S.usgmPackages} /></td><td>—</td></tr>
+    </tbody>
+  </table></div>
+  <p>A dash means the provider's pages we checked don't say. iPostal1 also warns that do-not-ship items "shipped directly from an international supplier" are disposed of at the customer's expense <Src href={S.ipDoNotShip} />.</p>
+
+  <h2>Before you order from abroad</h2>
+  <ul>
+    <li><strong>Ask the mail center first.</strong> At iPostal1 you need written authorization or the box is refused <Src href={S.ipDoNotShip} />.</li>
+    <li><strong>Ask the seller how U.S. duties are handled.</strong> CBP only lets the owner, the buyer or a broker they designate make entry <Src href={S.cbpEcomFaq} label="CBP FAQ" />, so a seller or carrier that files and charges duties at checkout saves the mail center from holding a box it can't release.</li>
+    <li><strong>Check the item is allowed in the mail.</strong> Restricted goods are covered on <a href="/virtual-mailbox-firearms-ammunition/">firearms, ammunition and knives at a mailbox</a> and <a href="/virtual-mailbox-prescription-medication/">prescription medication at a mailbox</a>.</li>
+    <li><strong>Military mail is different.</strong> Shipments from APO, FPO or DPO addresses "remain in the domestic mail stream" and aren't subject to duty <Src href={S.cbpEcomFaq} label="CBP FAQ" />. See <a href="/virtual-mailbox-military-pcs/">virtual mailboxes for military families</a>.</li>
+  </ul>
+
+  <p>More: <a href="/virtual-mailbox-packages/">packages at a virtual mailbox</a> · <a href="/virtual-mailbox-from-abroad/">a U.S. mailbox from abroad</a> · <a href="/return-package-virtual-mailbox/">returning a package</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

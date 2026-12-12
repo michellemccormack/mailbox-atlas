@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Firearms, Ammunition and Knives at a Virtual Mailbox: USPS Rules and Provider Policies';
+const description = 'Can you ship a gun, ammunition or a knife to a virtual mailbox? What USPS Publication 52 allows, and the restricted-item lists of iPostal1, US Global Mail, Traveling Mailbox and Virtual Post Mail, checked Dec 11, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-11"};
+---
+<Base title={title} description={description} updated="2026-12-11" schema={schema}>
+  <h1>Firearms, ammunition and knives at a virtual mailbox</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Plan on no. USPS bans ammunition from the mail outright <Src href={S.uspsRestrictions} />, and says "only licensed manufacturers and dealers may mail or receive handguns" <Src href={S.uspsRestrictions} />. US Global Mail lists "firearms and ammunition" among items it cannot ship <Src href={S.usgmCannotShip} />, iPostal1 won't forward any guns, gun parts, ammunition or knives abroad <Src href={S.ipDoNotShip} />, and Traveling Mailbox names ammunition as a restricted or prohibited material <Src href={S.tmbHazmat} />. A mail center is not a gun dealer, so buy from or ship to a licensed dealer (FFL) instead.</p></div>
+  <p class="lede">People ask this when they buy a rifle scope, a knife or a hunting rifle online while traveling, or when they want to move a firearm between states. We read USPS Publication 52 (Hazardous, Restricted, and Perishable Mail), USPS's shipping-restrictions page and each provider's own restricted-items page on December 11, 2026. This page is not legal advice; USPS itself says postmasters "are not authorized to give opinions on the legality of any shipment of firearms" and refers mailers to the ATF <Src href={S.pub52FirearmsLegal} label="Pub 52, 433" />.</p>
+
+  <h2>What USPS allows</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Item</th><th>USPS rule</th></tr></thead>
+    <tbody>
+      <tr><td>Ammunition</td><td>Prohibited. Small arms ammunition, primers, blank cartridges and propellant powder "is prohibited from mailing" <Src href={S.pub52Explosives} label="Pub 52, 341" />; USPS lists ammunition as a domestically prohibited item <Src href={S.uspsRestrictions} /></td></tr>
+      <tr><td>Handguns</td><td>Nonmailable except between licensed manufacturers, dealers and importers, or to certain officials for official duty, with a filed statement or affidavit <Src href={S.pub52Firearms} label="Pub 52, 432.2" /></td></tr>
+      <tr><td>Rifles and shotguns (unloaded)</td><td>Mailable, subject to 27 CFR part 478 and state and local law. A non-licensee may mail one to a licensed dealer in any state, or to themselves in another state "in the care of" a temporary custodian, to be opened only by the owner. Tracking and signature capture are required <Src href={S.pub52Firearms} label="Pub 52, 432.3" /></td></tr>
+      <tr><td>Handgun parts</td><td>Mailable, except frames, receivers or components regulated under 18 U.S.C. Chapter 44 <Src href={S.pub52Firearms} label="Pub 52, 432.2" /></td></tr>
+      <tr><td>Air guns</td><td>Mailable if they aren't firearms under the definition; concealable ones and those at 400 fps or more need Adult Signature service <Src href={S.pub52Firearms} label="Pub 52, 432" /></td></tr>
+      <tr><td>Switchblade knives</td><td>Mailable only to listed government supply or procurement officials, or by manufacturers and dealers to them <Src href={S.pub52Knives} label="Pub 52, 442" /></td></tr>
+    </tbody>
+  </table></div>
+  <p>USPS also says no marking on the outside of the box may show that it holds a firearm <Src href={S.pub52Firearms} label="Pub 52, 432.1" />. That matters at a mailbox: the mail center won't know what's inside unless it opens the box.</p>
+
+  <h2>Provider policies</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Provider</th><th>Firearms</th><th>Ammunition</th><th>Knives and other weapons</th><th>If one arrives</th></tr></thead>
+    <tbody>
+      <tr><td><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /></td><td>Cannot ship <Src href={S.usgmCannotShip} /></td><td>Cannot ship <Src href={S.usgmCannotShip} /></td><td>"Items restricted by U.S. or destination country law" <Src href={S.usgmCannotShip} /></td><td>Contact support before requesting shipment <Src href={S.usgmCannotShip} /></td></tr>
+      <tr><td><Aff id="ipostal1" href="https://ipostal1.com/" text="iPostal1" /></td><td>Listed under "Firearms" on the domestic Do Not Ship List; abroad, no guns, replicas, accessories or components <Src href={S.ipDoNotShip} /></td><td>Domestic list: "limited to ammunition under 50 caliber," 60 lbs, ORM-D sticker, ground only; abroad, prohibited <Src href={S.ipDoNotShip} /></td><td>Abroad: no knives, swords, bows, crossbows, stun guns, scopes or sights <Src href={S.ipDoNotShip} /></td><td>Returned at your expense if shipped from a U.S. supplier; disposed of at your expense if shipped from abroad <Src href={S.ipDoNotShip} /></td></tr>
+      <tr><td><Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /></td><td>—</td><td>Listed as restricted or prohibited <Src href={S.tmbHazmat} /></td><td>—</td><td>"Additional review" if it can't be forwarded; contact the team before ordering <Src href={S.tmbHazmat} /> <Src href={S.tmbRestrictions} /></td></tr>
+      <tr><td><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></td><td>—</td><td>Points you to USPS rules before ordering <Src href={S.vpmRestrictions} /></td><td>—</td><td>"We will contact you to discuss your options" <Src href={S.vpmRestrictions} /></td></tr>
+    </tbody>
+  </table></div>
+  <p>A dash means the provider's pages we checked don't say. iPostal1 notes its list "may vary slightly by location" <Src href={S.ipDoNotShip} />. Anytime Mailbox locations are independent mail centers, so ask the location directly.</p>
+
+  <h2>Why a mailbox is the wrong address for a gun</h2>
+  <ul>
+    <li><strong>Handguns can only go to a licensee.</strong> USPS: "Only licensed manufacturers and dealers may mail or receive handguns" <Src href={S.uspsRestrictions} />. A virtual mailbox address isn't a dealer.</li>
+    <li><strong>Even legal rifle shipments have rules a mail center can't meet.</strong> When you mail a rifle to yourself in another state, it must be addressed to you "in the care of" the temporary custodian and opened only by you <Src href={S.pub52Firearms} label="Pub 52, 432.3" />. Scan-and-forward services open packages and consolidate them; Virtual Post Mail, for example, removes outer packaging when it combines items <Src href={S.vpmFaq} label="VPM FAQ" />.</li>
+    <li><strong>Forwarding means shipping it again.</strong> Ammunition can't be mailed at all <Src href={S.pub52Explosives} label="Pub 52, 341" />, and US Global Mail won't ship firearms or ammunition <Src href={S.usgmCannotShip} />.</li>
+  </ul>
+
+  <h2>What to do instead</h2>
+  <ul>
+    <li>For a gun bought online, have the seller ship it to a licensed dealer near where you are, which USPS allows <Src href={S.pub52Firearms} label="Pub 52, 432.3" />, and ask the ATF about the transfer rules where you live <Src href={S.pub52FirearmsLegal} label="Pub 52, 433" />.</li>
+    <li>For accessories, check the provider's list first. Scopes and sights are on iPostal1's international do-not-ship list <Src href={S.ipDoNotShip} />, and Traveling Mailbox asks you to contact it before ordering anything that may be restricted <Src href={S.tmbRestrictions} />.</li>
+    <li>For hunting trips, see <a href="/hunting-fishing-license-residency-mailbox-address/">hunting and fishing license residency with a mailbox address</a>.</li>
+  </ul>
+
+  <p>More: <a href="/virtual-mailbox-packages/">packages at a virtual mailbox</a> · <a href="/virtual-mailbox-prescription-medication/">prescription medication at a mailbox</a> · <a href="/return-package-virtual-mailbox/">returning a package</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import { S } from '../data/sources.js';
+const title = 'SNAP and Medicaid Mail at a Virtual Mailbox: Residency vs Mailing Address Rules';
+const description = 'Can SNAP or Medicaid notices and cards go to a virtual mailbox? What the federal SNAP and Medicaid residency rules say, and how Texas handles mailing addresses and undeliverable mail. Checked Dec 11, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-11"};
+---
+<Base title={title} description={description} updated="2026-12-11" schema={schema}>
+  <h1>SNAP and Medicaid mail at a virtual mailbox</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Your mail can go to a mailbox, but your eligibility depends on where you actually live. Federal SNAP rules say a household "shall live in the State in which it files," and the state "shall not require" a permanent dwelling or "a fixed mailing address" <Src href={S.ecfr2733} label="7 CFR 273.3" />. Medicaid goes to residents of the state, including those "without a fixed address" <Src href={S.ecfr435403} label="42 CFR 435.403" />. In Texas, SNAP clients "may use another mailing address if they believe it is more secure or they have no physical address" <Src href={S.txB220} label="Texas Works B-222" />. A mailbox in a state you don't live in doesn't make you eligible there.</p></div>
+  <p class="lede">SNAP and Medicaid run on paper: renewal packets, interview notices and benefit cards arrive by mail, and missing one can end your benefits. That's why people who move often, travel or have unsafe mail at home ask about a virtual mailbox. We read the federal regulations in the eCFR and the Texas Works Handbook on December 11, 2026. Other states write their own handbooks, so check yours.</p>
+
+  <h2>The federal rules</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>SNAP</th><th>Medicaid</th></tr></thead>
+    <tbody>
+      <tr><td>Where you must live</td><td>In the state where you apply <Src href={S.ecfr2733} label="7 CFR 273.3" /></td><td>A resident of the state; for most adults, "the State where the individual is living" and intends to reside <Src href={S.ecfr435403} label="42 CFR 435.403" /></td></tr>
+      <tr><td>Fixed address required?</td><td>No: the state "shall not require" a permanent dwelling or "a fixed mailing address" <Src href={S.ecfr2733} label="7 CFR 273.3" /></td><td>No: residency covers people living in the state "including without a fixed address" <Src href={S.ecfr435403} label="42 CFR 435.403" /></td></tr>
+      <tr><td>Minimum time in the state</td><td>None: "The State agency shall not impose any durational residency requirements" <Src href={S.ecfr2733} label="7 CFR 273.3" /></td><td>None: eligibility can't be denied "because an individual has not resided in the State for a specified period" <Src href={S.ecfr435403} label="42 CFR 435.403" /></td></tr>
+      <tr><td>Traveling</td><td>People in an area "solely for vacation purposes shall not be considered residents" <Src href={S.ecfr2733} label="7 CFR 273.3" /></td><td>A temporary absence doesn't end eligibility if you intend to return, unless another state finds you're a resident there <Src href={S.ecfr435403} label="42 CFR 435.403" /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Texas: where benefits and notices are mailed</h2>
+  <ul>
+    <li><strong>No permanent home needed.</strong> "Applicants must live in Texas to be eligible for benefits. The household is not required to have a permanent dwelling or fixed residence" <Src href={S.txA710} label="Texas Works A-710" />.</li>
+    <li><strong>SNAP:</strong> the physical address is "the preferred mailing address," but you may use another mailing address if it's "more secure" or you have no physical address <Src href={S.txB220} label="Texas Works B-222" />.</li>
+    <li><strong>TANF and medical programs:</strong> benefits go to your physical address unless you're temporarily living elsewhere, have a PO box or general delivery address, have a guardian, or show "hardship" from mail going to your physical address <Src href={S.txB220} label="Texas Works B-222" />.</li>
+    <li><strong>Both addresses are recorded.</strong> If you have a PO box and a physical address, both go in the state's system <Src href={S.txB220} label="Texas Works B-222" />.</li>
+    <li><strong>Returned mail raises questions.</strong> For TANF and medical programs, residence "becomes questionable when the post office returns" state mail or benefits as undeliverable <Src href={S.txA710} label="Texas Works A-710" />.</li>
+    <li><strong>Forwarding won't save you.</strong> "The U.S. Postal Service does not forward TANF warrants or the Your Texas Benefits Medicaid cards" <Src href={S.txB220} label="Texas Works B-222" />. A mailbox address on file avoids the need to forward.</li>
+  </ul>
+
+  <h2>Setting up a mailbox for benefits mail</h2>
+  <ul>
+    <li><strong>Get the name right.</strong> Mail for a name with no Form 1583 on file must go back to the Post Office endorsed "No Authorization to Receive Mail for this Addressee" <Src href={S.dmm508} label="DMM 508" />, so list every household member who gets agency mail. See <a href="/form-1583-for-business/">Form 1583 for extra names</a>.</li>
+    <li><strong>Ask for scans of anything from the agency.</strong> Renewal packets and interview notices come with deadlines. Scan allowances and fees for each provider are on <a href="/virtual-mailbox-pricing-comparison/">the pricing comparison</a>.</li>
+    <li><strong>Plan for the card.</strong> A Medicaid or EBT card is a physical item; see <a href="/virtual-mailbox-debit-credit-cards/">cards at a virtual mailbox</a> for how providers forward them.</li>
+    <li><strong>Social Security is separate.</strong> SSI and Medicare have their own address rules; see <a href="/social-security-medicare-mail-virtual-mailbox/">Social Security and Medicare mail at a mailbox</a>.</li>
+  </ul>
+
+  <p>More: <a href="/health-insurance-marketplace-address-virtual-mailbox/">HealthCare.gov address rules</a> · <a href="/change-address-to-virtual-mailbox/">changing your address to a mailbox</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
