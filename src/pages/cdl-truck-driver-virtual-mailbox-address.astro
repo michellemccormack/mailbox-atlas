@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'CDL Holders and Truckers With a Virtual Mailbox: State of Domicile, Proof of Address and the 30-Day Transfer Rule';
+const description = 'Over-the-road drivers often use a mailbox. What the federal CDL rules (49 CFR part 383) say about your state of domicile, proof of a residential address, the address printed on a CDL and moving your license, plus Texas DPS residency documents. Checked Dec 12, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-12"};
+---
+<Base title={title} description={description} updated="2026-12-12" schema={schema}>
+  <h1>CDL holders and truckers with a virtual mailbox</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Your CDL must come from your <strong>state of domicile</strong>, your "true, fixed, and permanent home and principal residence" <Src href={S.ecfr3835} label="49 CFR 383.5" />, and you prove it with "a document with the person's name and residential address within the State" <Src href={S.ecfr38371} label="49 CFR 383.71" />. A virtual mailbox can't be that residential address. It can be where your mail goes: federal rules let the CDL show a "mailing or residential address in the licensing State" <Src href={S.ecfr383153} label="49 CFR 383.153" />, and the state decides which it prints.</p></div>
+  <p class="lede">Long-haul drivers can be away from home for weeks, so a mailbox that scans letters is a natural fit. The catch is that commercial licenses follow federal domicile rules on top of each state's own. We read the Federal Motor Carrier Safety Regulations on eCFR and the Texas Department of Public Safety's residency page on December 12, 2026. For ordinary (non-commercial) licenses, see <a href="/virtual-mailbox-drivers-license/">mailbox addresses on a driver's license</a>. This isn't legal advice.</p>
+
+  <h2>The federal rules, in plain words</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Question</th><th>What 49 CFR part 383 says</th></tr></thead>
+    <tbody>
+      <tr><td>Which state issues my CDL?</td><td>You may operate a commercial motor vehicle only with a CDL "issued by his/her State or jurisdiction of domicile," apart from the non-domiciled exceptions <Src href={S.ecfr38323} label="383.23" /></td></tr>
+      <tr><td>What is domicile?</td><td>The state "where a person has his/her true, fixed, and permanent home and principal residence and to which he/she has the intention of returning whenever he/she is absent" <Src href={S.ecfr3835} label="383.5" /></td></tr>
+      <tr><td>How do I prove it?</td><td>"Acceptable proof of domicile is a document with the person's name and residential address within the State, such as a government issued tax form" <Src href={S.ecfr38371} label="383.71" /></td></tr>
+      <tr><td>What address is printed on the CDL?</td><td>"The full name, signature, and mailing or residential address in the licensing State" <Src href={S.ecfr383153} label="383.153" /></td></tr>
+      <tr><td>I moved. How long do I have?</td><td>Apply for a CDL from the new state "within no more than 30 days after establishing" the new domicile, and surrender the old state's CDL <Src href={S.ecfr38371} label="383.71(c)" /></td></tr>
+      <tr><td>More than one license?</td><td>When applying, you certify you don't hold a driver's license from more than one state <Src href={S.ecfr38371} label="383.71" /></td></tr>
+      <tr><td>What is a non-domiciled CDL?</td><td>A CDL issued to someone domiciled in a foreign country or in another state under the conditions in 383.23(b) <Src href={S.ecfr3835} label="383.5" />; it must say "Non-domiciled" prominently on its face <Src href={S.ecfr383153} label="383.153" /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>One state's rules: Texas</h2>
+  <ul>
+    <li>To show Texas residency you bring two printed documents with your name and <em>residential</em> address; CDL applicants "must still present proof of residency," though the 30-day Texas residence requirement is waived for them <Src href={S.txDpsResidency} label="Texas DPS" />.</li>
+    <li>Accepted documents include a deed, mortgage or lease, a utility bill dated within 180 days, a current car insurance policy, and bank or credit card statements dated within 180 days <Src href={S.txDpsResidency} label="Texas DPS" />. A statement mailed to a mailbox address shows the mailbox, not a residence, so it won't do the job.</li>
+    <li>If you can't provide two documents, Texas DPS says you may be able to complete a Texas Residency Affidavit <Src href={S.txDpsResidency} label="Texas DPS" />.</li>
+  </ul>
+  <p>Other states publish their own document lists, so check yours. Full-time RVers and nomads face the same domicile question; see <a href="/virtual-mailbox-for-rvers/">mail for full-time RVers</a>.</p>
+
+  <h2>Where a mailbox helps a driver</h2>
+  <ul>
+    <li><strong>Mail that can't wait:</strong> renewal notices, insurance letters and court or ticket mail get scanned while you're on the road. See <a href="/jury-summons-virtual-mailbox/">jury summons</a> and <a href="/virtual-mailbox-certified-mail/">certified mail</a> for how those are handled.</li>
+    <li><strong>Packages:</strong> parts and gear can wait at the mailbox; see <a href="/virtual-mailbox-packages/">receiving packages</a>.</li>
+    <li><strong>Keep the home address current:</strong> the mailbox doesn't replace the residential address your state has on file.</li>
+  </ul>
+  <p>Scan-and-forward services include <Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /> (from $15 a month <Src href={S.tmbPricing} />), <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /> and <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" />. Traveling Mailbox offers a 10% monthly discount for active-duty military and veterans <Src href={S.tmbPricing} />.</p>
+
+  <p>More: <a href="/virtual-mailbox-car-insurance-garaging-address/">garaging address rules</a> · <a href="/virtual-mailbox-vehicle-registration/">registering a vehicle</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
