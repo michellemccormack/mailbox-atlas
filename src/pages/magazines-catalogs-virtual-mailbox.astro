@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Magazines, Newspapers and Catalogs at a Virtual Mailbox: Can They Be Scanned or Forwarded?';
+const description = 'Magazine subscriptions and catalogs at a virtual mailbox: Traveling Mailbox scans only the cover, Virtual Post Mail and Stable won\'t scan them, US Global Mail discards catalogs as Standard Mail, and USPS forwards magazines for only 60 days. Checked Dec 12, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-12"};
+---
+<Base title={title} description={description} updated="2026-12-12" schema={schema}>
+  <h1>Magazines, newspapers and catalogs at a virtual mailbox</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Don't expect to read a magazine as a scan. Traveling Mailbox scans the outside front cover only and doesn't scan the inside pages <Src href={S.tmbMagazines} label="Traveling Mailbox" />; Virtual Post Mail's terms list magazines, books, brochures and catalogs as mail that "will not be scanned" <Src href={S.vpmTerms} label="VPM terms" />; Stable can't scan bound items like magazines and catalogs and recommends shipping them to yourself <Src href={S.stableScanNotice} label="Stable" />. Your choices are forwarding the paper copy, shredding it, or switching the subscription to a digital edition.</p></div>
+  <p class="lede">Moving subscriptions to a virtual mailbox is common when people travel or go paperless. We read each provider's scanning pages and terms, plus USPS's forwarding rules, on December 12, 2026. Where a provider publishes nothing on a point, the table shows a dash.</p>
+
+  <h2>Provider by provider</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Provider</th><th>Magazines and newspapers</th><th>Catalogs and advertising</th></tr></thead>
+    <tbody>
+      <tr><td><Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /></td><td>Cover scanned so you can identify it; inside pages not scanned; you can forward or shred it <Src href={S.tmbMagazines} /></td><td>Mail you mark as junk is shredded free and doesn't count toward plan limits <Src href={S.tmbPricing} /></td></tr>
+      <tr><td><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></td><td>Magazines and books "will not be scanned" <Src href={S.vpmTerms} /></td><td>Brochures and catalogs "will not be scanned" <Src href={S.vpmTerms} /></td></tr>
+      <tr><td>Stable</td><td>"Magazines, catalogs, manuals, pamphlets, and other bound or spiral-bound documents" can't be scanned; ship to yourself <Src href={S.stableScanNotice} /></td><td>Same bound-item rule <Src href={S.stableScanNotice} /></td></tr>
+      <tr><td><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /></td><td>—</td><td>"Standard Mail" (flyers, circulars, advertising and catalogues, and items marked "Standard," "Std," "Std Pre-sort" or "non-profit") is not scanned or put in your mailbox and may be discarded or recycled <Src href={S.usgmTerms} /></td></tr>
+    </tbody>
+  </table></div>
+  <p>Watch the non-profit marking: under US Global Mail's terms, mail postmarked "non-profit" counts as Standard Mail too <Src href={S.usgmTerms} />, so a newsletter from a charity you support may never show up. If that matters, ask the sender for an email edition. More on junk rules and overage fees: <a href="/virtual-mailbox-junk-mail/">does junk mail count?</a></p>
+
+  <h2>USPS forwarding won't carry subscriptions for long</h2>
+  <ul>
+    <li>Under a change of address, USPS forwards Periodicals (magazines, newsletters) for 60 days, against 12 months for First-Class Mail <Src href={S.uspsCoaBasics} label="USPS" />.</li>
+    <li>Periodicals are forwarded free for those 60 days "if fully prepaid by the sender" <Src href={S.uspsForward} label="USPS" />.</li>
+    <li>USPS Marketing Mail (advertisements, catalogs, retail offers) is forwarded only if the mailer gives forwarding instructions <Src href={S.uspsCoaBasics} label="USPS" />.</li>
+  </ul>
+  <p>So after you <a href="/change-address-to-virtual-mailbox/">move your address to a mailbox</a>, give each publisher the new address directly instead of counting on forwarding.</p>
+
+  <h2>What to do with each subscription</h2>
+  <ol>
+    <li><strong>Has a digital edition?</strong> Switch to it and cancel print. Traveling Mailbox itself suggests checking with the publisher about a digital edition <Src href={S.tmbMagazines} />.</li>
+    <li><strong>You want the paper copy?</strong> Have issues forwarded in batches. Traveling Mailbox charges postage plus $2 per shipment, not per item <Src href={S.tmbPricing} />; see <a href="/virtual-mailbox-forwarding-fees/">forwarding fees</a> for others.</li>
+    <li><strong>Don't want it at all?</strong> Shred it and cancel or unsubscribe, so it stops counting against plan limits. See <a href="/virtual-mailbox-mail-shredding/">shredding fees</a>.</li>
+  </ol>
+  <p>Paper piles up fast if you let it sit: Traveling Mailbox keeps physical envelopes free for 30 days <Src href={S.tmbPricing} /> and Virtual Post Mail stores physical mail for up to 60 days <Src href={S.vpmTerms} />. See <a href="/virtual-mailbox-storage-fees/">how long mail is kept</a>.</p>
+
+  <p>More: <a href="/informed-delivery-vs-virtual-mailbox/">Informed Delivery vs a mailbox</a> · <a href="/virtual-mailbox-pricing-comparison/">pricing compared</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
