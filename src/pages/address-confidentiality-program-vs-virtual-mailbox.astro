@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Address Confidentiality Programs vs a Virtual Mailbox: Who Qualifies, Who Must Accept the Address, and What Each Forwards';
+const description = 'State address confidentiality programs (Texas ACP, California Safe at Home, Washington ACP) give survivors a substitute address that government agencies must accept. How that differs from a private virtual mailbox, from each program\'s official pages. Checked Dec 13, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-13"};
+---
+<Base title={title} description={description} updated="2026-12-13" schema={schema}>
+  <h1>Address confidentiality programs vs a virtual mailbox</h1>
+  <div class="answer"><p><strong>Short answer:</strong> A state address confidentiality program (ACP) is a free government substitute address for survivors of domestic violence, sexual assault, stalking, trafficking and some other groups. State and local agencies must accept it in place of your home address <Src href={S.caSahApplicants} label="CA Safe at Home" /> <Src href={S.waAcp} label="WA ACP" />. A virtual mailbox is a private service anyone can buy, and no agency has to accept it as a residence. Private businesses don't have to accept an ACP address either <Src href={S.txAcpUse} label="Texas OAG" />, so some participants use both.</p></div>
+  <p class="lede">People looking for a way to keep a home address out of public records often find virtual mailboxes first. If you are in danger, your state's confidentiality program may protect you in ways a mailbox can't. We read the official pages for three programs (Texas, California and Washington) on December 13, 2026. If you are in immediate danger, call 911. The National Domestic Violence Hotline is 800-799-SAFE (7233) <Src href={S.txAcp} label="Texas OAG" />. This isn't legal advice.</p>
+
+  <h2>Three state programs side by side</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>Texas ACP</th><th>California Safe at Home</th><th>Washington ACP</th></tr></thead>
+    <tbody>
+      <tr><td>Run by</td><td>Office of the Attorney General <Src href={S.txAcp} /></td><td>Secretary of State <Src href={S.caSah} /></td><td>Secretary of State <Src href={S.waAcp} /></td></tr>
+      <tr><td>Who qualifies</td><td>Victims of family violence, sexual assault, human trafficking, stalking or child abduction, with a protective order or temporary injunction, or documentation of the crime <Src href={S.txAcp} /></td><td>California residents who are victims of domestic violence, stalking, sexual assault, human trafficking, child abduction or elder or dependent adult abuse; certain reproductive and gender-affirming health care providers, employees, patients and volunteers; public entity employees and contractors who faced threats; and household members, who fear for their safety <Src href={S.caSahApplicants} /></td><td>People living in Washington who are adult survivors of domestic violence, sexual assault, stalking or trafficking and fear for their safety, parents or guardians acting for an eligible minor or incapacitated person, or criminal justice affiliates, elections officials or protected health care workers targeted by threats or harassment <Src href={S.waAcpQualify} /></td></tr>
+      <tr><td>How you apply</td><td>An advocate is recommended; you can also download an application <Src href={S.txAcp} /></td><td>Through a designated enrolling agency <Src href={S.caSahApplicants} /></td><td>With a designated Application Assistant <Src href={S.waAcp} /></td></tr>
+      <tr><td>Who must accept the address</td><td>The program says you can use it to enroll children in school, get a driver's license and register to vote <Src href={S.txAcp} />; banks and private companies don't have to, "but many will" if you explain and show your card or acceptance letter <Src href={S.txAcpUse} /></td><td>State, county and city agencies and California courts must accept it as your actual residence address <Src href={S.caSahFaq} />; private entities, businesses and the federal government aren't required to <Src href={S.caSahApplicants} /></td><td>State and local agencies, law enforcement and courts use it as your residential address on new public records (RCW 40.24.050) <Src href={S.waAcp} /></td></tr>
+      <tr><td>What mail is forwarded</td><td>First-class letters and legal documents; not magazines, packages or prescriptions <Src href={S.txAcpUse} /></td><td>First-class, registered and certified mail, at no cost; not packages, periodicals, catalogs, prescriptions, liquids or fragile items <Src href={S.caSahFaq} /></td><td>Mail forwarding is included <Src href={S.waAcp} />; the program asks whether you can manage if mail is delayed by as much as 10 days <Src href={S.waAcpFit} /></td></tr>
+      <tr><td>Mail delay</td><td>"Three to four day delay" <Src href={S.txAcp} /></td><td>—</td><td>Up to 10 days <Src href={S.waAcpFit} /></td></tr>
+      <tr><td>Enrollment length</td><td>3 years at a time, then reapply <Src href={S.txAcp} /></td><td>—</td><td>Four years unless you withdraw or are cancelled <Src href={S.waAcp} /></td></tr>
+      <tr><td>Legal papers</td><td>—</td><td>Safe at Home serves as agent for service of process <Src href={S.caSahFaq} /></td><td>The Secretary of State accepts service for participants <Src href={S.waAcp} /></td></tr>
+    </tbody>
+  </table></div>
+  <p>A dash means the program's pages we read don't state it. Every state runs its own program with its own rules, so check yours.</p>
+
+  <h2>What a virtual mailbox can and can't do here</h2>
+  <ul>
+    <li><strong>It isn't a residence address for government records.</strong> An ACP address works because state law makes agencies accept it. A mailbox address gets no such protection. Federal REAL ID rules allow an alternative address on a license for people enrolled in a state address confidentiality program <Src href={S.ecfr3717} label="6 CFR 37.17" />; a commercial mailbox isn't on that list.</li>
+    <li><strong>It can cover what an ACP won't.</strong> The programs above don't forward packages, and private businesses don't have to accept the ACP address. A virtual mailbox gives you a street-style address for online orders, subscriptions and private accounts. See <a href="/virtual-mailbox-packages/">receiving packages</a> and <a href="/how-to-write-virtual-mailbox-address/">how to write a mailbox address</a>.</li>
+    <li><strong>Business filings:</strong> California's Safe at Home FAQ says the program's P.O. box can't be used as a business entity's street address. It notes some filers have used commercial mail receiving agencies or private mailboxes, "such as services offered by shipping centers or virtual mailbox providers," if the address is a legitimate street address with a suite, unit or mailbox number and meets filing requirements <Src href={S.caSahFaq} label="CA Safe at Home FAQ" />. More in <a href="/virtual-mailbox-for-llc/">mailbox addresses for an LLC</a>.</li>
+    <li><strong>Your ID stays on file.</strong> Opening a mailbox requires USPS Form 1583 with photo ID <Src href={S.usps1583} label="USPS PS 1583" />. Read <a href="/virtual-mailbox-security-privacy/">virtual mailbox security and privacy</a> before relying on one for safety.</li>
+  </ul>
+
+  <h2>If you add a virtual mailbox</h2>
+  <p>Scan-and-forward services include <Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /> (from $15 a month <Src href={S.tmbPricing} />), <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> (from $20 a month <Src href={S.vpmPricing} />) and <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" />. Compare them all in the <a href="/virtual-mailbox-pricing-comparison/">price comparison</a>.</p>
+
+  <p>More: <a href="/virtual-mailbox-drivers-license/">mailbox addresses on a driver's license</a> · <a href="/virtual-mailbox-voter-registration/">voter registration</a> · <a href="/service-of-process-virtual-mailbox/">court papers at a mailbox</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

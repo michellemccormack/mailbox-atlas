@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'FCC Amateur Radio and Other Licenses at a Mailbox Address: The 97.23 Mailing-Address Rule, ULS and CORES';
+const description = 'Can a ham radio or other FCC license use a P.O. box or virtual mailbox address? What 47 CFR 97.23, 97.21, 1.5 and 1.8002 require, what the FCC\'s ULS help says about P.O. boxes, and the 10-business-day CORES update rule. Checked Dec 13, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-13"};
+---
+<Base title={title} description={description} updated="2026-12-13" schema={schema}>
+  <h1>FCC licenses at a mailbox address</h1>
+  <div class="answer"><p><strong>Short answer:</strong> The FCC asks for a <em>mailing</em> address, not a home address. Each amateur license grant "must show the grantee's correct name, mailing address, and email address" <Src href={S.ecfr9723} label="47 CFR 97.23" />, and the FCC's licensing help says "You may list a PO Box and/or a physical address for a wireless application" <Src href={S.fccUlsHelp} label="FCC ULS help" />. A mailbox works if FCC mail actually reaches you. Undeliverable FCC mail can cost you the license <Src href={S.fccAmateurAddress} label="FCC" />.</p></div>
+  <p class="lede">Ham radio operators and other FCC wireless licensees often ask whether they can keep a home address off their license. We read the FCC rules on eCFR and the FCC's own help pages on December 13, 2026. This isn't legal advice.</p>
+
+  <h2>The rules, in plain words</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Question</th><th>What the FCC says</th></tr></thead>
+    <tbody>
+      <tr><td>What address goes on an amateur license?</td><td>The grantee's "correct name, mailing address, and email address" <Src href={S.ecfr9723} label="97.23" /></td></tr>
+      <tr><td>Can it be a P.O. box?</td><td>"You may list a PO Box and/or a physical address for a wireless application. The address will become the address of record for official FCC correspondence." <Src href={S.fccUlsHelp} label="ULS help" /></td></tr>
+      <tr><td>What if FCC mail bounces?</td><td>Revocation of the station license or suspension of the operator license may result when FCC correspondence is returned as undeliverable <Src href={S.ecfr9723} label="97.23" /> <Src href={S.fccAmateurAddress} label="FCC" /></td></tr>
+      <tr><td>Do I have to update it?</td><td>Yes: you must apply to modify the license "as necessary to show the correct mailing and email address" <Src href={S.ecfr9721} label="97.21" />, filed electronically in ULS for an operator/primary station license <Src href={S.fccAmateurAddress} label="FCC" /></td></tr>
+      <tr><td>All FCC licensees</td><td>Each licensee must give the FCC an address for serving documents, and is responsible for making sure documents sent there "will promptly reach him or some person authorized by him" <Src href={S.ecfr15} label="1.5" /></td></tr>
+      <tr><td>Your FRN in CORES</td><td>The CORES registration includes an address; registrants must update it "within 10 business days of any change" <Src href={S.ecfr18002} label="1.8002" /></td></tr>
+      <tr><td>Does updating CORES update my license?</td><td>No. "The address and contact information you have entered in CORES registration will not be automatically associated with your licenses"; update ULS separately <Src href={S.fccAmateurAddress} label="FCC" /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Why people use a mailbox for this</h2>
+  <ul>
+    <li><strong>Privacy:</strong> your licensee information "appears on your FCC license" <Src href={S.fccUlsHelp} label="ULS help" />, and the FCC runs a public <a href={S.fccAmateurSearch} target="_blank" rel="noopener">Amateur License Search</a>. A mailbox address keeps your home street address off that record.</li>
+    <li><strong>Moving or traveling:</strong> RVers and frequent movers can keep one address on file instead of filing an update every move. See <a href="/virtual-mailbox-for-rvers/">mail for full-time RVers</a>.</li>
+    <li><strong>Seeing FCC letters fast:</strong> a scanning service shows you the envelope after it arrives at the mailbox, so a letter from the FCC doesn't sit unread.</li>
+  </ul>
+
+  <h2>Make sure FCC mail gets through</h2>
+  <ul>
+    <li>Write the address exactly as the provider gives it, including the suite or PMB number. See <a href="/how-to-write-virtual-mailbox-address/">how to write a mailbox address</a>.</li>
+    <li>Add the name on the license as a recipient on your mailbox. US Global Mail, for example, says each adult recipient needs their own two IDs and Form 1583 <Src href={S.usgmRemoveRecipient} label="USGM" />; Virtual Post Mail explains its recipient rules in its help center <Src href={S.vpmRecipients} label="VPM" />. See <a href="/form-1583-rejected/">why Form 1583s get rejected</a>.</li>
+    <li>Update both places when you switch mailboxes: the license in ULS <Src href={S.fccAmateurAddress} label="FCC" /> and your FRN in CORES within 10 business days <Src href={S.ecfr18002} label="1.8002" />. More in <a href="/switch-virtual-mailbox-location/">switching mailbox locations</a>.</li>
+  </ul>
+  <p>Scan-and-forward services include <Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /> (from $15 a month <Src href={S.tmbPricing} />), <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> (from $20 a month <Src href={S.vpmPricing} />) and <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" />.</p>
+
+  <p>More: <a href="/virtual-mailbox-vs-po-box/">virtual mailbox vs P.O. box</a> · <a href="/professional-license-virtual-mailbox-address/">professional license renewals</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
