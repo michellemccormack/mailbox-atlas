@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Getting a State ID With No Fixed Address: Shelter Letters, Fee Waivers and Where a Virtual Mailbox Fits';
+const description = 'What Texas DPS and California DMV accept when you have no home address (shelter and service-provider letters, the Texas Residency Affidavit, California\'s no-fee ID), what REAL ID requires, and why a virtual mailbox isn\'t proof of residence. Checked Dec 13, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-13"};
+---
+<Base title={title} description={description} updated="2026-12-13" schema={schema}>
+  <h1>A state ID with no fixed address</h1>
+  <div class="answer"><p><strong>Short answer:</strong> If you have no home address, states accept a letter from a shelter or service provider instead. In Texas, a homeless shelter, nonprofit or similar provider can give a notarized letter or notarized Residency Affidavit (DL-5) saying where you live or get services and that it receives mail for you <Src href={S.txDl5} label="Texas DPS DL-5" />. California accepts a letter on letterhead from a homeless shelter, nonprofit, faith-based organization, employer or government agency <Src href={S.caDmvResidency} label="CA DMV" />, and unhoused applicants may get a no-fee ID card <Src href={S.caDmvId} label="CA DMV" />. A virtual mailbox can't stand in for that proof.</p></div>
+  <p class="lede">This page is for people without a fixed address, and for the people helping them. If you have a home and want to know whether a mailbox address can go on your license, see <a href="/virtual-mailbox-drivers-license/">mailbox addresses on a driver's license</a> instead. We read the federal REAL ID rule, Texas Department of Public Safety forms and California DMV pages on December 13, 2026. This isn't legal advice.</p>
+
+  <h2>Texas and California side by side</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>Texas (DPS)</th><th>California (DMV)</th></tr></thead>
+    <tbody>
+      <tr><td>Normal residency proof</td><td>Two documents with your name and Texas residential address, showing at least 30 days in Texas <Src href={S.txDl5} /></td><td>At least one residency document; its California mailing address must match the mailing address on your application, except items marked with an asterisk <Src href={S.caDmvResidency} /></td></tr>
+      <tr><td>No home address?</td><td>A representative of a governmental entity, not-for-profit, homeless shelter, transitional service provider, assisted care home or group/half-way house gives a notarized letter or notarized DL-5 certifying where you live or receive services and that they receive your mail, in place of the two documents. The representative doesn't have to come with you. <Src href={S.txDl5} /></td><td>A letter on letterhead from a homeless shelter, shelter for abused women, nonprofit entity, employer, faith-based organization or government within the U.S. attesting that you're a California resident <Src href={S.caDmvResidency} /></td></tr>
+      <tr><td>Fee help</td><td>—</td><td>No-fee ID card if you are a "homeless person" as defined by the McKinney-Vento Act; reduced fee if you meet income requirements for certain assistance programs <Src href={S.caDmvId} />. A government agency or nonprofit verifies housing status and issues the No Fee ID verification form (DL 933) <Src href={S.caDmvNoFeeOrgs} />.</td></tr>
+      <tr><td>REAL ID</td><td>—</td><td>Unhoused applicants can get a REAL ID with identity and Social Security documents plus two proofs of residency; the DL 933 and a shelter or similar letter can serve as those two <Src href={S.caDmvNoFeeOrgs} /></td></tr>
+      <tr><td>Exempt from residency proof</td><td>Address confidentiality program participants, people incarcerated in TDCJ facilities, minors in DFPS conservatorship, under-21s in DFPS paid foster care, and homeless youth as defined by 42 U.S.C. 11434a <Src href={S.txDl5} /></td><td>—</td></tr>
+      <tr><td>How the card arrives</td><td>—</td><td>By mail, within three to four weeks <Src href={S.caDmvId} /></td></tr>
+    </tbody>
+  </table></div>
+  <p>A dash means the page we read doesn't address it. Texas's general residency rules are on the <a href={S.txDpsResidency} target="_blank" rel="noopener">DPS residency page</a>.</p>
+
+  <h2>What federal REAL ID rules say</h2>
+  <ul>
+    <li>To prove your principal residence you present at least two documents of the state's choice with your name and principal residence, and "A street address is required except as provided in § 37.17(f)" <Src href={S.ecfr3711} label="6 CFR 37.11" />.</li>
+    <li>That exception lets the card show an alternative address where state law or DMV procedure permits it, for address confidentiality program participants and for addresses suppressed by law or court order. Where no street number and name are assigned for mail delivery, a USPS address convention is acceptable <Src href={S.ecfr3717} label="6 CFR 37.17" />.</li>
+    <li>States may set up a written exceptions process for people who can't present all documents for reasons beyond their control, to establish identity or date of birth <Src href={S.ecfr3711} label="6 CFR 37.11(h)" />.</li>
+  </ul>
+
+  <h2>Where a virtual mailbox fits, and where it doesn't</h2>
+  <ul>
+    <li><strong>Not proof of residence.</strong> Both states ask for a residence, or a provider's letter about where you live or get services. A commercial mailbox is neither.</li>
+    <li><strong>It needs ID to open.</strong> USPS Form 1583 asks for two forms of identification, one with a photo <Src href={S.usps1583} label="USPS PS 1583" />, so a mailbox usually comes after you have an ID, not before.</li>
+    <li><strong>Afterward, it's a steady mailing address.</strong> Once you have ID, a mailbox gives you an address that doesn't change when you move between shelters or cities, with mail scanned to your phone. See <a href="/virtual-mailbox-vs-po-box/">virtual mailbox vs P.O. box</a> and <a href="/snap-medicaid-mail-virtual-mailbox/">SNAP and Medicaid mail</a>.</li>
+    <li><strong>In danger?</strong> A state address confidentiality program may fit better; see <a href="/address-confidentiality-program-vs-virtual-mailbox/">address confidentiality programs vs a virtual mailbox</a>.</li>
+  </ul>
+  <p>Low-cost options include <Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /> (from $15 a month <Src href={S.tmbPricing} />) and <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> (from $20 a month <Src href={S.vpmPricing} />). The <a href="/cheapest-virtual-mailbox/">cheapest virtual mailbox</a> page lists lower-priced locations.</p>
+
+  <p>More: <a href="/virtual-mailbox-for-rvers/">mail for full-time RVers</a> · <a href="/health-insurance-marketplace-address-virtual-mailbox/">HealthCare.gov address rules</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

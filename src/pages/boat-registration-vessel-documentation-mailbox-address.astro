@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Boat Registration and Coast Guard Documentation With a Mailbox Address: Residence vs Mailing Address';
+const description = 'Can you register or document a boat at a P.O. box or virtual mailbox? What the Coast Guard\'s CG-1258 and 46 CFR 67.113 require of the managing owner, the 30-day change-of-address rule, federal rules for state numbering, and Texas\'s PWD 143. Checked Dec 13, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-13"};
+---
+<Base title={title} description={description} updated="2026-12-13" schema={schema}>
+  <h1>Boat registration and documentation with a mailbox address</h1>
+  <div class="answer"><p><strong>Short answer:</strong> A mailbox can be your <em>mailing</em> address, but both the Coast Guard and states also ask where you live. For a documented vessel, an individual managing owner's address must be "any residence of the managing owner" <Src href={S.ecfr67113} label="46 CFR 67.113" />, and the Coast Guard's change-of-address sample says "A physical address is required when using a post office box" <Src href={S.nvdcAddressChange} label="NVDC" />. Texas's boat application has separate principal residence and mailing address lines, and mails title and registration to the applicant's address <Src href={S.tpwdPwd143} label="TPWD PWD 143" />.</p></div>
+  <p class="lede">Liveaboards, cruisers and owners who keep a boat far from home often route mail through a virtual mailbox. Boats can be federally documented with the Coast Guard, numbered by a state, or both. We read the Coast Guard's documentation rules on eCFR, the National Vessel Documentation Center (NVDC) forms, the federal rules for state numbering and Texas Parks and Wildlife's application on December 13, 2026. This isn't legal advice.</p>
+
+  <h2>Coast Guard documentation (federal)</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Question</th><th>What the rules say</th></tr></thead>
+    <tbody>
+      <tr><td>Whose address goes on the application?</td><td>The managing owner's, designated on form CG-1258 <Src href={S.ecfr67113} label="67.113" />. NVDC's instructions and forms are on its <a href={S.nvdcForms} target="_blank" rel="noopener">Instructions and Forms page</a>.</td></tr>
+      <tr><td>What address counts?</td><td>For an individual, "any residence of the managing owner"; for a partnership, its address in its organizing state or its principal place of business; for a corporation, its address for service of process in its state of incorporation or its principal place of business <Src href={S.ecfr67113} label="67.113" /></td></tr>
+      <tr><td>Must it be in the U.S.?</td><td>For a vessel owned by more than one person, the managing owner must have a U.S. address, unless no owner has one <Src href={S.ecfr67113} label="67.113" /></td></tr>
+      <tr><td>Can I add a P.O. box for mail?</td><td>The NVDC address change sample has a P.O. box line and says a physical address is required when using a post office box <Src href={S.nvdcAddressChange} label="NVDC" /></td></tr>
+      <tr><td>I moved. Deadline?</td><td>Report a change of the managing owner's address to NVDC within 30 days <Src href={S.ecfr67113} label="67.113" /> <Src href={S.ecfr67321} label="67.321" /></td></tr>
+      <tr><td>Who can request the change?</td><td>Only the managing owner; agents need a letter of authorization signed by the managing owner. Requests go in PDF form to the email shown on the sample <Src href={S.nvdcAddressChange} label="NVDC" /></td></tr>
+      <tr><td>Is the hailing port my address?</td><td>No. The hailing port is a U.S. place, including the state, marked on the vessel <Src href={S.ecfr67119} label="67.119" />; it's separate from the managing owner's address.</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>State numbering and titles</h2>
+  <ul>
+    <li><strong>Federal minimums:</strong> a state's application for a certificate of number must include the "address of owner, including ZIP code" <Src href={S.ecfr17417} label="33 CFR 174.17" />, and the certificate itself shows the owner's address <Src href={S.ecfr17419} label="33 CFR 174.19" />. States decide which address that is.</li>
+    <li><strong>Texas:</strong> form PWD 143 asks for a principal residence address and, separately, a mailing address (with a "same as principal residence" box). The applicant section says "Title and registration information will be mailed to this address only" <Src href={S.tpwdPwd143} label="PWD 143" />. Titles print 21 days after processing and are mailed from TPWD headquarters in Austin <Src href={S.tpwdPwd143} label="PWD 143" />.</li>
+    <li><strong>Moving to Texas with a boat?</strong> PWD 143 lists a $15 new resident tax when transferring an out-of-state title or registration <Src href={S.tpwdPwd143} label="PWD 143" />.</li>
+  </ul>
+  <p>Other states publish their own forms, so check yours. Domicile questions for people who live on the move are covered in <a href="/virtual-mailbox-for-rvers/">mail for full-time RVers</a> and <a href="/snowbird-two-state-address-virtual-mailbox/">snowbirds with two homes</a>.</p>
+
+  <h2>Where a mailbox helps boat owners</h2>
+  <ul>
+    <li><strong>Renewal notices and titles</strong> get scanned while you're cruising, then forwarded to the next port. See <a href="/virtual-mailbox-forwarding-fees/">forwarding fees</a>.</li>
+    <li><strong>Parts and packages</strong> wait at the mailbox; see <a href="/virtual-mailbox-packages/">receiving packages</a>.</li>
+    <li><strong>Keep the residence current:</strong> the mailbox doesn't replace the residence address the Coast Guard or your state has on file.</li>
+  </ul>
+  <p>Scan-and-forward services include <Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /> (from $15 a month, forwarding anywhere in the world at postage + $2 per shipment <Src href={S.tmbPricing} />), <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> (from $20 a month <Src href={S.vpmPricing} />) and <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" />.</p>
+
+  <p>More: <a href="/faa-aircraft-pilot-registration-mailbox-address/">FAA aircraft and pilot registrations</a> · <a href="/virtual-mailbox-vehicle-registration/">registering a vehicle</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
