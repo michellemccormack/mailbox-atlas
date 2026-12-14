@@ -1,14 +1,16 @@
 ---
 import Base from '../layouts/Base.astro';
+import AffCTA from '../components/AffCTA.astro';
 import Src from '../components/Src.astro';
 import Aff from '../components/Aff.astro';
 import { S } from '../data/sources.js';
-const title = 'Virtual Mailbox Check Deposit Fees Compared: Free, $3, $4.95 or $10 a Check';
-const description = 'What it costs to have a virtual mailbox deposit a paper check: US Global Mail (no handling fee), Stable (from $3/check), Traveling Mailbox ($4.95 + postage), iPostal1 ($4.95 per 5 checks), Earth Class Mail ($10, or $39/mo for 5). From each provider\'s own page.';
+const title = "Virtual Mailbox With Check Deposit 2026: Fees Compared";
+const description = "Virtual mailbox with check deposit in 2026: US Global Mail (no handling fee), Stable (from $3), Traveling Mailbox ($4.95 + postage), iPostal1, Earth Class.";
 const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-11-25"};
 ---
-<Base title={title} description={description} updated="2026-11-25" schema={schema}>
+<Base title={title} noSuffix description={description} updated="2026-11-25" schema={schema}>
   <h1>Virtual mailbox check deposit fees, compared</h1>
+  <AffCTA ids={["usglobalmail","travelingmailbox"]}>Providers on this page that handle check deposits:</AffCTA>
   <p class="lede">If customers or clients still mail you paper checks, the deposit fee can cost more than the mailbox itself. Usually the provider endorses the check and mails it to your bank, and you pay a handling fee plus postage. Here's what each provider publishes, as of November 20, 2026, with PhysicalAddress.com added on November 25, 2026.</p>
 
   <div class="tablewrap"><table>

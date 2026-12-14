@@ -1,15 +1,17 @@
 ---
 import Base from '../layouts/Base.astro';
+import AffCTA from '../components/AffCTA.astro';
 import Src from '../components/Src.astro';
 import Aff from '../components/Aff.astro';
 import { S } from '../data/sources.js';
-const title = 'Cheapest Virtual Mailbox in 2026: Anytime Mailbox From $5.99, and the Catch';
-const description = 'Anytime Mailbox is the cheapest virtual mailbox we found, from $5.99 a month at its lowest-priced location (checked Dec 11, 2026), and we found no unlisted deals or sales. The lowest advertised prices: Anytime Mailbox from $5.99, PhysicalAddress.com from $7.98, PostScan Mail from $8.33 a month billed annually, iPostal1 from $9.99, Traveling Mailbox $15 with scans included. Which one is cheapest depends on how much mail you open.';
+const title = "Cheapest Virtual Mailbox 2026: Plans From $5.99 a Month";
+const description = "Cheapest virtual mailbox in 2026: Anytime Mailbox from $5.99 a month, PhysicalAddress.com $7.98, PostScan Mail $8.33, iPostal1 $9.99. Checked Dec 11, 2026.";
 const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-09"};
 ---
-<Base title={title} description={description} schema={schema}>
-  <h1>The cheapest virtual mailbox</h1>
+<Base title={title} noSuffix description={description} schema={schema}>
+  <h1>The cheapest virtual mailbox in 2026</h1>
   <div class="answer"><p><strong>Short answer:</strong> Anytime Mailbox has the lowest prices, from $5.99 a month at the cheapest location we found (its FAQ says $4.99), but each location sets its own plans. PhysicalAddress.com Plan 30 starts at $7.98, PostScan Mail at $8.33 a month billed yearly, and iPostal1 at $9.99. If you open several letters a month, PhysicalAddress.com Plan 30 includes 10 content scans, and Traveling Mailbox Basic ($15 with 35 page scans and no notary) can still cost less overall once you outgrow those allowances. <Src href={S.atm} /><Src href={S.atmFl} label="Florida" /><Src href={S.paPricing} /><Src href={S.psm} /><Src href={S.ip} /><Src href={S.tmb} /></p></div>
+  <AffCTA ids={["travelingmailbox","usglobalmail","virtualpostmail"]}>Prefer a published plan price? See:</AffCTA>
   <p class="lede">The lowest price is at Anytime Mailbox: its FAQ says "Our cheapest virtual mailbox plans are $4.99" <Src href={S.atm} />, but the cheapest location we found on December 9, 2026 starts at $5.99 <Src href={S.atmFl} label="Florida" />. But the cheapest plan only stays cheapest if you rarely open mail. Prices below were checked on November 19, 2026 (Anytime Mailbox rechecked December 9), with PhysicalAddress.com added from its own pages on November 25, 2026. We found no "unlisted deal" or sale page on Anytime Mailbox's homepage on December 11, 2026 <Src href={S.atm} />; the savings it does publish are in <a href="/anytime-mailbox-coupons-and-discounts/">Anytime Mailbox coupons and discounts</a>.</p>
 
   <p>Want your own number? The <a href="/virtual-mailbox-chooser/">virtual mailbox chooser</a> works out a monthly cost for your mail volume, scans and checks.</p>

@@ -1,15 +1,17 @@
 ---
 import Base from '../layouts/Base.astro';
+import AffCTA from '../components/AffCTA.astro';
 import Src from '../components/Src.astro';
 import Aff from '../components/Aff.astro';
 import { S } from '../data/sources.js';
-const title = 'Can an LLC Use a Virtual Mailbox Address? Registered Agent vs Business Address, and the Best-Fit Plans';
-const description = 'A virtual mailbox can usually be your LLC\'s mailing or business address, but not its registered office. What Texas, Florida, California and the IRS actually ask for, and which providers bundle a registered agent, with prices from their own pages.';
+const title = "Virtual Mailbox for an LLC (2026): What It Can and Can't Do";
+const description = "Can an LLC use a virtual mailbox address? Yes as a mailing address, not as the registered office in TX, FL or CA. Providers that bundle a registered agent.";
 const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-06"};
 ---
-<Base title={title} description={description} updated="2026-12-06" schema={schema}>
+<Base title={title} noSuffix description={description} updated="2026-12-06" schema={schema}>
   <h1>Best virtual mailbox for an LLC (and what it can't do)</h1>
   <div class="answer"><p><strong>Short answer:</strong> A virtual mailbox works as an LLC's mailing address, and it can go on line 4 (mailing address) of IRS Form SS-4. It can't be the registered office on its own: Texas, Florida and California require a registered agent at a real in-state street address. Pair the mailbox with a registered agent service. <Src href={S.irsSs4} /><Src href={S.txFaq} /><Src href={S.fl0113} /></p></div>
+  <AffCTA ids={["virtualpostmail","travelingmailbox","usglobalmail"]}>Need an LLC mailing address? See plans from:</AffCTA>
   <p class="lede">An LLC deals with up to three addresses: a <strong>registered office</strong> where its registered agent accepts lawsuits, a <strong>principal office</strong>, and a <strong>mailing address</strong>. A virtual mailbox is built for the last one. It can't be the registered office unless someone there actually serves as your registered agent. Here's what the states and the IRS ask for, and which providers fill the gap. Texas Secretary of State wording re-checked December 6, 2026 against Form 205 instructions and the Start a Texas Business page; other sources checked November 20, 2026. This is a summary of published rules, not legal advice.</p>
 
   <h2>Can a virtual mailbox be your LLC's registered office?</h2>

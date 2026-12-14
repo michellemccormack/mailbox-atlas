@@ -1,14 +1,16 @@
 ---
 import Base from '../layouts/Base.astro';
+import AffCTA from '../components/AffCTA.astro';
 import Src from '../components/Src.astro';
 import Aff from '../components/Aff.astro';
 import { S } from '../data/sources.js';
-const title = 'Cheapest Virtual Mailbox in Texas, Florida, Delaware, Wyoming, California and New York';
-const description = 'The lowest starting price for a virtual mailbox address in six popular states, from every Anytime Mailbox location listed on November 23, 2026: Florida from $5.99, Delaware from $6.99, Texas, Wyoming and California from $7.99, New York from $8.99. City price ranges, and what each state requires for an LLC registered office.';
+const title = "Cheapest Virtual Mailbox by State (2026): FL From $5.99";
+const description = "Cheapest virtual mailbox by state in 2026: Florida from $5.99, Delaware $6.99, Texas, Wyoming and California $7.99, New York $8.99. City price ranges.";
 const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-11-23"};
 ---
-<Base title={title} description={description} updated="2026-11-23" schema={schema}>
+<Base title={title} noSuffix description={description} updated="2026-11-23" schema={schema}>
   <h1>Cheapest virtual mailbox by state</h1>
+  <AffCTA ids={["virtualpostmail","travelingmailbox","usglobalmail"]}>Want a flat price instead of a location-by-location search? See plans from:</AffCTA>
   <p class="lede">If you want a mailing address in a particular state, the cheapest option is usually an Anytime Mailbox location, because each local operator sets its own price. We went through every location Anytime Mailbox lists in Texas, Florida, Delaware, Wyoming, California and New York on November 23, 2026, and pulled out the lowest "starting from" price in each state and in the big cities.</p>
 
   <h2>Lowest starting price in each state</h2>

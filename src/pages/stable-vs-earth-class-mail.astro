@@ -1,14 +1,16 @@
 ---
 import Base from '../layouts/Base.astro';
+import AffCTA from '../components/AffCTA.astro';
 import Src from '../components/Src.astro';
 import Aff from '../components/Aff.astro';
 import { S } from '../data/sources.js';
-const title = 'Stable vs Earth Class Mail (LegalZoom Virtual Mail) for Startups: Cost at 5, 15 and 30 Letters';
-const description = 'Stable Grow ($59/mo, or $49 billed yearly, with 30 pieces and free scans) vs Earth Class Mail Starter ($39/mo, 5 items, $3 per extra). Overage, users, registered agent, check deposit and Form 1583, from both companies\' own pages.';
+const title = "Stable vs Earth Class Mail 2026: Cost at 5, 15, 30 Letters";
+const description = "Stable Grow ($59/mo, 30 pieces) vs Earth Class Mail Starter ($39/mo, 5 items, now LegalZoom Virtual Mail). Overage, check deposit and Form 1583 compared.";
 const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-11-21"};
 ---
-<Base title={title} description={description} updated="2026-11-21" schema={schema}>
+<Base title={title} noSuffix description={description} updated="2026-11-21" schema={schema}>
   <h1>Stable vs Earth Class Mail for a startup</h1>
+  <AffCTA ids={["virtualpostmail","travelingmailbox","usglobalmail"]}>Other virtual mailbox options for a startup:</AffCTA>
   <p class="lede">Both sell business-grade mail scanning to startups, but they charge in very different ways. Earth Class Mail (now LegalZoom Virtual Mail) has the lower sticker price and includes few pieces of mail. Stable costs more up front and includes six times as much. Which one is cheaper depends almost entirely on how much mail you get. Checked November 21, 2026.</p>
 
   <h2>Side by side</h2>
@@ -57,4 +59,5 @@ const schema = {"@context":"https://schema.org","@type":"Article","headline":tit
     <li><Aff id="earthclassmail" href="https://www.earthclassmail.com/" text="Earth Class Mail / LegalZoom Virtual Mail" /></li>
   </ul>
   <p>More: <a href="/earth-class-mail-alternatives/">Earth Class Mail alternatives</a> · <a href="/earth-class-mail-pricing/">Earth Class Mail pricing in full</a> · <a href="/virtual-mailbox-for-llc/">virtual mailbox for an LLC</a> · <a href="/virtual-mailbox-pricing-comparison/">all providers compared</a> · <a href="/">Mailbox Atlas home</a> · <a href="/us-global-mail-vs-ipostal1/">US Global Mail vs iPostal1</a></p>
+  <AffCTA ids={["virtualpostmail","travelingmailbox","usglobalmail"]}>Compare other virtual mailbox providers:</AffCTA>
 </Base>

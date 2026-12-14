@@ -1,14 +1,16 @@
 ---
 import Base from '../layouts/Base.astro';
+import AffCTA from '../components/AffCTA.astro';
 import Src from '../components/Src.astro';
 import Aff from '../components/Aff.astro';
 import { S } from '../data/sources.js';
-const title = 'Virtual Office vs Virtual Mailbox: What the Extra Money Buys';
-const description = 'A virtual mailbox gives you a street address and scanned mail from about $10 to $20 a month. A virtual office adds a phone line, receptionist, lobby listing or meeting rooms for $40 to $200 a month, often with a setup fee and a minimum term. Prices from iPostal1, Opus, Davinci, Traveling Mailbox and Virtual Post Mail, checked Nov 23, 2026.';
+const title = "Virtual Office vs Virtual Mailbox 2026: Cost Difference";
+const description = "Virtual office vs virtual mailbox: a mailbox is about $10 to $20 a month, a virtual office $40 to $200 with a phone line and receptionist. 2026 prices.";
 const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-11-23"};
 ---
-<Base title={title} description={description} updated="2026-11-23" schema={schema}>
+<Base title={title} noSuffix description={description} updated="2026-11-23" schema={schema}>
   <h1>Virtual office vs virtual mailbox</h1>
+  <AffCTA ids={["opus","virtualpostmail","travelingmailbox"]}>Compare a virtual office or a mailbox:</AffCTA>
   <p class="lede">Both give you a real street address that isn't your home. A virtual mailbox is built around mail: it scans envelopes, opens letters on request and forwards what you need. A virtual office is built around looking like an office: a business phone number, someone to answer it, a name in the building lobby, and rooms you can book. Here's what that difference costs, from the providers' own price lists on November 23, 2026.</p>
 
   <h2>The same company, both products</h2>

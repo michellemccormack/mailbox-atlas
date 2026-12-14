@@ -424,3 +424,8 @@ Skipped as duplicates: /virtual-mailbox-for-llc/ is already live; Massachusetts,
 - CA DMV no-fee organizations page FAQ swaps DL 933/DL 937 once; the rest of the page and the ID card page say DL 933 = no fee, DL 937 = reduced fee. Page avoids the FAQ wording.
 - NVDC's 12/21 FAQ PDF still says 10 days for a managing-owner address change; current 46 CFR 67.113(e) says 30 days (amended Dec 16, 2024). Used eCFR.
 - US Global Mail pricing shows $21*/$25* under a Month/Annual toggle; pages link USGM without a price.
+
+## Page ideas from the Search Console CTR audit (2026-12-13; ideas only, not built)
+- /virtual-mailbox-near-me/: hub for the "virtual mailbox near me" intent (22 impressions, position about 10, currently landing on /virtual-mailbox-addresses/alabama/ and /georgia/). Links to every state page, with a cheapest-by-state table from the existing location data.
+- /anytime-mailbox-price-changes/: dated log of Anytime Mailbox location price changes we have recorded (Arlington VA, La Jolla CA, San Francisco CA, Smyrna DE, Alpharetta GA, Mount Laurel NJ as of 2026-12-09). Targets "anytimemailbox price drop" (66 impressions, position about 9). Only list changes we actually recorded; re-check state pages first.
+- /earth-class-mail-reviews/: only if it can be built from public review pages and Earth Class Mail / LegalZoom Virtual Mail's own pages ("earth class mail reviews", 10 impressions). Otherwise fold into /earth-class-mail-alternatives/.

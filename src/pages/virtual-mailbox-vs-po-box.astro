@@ -1,15 +1,17 @@
 ---
 import Base from '../layouts/Base.astro';
+import AffCTA from '../components/AffCTA.astro';
 import Src from '../components/Src.astro';
 import Aff from '../components/Aff.astro';
 import { S } from '../data/sources.js';
-const title = 'Virtual Mailbox vs USPS PO Box: Cost, Street Address and Where Each Is Accepted';
-const description = 'A small USPS PO Box costs $31 to $170 per six months depending on the ZIP Code; entry plans at iPostal1, PostScan Mail and Traveling Mailbox run $99 to $180 a year. What each costs (USPS Notice 123, effective Oct 4, 2026), which one gets a street address and packages from UPS and FedEx, and where a PO Box or PMB address is refused. Checked Nov 22, 2026.';
+const title = "Online PO Box vs Virtual Mailbox 2026: Cost and Rules";
+const description = "Online PO box or virtual post office box? A USPS PO Box is $31 to $170 per six months; a virtual mailbox gives a street address. Costs and rules for 2026.";
 const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-11-22"};
 ---
-<Base title={title} description={description} updated="2026-11-22" schema={schema}>
-  <h1>Virtual mailbox vs PO Box</h1>
+<Base title={title} noSuffix description={description} updated="2026-11-22" schema={schema}>
+  <h1>Online PO Box (virtual post office box) vs USPS PO Box</h1>
   <div class="answer"><p><strong>Short answer:</strong> A USPS PO Box is usually cheaper, $31 to $170 per six months for the smallest box depending on ZIP Code, but you collect mail in person and the address reads "PO Box." A virtual mailbox, from $9.99 a month at iPostal1, gives a street address with a PMB number, accepts packages and scans your mail. <Src href={S.notice123} /><Src href={S.ipVma} /></p></div>
+  <AffCTA ids={["travelingmailbox","usglobalmail","virtualpostmail"]}>Want a street address and scanned mail instead of a PO Box? See plans from:</AffCTA>
   <p class="lede">A PO Box is usually cheaper, but you have to go to the Post Office to check it, and the address says "PO Box." A virtual mailbox costs more, gives you a street address with a "PMB" number, and scans your mail so you can read it from anywhere. Here's how the costs and the rules compare, from USPS's own price list and mail manual.</p>
 
   <h2>Side by side</h2>

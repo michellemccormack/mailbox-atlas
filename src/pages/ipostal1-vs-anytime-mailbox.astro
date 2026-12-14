@@ -1,14 +1,16 @@
 ---
 import Base from '../layouts/Base.astro';
+import AffCTA from '../components/AffCTA.astro';
 import Src from '../components/Src.astro';
 import Aff from '../components/Aff.astro';
 import { S } from '../data/sources.js';
-const title = 'iPostal1 vs Anytime Mailbox: Which Is Cheaper for Your Mail?';
-const description = 'Both advertise $9.99 plans, but iPostal1 uses one national fee schedule ($2.25 per scan, $0.35 per extra item) while every Anytime Mailbox operator sets their own. Side by side, with worked monthly costs, from both companies\' own pages.';
+const title = "iPostal1 vs Anytime Mailbox 2026: Which Is Cheaper?";
+const description = "iPostal1 vs Anytime Mailbox in 2026: both start near $9.99, but iPostal1 charges $2.25 per scan nationwide while Anytime operators set their own fees.";
 const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-09"};
 ---
-<Base title={title} description={description} updated="2026-12-09" schema={schema}>
+<Base title={title} noSuffix description={description} updated="2026-12-09" schema={schema}>
   <h1>iPostal1 vs Anytime Mailbox</h1>
+  <AffCTA ids={["travelingmailbox","usglobalmail","virtualpostmail"]}>Looking for an Anytime Mailbox promo or bonus? See our <a href="/anytime-mailbox-coupons-and-discounts/">coupons and discounts page</a>. Want a third option? Compare plans from:</AffCTA>
   <p class="lede">These two have the biggest location networks, and both start around $9.99. The real difference is how they price. iPostal1 has one national fee schedule. At Anytime Mailbox, each mail center operator writes their own plans. So the answer to "which is cheaper" depends on the specific address you choose and how much mail you open. Checked November 20, 2026.</p>
 
   <h2>Side by side</h2>
@@ -58,4 +60,5 @@ const schema = {"@context":"https://schema.org","@type":"Article","headline":tit
   </ul>
   <p>Deep dives: <a href="/ipostal1-pricing/">iPostal1 pricing explained</a> · <a href="/anytime-mailbox-pricing/">Anytime Mailbox pricing</a> · <a href="/virtual-mailbox-pricing-comparison/">all providers compared</a> · <a href="/">home</a></p>
   <p>Related: <a href="/us-global-mail-vs-ipostal1/">US Global Mail vs iPostal1</a> · <a href="/virtual-mailbox-in-person-pickup/">Picking up mail in person from a virtual mailbox</a></p>
+  <AffCTA ids={["travelingmailbox","usglobalmail","virtualpostmail"]}>Also compare plans from:</AffCTA>
 </Base>
