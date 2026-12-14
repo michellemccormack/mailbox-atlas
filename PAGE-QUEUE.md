@@ -367,17 +367,23 @@ Skipped as duplicates: /virtual-mailbox-for-llc/ is already live; Massachusetts,
 106. ~~Snowbirds splitting the year between two states: which address goes on what, and Florida's declaration of domicile (official state domicile pages; distinct from /virtual-mailbox-for-rvers/)~~ DONE 2026-12-11 (/snowbird-two-state-address-virtual-mailbox/; Fla. Stat. 222.17, NY DTF nonresident FAQ, USPS temporary COA)
 107. ~~Cash, gift cards and credit cards arriving at a virtual mailbox: what providers won't scan and how they handle them (Stable scan notice, VPM terms currency clause, USGM and TMB help pages)~~ DONE 2026-12-12 (/cash-gift-cards-virtual-mailbox/; credit cards left to /virtual-mailbox-debit-credit-cards/)
 108. ~~Magazines, newspapers and catalogs at a virtual mailbox: do subscriptions count toward limits and can they be scanned (VPM terms "will not be scanned" list, provider plan pages; distinct from /virtual-mailbox-junk-mail/)~~ DONE 2026-12-12 (/magazines-catalogs-virtual-mailbox/)
-109. State Address Confidentiality Programs vs a virtual mailbox: who qualifies for a substitute address and where each is accepted (official state ACP pages, e.g. South Dakota SOS; pick 3 states)
-110. FCC amateur radio and other FCC licenses at a mailbox address: the 47 CFR 97.23 mailing-address rule and what FCC ULS/CORES accept (fcc.gov and eCFR only)
-111. Aircraft registration with a mailbox address: FAA registry rules when a PO box or mail drop is used (14 CFR part 47, faa.gov registry pages only)
-112. Boat registration and USCG vessel documentation with a mailbox address (USCG NVDC forms/instructions; one or two state boating agencies with explicit address rules)
-113. State ID with no fixed address: what DMVs accept from people experiencing homelessness vs a virtual mailbox (official DMV pages, e.g. Texas DPS, California DMV; distinct from /virtual-mailbox-drivers-license/)
+109. ~~State Address Confidentiality Programs vs a virtual mailbox: who qualifies for a substitute address and where each is accepted (official state ACP pages, e.g. South Dakota SOS; pick 3 states)~~ DONE 2026-12-13 (/address-confidentiality-program-vs-virtual-mailbox/)
+110. ~~FCC amateur radio and other FCC licenses at a mailbox address: the 47 CFR 97.23 mailing-address rule and what FCC ULS/CORES accept (fcc.gov and eCFR only)~~ DONE 2026-12-13 (/fcc-amateur-radio-license-mailbox-address/)
+111. ~~Aircraft registration with a mailbox address: FAA registry rules when a PO box or mail drop is used (14 CFR part 47, faa.gov registry pages only)~~ DONE 2026-12-13 (/faa-aircraft-pilot-registration-mailbox-address/)
+112. ~~Boat registration and USCG vessel documentation with a mailbox address (USCG NVDC forms/instructions; one or two state boating agencies with explicit address rules)~~ DONE 2026-12-13 (/boat-registration-vessel-documentation-mailbox-address/)
+113. ~~State ID with no fixed address: what DMVs accept from people experiencing homelessness vs a virtual mailbox (official DMV pages, e.g. Texas DPS, California DMV; distinct from /virtual-mailbox-drivers-license/)~~ DONE 2026-12-13 (/state-id-no-fixed-address-vs-virtual-mailbox/)
 114. Concealed-carry / license-to-carry permits with a mailbox address: residential vs mailing address on the application (official state agency pages; pick 3 states)
 115. Global Entry / TSA PreCheck / NEXUS applications with a mailbox address: residential vs mailing address and where the card is mailed (cbp.gov Trusted Traveler and tsa.gov pages only)
 116. Selective Service registration and address changes with a virtual mailbox (sss.gov registration and change-of-address pages only)
 117. Notary public commission applications with a mailbox address: residence vs business vs mailing address (official secretary of state notary pages; pick 3 states with explicit rules)
 118. VA benefits mail at a virtual mailbox: changing your address with VA and what VA mails (va.gov change-of-address and benefits pages only)
 119. Small claims court with a mailbox address: what the plaintiff and defendant address fields require (official state court self-help forms; pick 3 states)
+120. Trademark applications with a mailbox address: USPTO's domicile-address rule vs the public mailing address, and when a PMB or virtual mailbox is refused (uspto.gov and 37 CFR 2.189 only)
+121. SAM.gov registration for federal contractors with a mailbox address: physical address vs mailing address rules (sam.gov / GSA help pages only)
+122. DEA registration and a mailbox address: why the registered location must be where controlled substances are kept (21 CFR 1301.12, deadiversion.usdoj.gov only)
+123. Medicare provider enrollment (CMS-855) practice location: why P.O. boxes and mail drops are rejected, and where a mailing address is allowed (cms.gov and 42 CFR 424 only)
+124. Child support payments and notices at a virtual mailbox: changing your address with the state agency and how payments are sent (federal OCSS plus 2 state child support agency pages)
+125. USDOT number / MCS-150 with a mailbox address: principal place of business vs mailing address for motor carriers (fmcsa.dot.gov and 49 CFR 390 only; distinct from the CDL driver page)
 
 ## Done (2026-12-11)
 - [x] /virtual-mailbox-firearms-ammunition/ (queue #104). Pub 52 341 (ammunition prohibited), 432 (handguns, rifles/shotguns, air guns, parts), 433 (ask ATF), 442 (switchblades); usps.com restrictions page; iPostal1 Do Not Ship list (domestic "Firearms" entry quoted verbatim, international weapons list); USGM cannot-ship article; TMB HAZMAT advisory + restrictions KB; VPM 292 + FAQ (consolidation removes outer packaging). Anytime: not covered (independent locations).
@@ -403,3 +409,18 @@ Skipped as duplicates: /virtual-mailbox-for-llc/ is already live; Massachusetts,
 - USGM terms-of-service and support articles curl fine. kb.travelingmailbox.com article pages curl fine (category pages only list titles). travelingmailbox.com/pricing returns a tiny page to curl; WebFetch works.
 - City license pages: Huntington Beach, Albuquerque, Fullerton and Chula Vista curl fine; lagunabeachcity.net returns 403 to curl.
 - The banned-text grep matches "pending" inside words like "depending"; avoid that word on live pages.
+
+## Done (2026-12-13; live-verified on mailboxatlas.com, no banned text)
+- [x] /address-confidentiality-program-vs-virtual-mailbox/ (queue #109). Texas OAG ACP + "Using Your ACP Address" (3-4 day delay, 3-year terms, no packages/magazines/prescriptions, banks not required), CA Safe at Home main/applicants/FAQ (state, county, city agencies and courts must accept; private and federal not required; FAQ says CMRA/virtual mailbox street addresses used for business filings), WA ACP main/qualify/fit pages (RCW 40.24.050, four-year certification, up to 10-day mail delay), 6 CFR 37.17(f).
+- [x] /fcc-amateur-radio-license-mailbox-address/ (queue #110). 47 CFR 97.23, 97.21, 1.5, 1.8002(b)(2) (10 business days); FCC amateur change-address page (CORES not linked to ULS); ULS License Manager help ("You may list a PO Box and/or a physical address").
+- [x] /faa-aircraft-pilot-registration-mailbox-address/ (queue #111). 14 CFR 47.17 ($5/$5/$2), 47.40 (7 years), 47.45 (30 days; PO box or mailing drop needs physical address), 61.60 (pilot certificates; PO box needs residential address), 48.110 (drones: physical address, mailing address only if no mail at physical); FAA register and change-of-address pages; AC 8050-1 (08-2026) items 9-10.
+- [x] /boat-registration-vessel-documentation-mailbox-address/ (queue #112). 46 CFR 67.113 (individual: "any residence"; 30 days), 67.321, 67.119; 33 CFR 174.17/174.19; NVDC Instructions and Forms (WebFetch) and Address Change Sample V1.2 ("physical address is required when using a post office box"; captured via search index because dco.uscg.mil returns 403 to curl); TPWD PWD 143 (principal residence + mailing address; $15 new resident tax; titles print 21 days after processing).
+- [x] /state-id-no-fixed-address-vs-virtual-mailbox/ (queue #113). Texas DPS DL-5 (Rev. 06/2023) instructions (notarized provider letter in lieu of two documents; exemptions incl. ACP and homeless youth), CA DMV ID card page (no-fee for McKinney-Vento homeless; card mailed in 3-4 weeks), CA DMV no-fee program page for organizations (DL 933; REAL ID for unhoused), CA residency documents list (shelter letter), 6 CFR 37.11(f)/(h), 37.17(f), USPS PS 1583 ID rule.
+- Also: homepage cards for all five; More links from driver's license, security/privacy, vehicle registration, RVers and voter registration pages. Added items 120-125.
+
+## Data notes (2026-12-13)
+- eCFR versioner API works with: curl --compressed "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-N.xml?part=P&section=S" (renderer API returns 302/empty).
+- dco.uscg.mil returns 403 to curl (pages and PDFs); WebFetch works for HTML pages only.
+- CA DMV no-fee organizations page FAQ swaps DL 933/DL 937 once; the rest of the page and the ID card page say DL 933 = no fee, DL 937 = reduced fee. Page avoids the FAQ wording.
+- NVDC's 12/21 FAQ PDF still says 10 days for a managing-owner address change; current 46 CFR 67.113(e) says 30 days (amended Dec 16, 2024). Used eCFR.
+- US Global Mail pricing shows $21*/$25* under a Month/Annual toggle; pages link USGM without a price.
