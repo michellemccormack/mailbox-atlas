@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'SAM.gov Registration With a Virtual Mailbox: Physical Address vs Mailing Address for Federal Contractors';
+const description = 'Can you register in SAM.gov or get a Unique Entity ID with a virtual mailbox or P.O. box? The physical address cannot be a P.O. box, mailbox rental, virtual address or hired registered agent address; the separate mailing address can differ. What GSA\'s Federal Service Desk says, checked Dec 14, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-14"};
+---
+<Base title={title} description={description} updated="2026-12-14" schema={schema}>
+  <h1>SAM.gov registration with a mailbox address</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Not as your physical address. To get a Unique Entity ID (UEI) or register in SAM.gov, an entity needs a physical address where its principals "conduct their business and store the entity's books and records," and GSA's Federal Service Desk lists post office boxes, "mailbox rentals," "virtual addresses" and "hired registered agent addresses" as unacceptable <Src href={S.fsdPhysicalAddr} label="FSD" />. SAM.gov also asks for a separate mailing address, which you can copy from the physical address "or enter a different address" <Src href={S.samChecklist} label="SAM.gov checklist" />. That's where a mailbox can go.</p></div>
+  <p class="lede">Small businesses chasing federal contracts or grants often set up a virtual mailbox first, then hit SAM.gov's entity validation. We read the SAM.gov registration checklist and the Federal Service Desk's physical-address article on December 14, 2026. This isn't legal advice.</p>
+
+  <h2>Physical address vs mailing address in SAM.gov</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>Physical address</th><th>Mailing address</th></tr></thead>
+    <tbody>
+      <tr><td>When you enter it</td><td>First, to get your UEI; it's validated <Src href={S.samChecklist} label="checklist" /></td><td>Later, in Core Data <Src href={S.samChecklist} label="checklist" /></td></tr>
+      <tr><td>What it must be</td><td>Where the principals (typically the owner, founder or CEO) conduct business and keep the books and records; "even if it is a home office" <Src href={S.fsdPhysicalAddr} label="FSD" /></td><td>"You can copy your physical address or enter a different address" <Src href={S.samChecklist} label="checklist" /></td></tr>
+      <tr><td>P.O. box?</td><td>No. "A post office box may not be used as your physical address" <Src href={S.samChecklist} label="checklist" /></td><td>The checklist sets no such limit on this field <Src href={S.samChecklist} label="checklist" /></td></tr>
+      <tr><td>Virtual mailbox or registered agent?</td><td>No: mailbox rentals, virtual addresses and hired registered agent addresses are unacceptable <Src href={S.fsdPhysicalAddr} label="FSD" /></td><td>The checklist sets no such limit on this field <Src href={S.samChecklist} label="checklist" /></td></tr>
+      <tr><td>Public?</td><td>Shown on public entity records unless you deselect public viewing <Src href={S.samChecklist} label="checklist" /></td><td>—</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Full list of unacceptable physical addresses</h2>
+  <p>GSA's Federal Service Desk lists: post office (PO) boxes, mailbox rentals, virtual addresses, co-working/shared spaces (with exceptions), short-term leased spaces, storage units, hired registered agent addresses and mobile offices <Src href={S.fsdPhysicalAddr} label="FSD" />. A co-working space can count only with a long-term lease showing exclusive use of the space and secure storage, with lease dates inside your active registration period <Src href={S.fsdPhysicalAddr} label="FSD" />.</p>
+
+  <h2>If your business has no office</h2>
+  <ul>
+    <li><strong>Use a home address.</strong> If your business address is one of the unacceptable types, "a home address of an officer of the company or board member, or other authorized representative, would be required" as the physical address <Src href={S.fsdPhysicalAddr} label="FSD" />.</li>
+    <li><strong>Remote teams and virtual offices.</strong> GSA's answer: if you work at more than one location or use a virtual office, the physical address "should be the address where you keep the books and records for your organization" <Src href={S.gsaValidationFaq} label="GSA" />.</li>
+    <li><strong>Limit who sees it.</strong> Public entity records show your legal business name and physical address. You can restrict public viewing by deselecting a checkbox, though federal users and the SAM public data file still have your non-sensitive information <Src href={S.samChecklist} label="checklist" />.</li>
+    <li><strong>If validation rejects you.</strong> Submit an incident on SAM.gov with an explanation and documents, such as a lease showing exclusive use and secure storage <Src href={S.fsdPhysicalAddr} label="FSD" />.</li>
+    <li><strong>Registration is free.</strong> The SAM.gov checklist says "SAM.gov is FREE to use" <Src href={S.samChecklist} label="checklist" />.</li>
+  </ul>
+
+  <h2>Where a mailbox still helps</h2>
+  <p>A virtual mailbox can be the SAM.gov mailing address and the address on your letterhead and invoices, while the home address sits in the physical-address field with public viewing turned off. Make sure the entity's exact legal name is on the mailbox's Form 1583 (see <a href="/form-1583-for-business/">Form 1583 for a business</a>), and keep your IRS and state records consistent (see <a href="/virtual-mailbox-address-w9-1099/">W-9 and 1099 addresses</a>).</p>
+  <p>Options include <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" />, <Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /> (from $15 a month <Src href={S.tmbPricing} />) and <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> (from $20 a month <Src href={S.vpmPricing} />). A virtual office from <Aff id="opus" href="https://www.opusvirtualoffices.com/" text="Opus Virtual Offices" /> ($59 a month for an address, $99 with a phone line <Src href={S.opusBizAddr} />) adds a business phone, but SAM.gov still won't take a virtual address as the physical address <Src href={S.fsdPhysicalAddr} label="FSD" />.</p>
+
+  <p>More: <a href="/best-virtual-mailbox-for-small-business/">best virtual mailbox for a small business</a> · <a href="/virtual-mailbox-for-llc/">a virtual mailbox for an LLC</a> · <a href="/trademark-application-mailbox-address/">trademark applications</a> · <a href="/city-business-license-virtual-mailbox-address/">city business licenses</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
