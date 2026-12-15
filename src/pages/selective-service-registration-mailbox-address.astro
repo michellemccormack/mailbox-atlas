@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Selective Service Registration and Address Changes With a Virtual Mailbox';
+const description = 'Registering for Selective Service with a P.O. box or virtual mailbox: the rules ask for both a current mailing address and a permanent residence, the online form asks for a home address, and registrants must report address changes within 10 days until January 1 of the year they turn 26. From sss.gov and 32 CFR 1615 and 1621, checked Dec 14, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-14"};
+---
+<Base title={title} description={description} updated="2026-12-14" schema={schema}>
+  <h1>Selective Service and a virtual mailbox</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Selective Service rules ask for two addresses: your "current mailing address" and your "permanent residence" <Src href={S.ecfr16154} label="32 CFR 1615.4" />. The online registration form lists "Home address" as required <Src href={S.sssRegister} label="SSS" />, so that's where you live, not a mailbox. A virtual mailbox fits the mailing-address side, where your acknowledgment card and any letters go. Whatever you use, you must report address changes within 10 days until January 1 of the year you turn 26 <Src href={S.sssVerifyAbout} label="SSS" /> <Src href={S.ecfr16211} label="32 CFR 1621.1" />.</p></div>
+  <p class="lede">Young men who move often, such as college students, new military recruits, travelers and men living abroad, ask what address to give Selective Service. We read sss.gov and the Selective Service regulations on eCFR on December 14, 2026. This isn't legal advice.</p>
+
+  <h2>What the rules ask for</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Question</th><th>What Selective Service says</th></tr></thead>
+    <tbody>
+      <tr><td>Which addresses?</td><td>A registrant records his name, date of birth, sex, Social Security number, "current mailing address, permanent residence," phone number, date and signature <Src href={S.ecfr16154} label="1615.4" /></td></tr>
+      <tr><td>Online form</td><td>Required: full name, "Home address," date of birth, and Social Security or Alien Number <Src href={S.sssRegister} label="SSS" /></td></tr>
+      <tr><td>Address formatting</td><td>Only these special characters are allowed in the address field: / &amp; # –, and no periods <Src href={S.sssFaq} label="SSS FAQ" />. Write "PMB #123" or "Ste 123," not "Ste. 123"</td></tr>
+      <tr><td>Changes to report</td><td>Name, current mailing address and permanent residence address, within 10 days <Src href={S.ecfr16211} label="1621.1" /></td></tr>
+      <tr><td>Until when?</td><td>Until January 1 of the year you turn 26 <Src href={S.sssVerifyAbout} label="SSS" /> <Src href={S.sssTeachersGuide} label="Teacher's Guide" /></td></tr>
+      <tr><td>Penalty for not registering</td><td>Conviction may mean up to five years in prison and/or a fine of up to $250,000 <Src href={S.sssFaq} label="SSS FAQ" /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>The mail you're waiting for</h2>
+  <ul>
+    <li><strong>Acknowledgment card.</strong> Registration "is not complete until an instant confirmation is received online or a printed acknowledgment is received in the mail." The card shows your Selective Service number, arrives four to six weeks after registering, and should be kept <Src href={S.sssTeachersGuide} label="Teacher's Guide" />.</li>
+    <li><strong>Verification notice.</strong> The regulations say Selective Service sends each registrant a verification notice with a correction form. If you don't get it within 90 days, you're to write to Selective Service at P.O. Box 94638, Palatine, IL 60094-4638 <Src href={S.ecfr16151} label="1615.1(b)" />.</li>
+    <li><strong>Lost it?</strong> You can verify online with your last name, Social Security number and date of birth, and print a verification letter <Src href={S.sssVerifyAbout} label="SSS" /> <Src href={S.sssTeachersGuide} label="Teacher's Guide" />.</li>
+    <li><strong>Registered early?</strong> Selective Service accepts registrations from age 17 years and 3 months and processes them 30 days before your 18th birthday; the card is mailed then <Src href={S.sssTeachersGuide} label="Teacher's Guide" />. If you'll have moved by then, update your mailing address.</li>
+  </ul>
+
+  <h2>Registering through your driver's license</h2>
+  <p>Some states let you register when you apply for a driver's license or state ID <Src href={S.sssTeachersGuide} label="Teacher's Guide" />, so the addresses on that application may be the ones Selective Service gets. States set their own rules for license addresses; see <a href="/virtual-mailbox-drivers-license/">driver's licenses and mailbox addresses</a>.</p>
+
+  <h2>Living abroad</h2>
+  <p>U.S. citizens and dual citizens living abroad must still register, online or at a U.S. embassy or consulate <Src href={S.sssRegister} label="SSS" /> <Src href={S.sssFaq} label="SSS FAQ" />. A U.S. mailbox gives you a stable U.S. mailing address for the card; see <a href="/virtual-mailbox-from-abroad/">a U.S. mailbox from abroad</a> for Form 1583 from overseas.</p>
+
+  <h2>Mailbox tips</h2>
+  <ul>
+    <li>Your exact legal name has to be on the mailbox's Form 1583, or the mail center must return mail addressed to you <Src href={S.dmm508} label="DMM 508" />.</li>
+    <li>When you switch mailboxes or move, update Selective Service within 10 days <Src href={S.ecfr16211} label="1621.1" />, along with your other records (<a href="/change-address-to-virtual-mailbox/">change-of-address checklist</a>).</li>
+  </ul>
+  <p>Mailbox services include <Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /> (from $15 a month <Src href={S.tmbPricing} />), <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> (from $20 a month <Src href={S.vpmPricing} />) and <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" />.</p>
+
+  <p>More: <a href="/virtual-mailbox-voter-registration/">voter registration</a> · <a href="/virtual-mailbox-military-pcs/">military moves</a> · <a href="/jury-summons-virtual-mailbox/">jury summons</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

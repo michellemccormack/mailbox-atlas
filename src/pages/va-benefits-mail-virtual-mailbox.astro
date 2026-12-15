@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'VA Benefits Mail at a Virtual Mailbox: Mailing vs Home Address and the End of Temporary Addresses';
+const description = 'Veterans can keep a mailing address and a separate home (residential) address on VA.gov. What a profile change updates, what it doesn\'t (home loans, life insurance, Foreign Medical Program), why VA no longer keeps temporary addresses, and why prescriptions shouldn\'t go to a mailbox you forward from. Checked Dec 14, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-14"};
+---
+<Base title={title} description={description} updated="2026-12-14" schema={schema}>
+  <h1>VA benefits mail at a virtual mailbox</h1>
+  <div class="answer"><p><strong>Short answer:</strong> VA keeps two addresses for you: a <strong>residential address</strong> (where you live) and a <strong>mailing address</strong> (where VA sends mail, "such as prescriptions or letters") <Src href={S.vaMhvAddress} label="VA" />. You can change both in your VA.gov profile <Src href={S.vaChangeAddress} label="VA.gov" />. A virtual mailbox can be the mailing address for letters. Keep the residential address real, since VA uses it to set your catchment area <Src href={S.vaNindAddress} label="VA Northern Indiana" />. Because VA mails prescriptions to the mailing address, think about where your medications should go first.</p></div>
+  <p class="lede">Veterans who travel, RV full-time or split the year between two homes ask whether VA mail can go to a virtual mailbox. We read VA.gov's address pages and two VA medical centers' address notices on December 14, 2026. This isn't legal or medical advice.</p>
+
+  <h2>The two VA addresses</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th></th><th>Mailing address</th><th>Home (residential) address</th></tr></thead>
+    <tbody>
+      <tr><td>What VA uses it for</td><td>"Where you receive letters, bills, and prescriptions" <Src href={S.vaMplsAddress} label="VA Minneapolis" /></td><td>Where you live; it determines your catchment area <Src href={S.vaNindAddress} label="VA Northern Indiana" /></td></tr>
+      <tr><td>Virtual mailbox?</td><td>Fits this field: it's where mail is delivered <Src href={S.vaMhvAddress} label="VA" /></td><td>No: this is where you physically live <Src href={S.vaMhvAddress} label="VA" /></td></tr>
+      <tr><td>Where to change it</td><td colspan="2">VA.gov profile (signed in with a verified account), the VA: Health and Benefits app, or your VA health facility by phone or in person <Src href={S.vaChangeAddress} label="VA.gov" /> <Src href={S.vaMhvAddress} label="VA" /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>What a VA.gov profile change updates</h2>
+  <p>Changing your address in your VA.gov profile updates it for VA health care (including prescriptions, appointment reminders, lab and test results, and medical center communications), disability compensation, pension, education benefits, claims and appeals, Veteran Readiness and Employment, and CHAMPVA <Src href={S.vaChangeAddress} label="VA.gov" />.</p>
+  <p><strong>It does not update</strong> home loan benefits, life insurance or the Foreign Medical Program. VA says to contact those departments directly <Src href={S.vaChangeAddress} label="VA.gov" />. For CHAMPVA, you can only change your address in the profile if you're 18 or older; a parent or guardian has to call for a younger beneficiary <Src href={S.vaChangeAddress} label="VA.gov" />.</p>
+
+  <h2>No more temporary addresses</h2>
+  <p>With VA's move to the new Federal electronic health record, VA "can no longer keep a temporary address on file" with start and stop dates. If you relocate for part of the year, change your mailing address, and change it back when you return <Src href={S.vaMhvAddress} label="VA" />. The Minneapolis VA says this mostly affects snowbirds who get prescriptions by mail and suggests changing the mailing address about two weeks before extended travel <Src href={S.vaMplsAddress} label="VA Minneapolis" />.</p>
+  <p>This is where a virtual mailbox can help: one mailing address that stays the same while you travel, so letters don't follow a trail of temporary addresses. See <a href="/snowbird-two-state-address-virtual-mailbox/">snowbirds with two homes</a> and <a href="/virtual-mailbox-for-rvers/">full-time RVers</a>.</p>
+
+  <h2>Prescriptions: the catch</h2>
+  <p>VA mails prescriptions to your mailing address <Src href={S.vaMplsAddress} label="VA Minneapolis" />, and VA says the pharmacy needs your new mailing address if you get prescriptions by mail <Src href={S.vaMhvAddress} label="VA" />. If your mailing address is a virtual mailbox, medications land there. USPS limits who may mail prescription drugs, and some providers have no refrigeration; read <a href="/virtual-mailbox-prescription-medication/">prescriptions and virtual mailboxes</a> before you rely on forwarding. During a long trip, it may be simpler to set the mailing address to where you're staying, as VA suggests <Src href={S.vaMhvAddress} label="VA" />.</p>
+
+  <h2>Mailbox tips</h2>
+  <ul>
+    <li>Put your name exactly as VA has it on the mailbox's Form 1583; the mail center must return mail for anyone not on it <Src href={S.dmm508} label="DMM 508" />.</li>
+    <li>Ask the provider to forward benefit cards and checks unopened. See <a href="/virtual-mailbox-debit-credit-cards/">cards at a virtual mailbox</a> and <a href="/virtual-mailbox-check-deposit-fees/">check deposit fees</a>.</li>
+    <li>Social Security, Medicare and the IRS are separate; update them too (<a href="/social-security-medicare-mail-virtual-mailbox/">Social Security and Medicare mail</a>, <a href="/irs-refund-check-notices-virtual-mailbox/">IRS mail</a>).</li>
+  </ul>
+  <p><Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /> gives "a 10% monthly discount for all active duty military &amp; veterans" on plans from $15 a month <Src href={S.tmbPricing} />. Other options include <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> (from $20 a month <Src href={S.vpmPricing} />) and <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" />.</p>
+
+  <p>More: <a href="/virtual-mailbox-military-pcs/">military PCS moves</a> · <a href="/change-address-to-virtual-mailbox/">change-of-address checklist</a> · <a href="/selective-service-registration-mailbox-address/">Selective Service</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
