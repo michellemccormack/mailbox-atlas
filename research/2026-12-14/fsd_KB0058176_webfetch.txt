@@ -1,0 +1,8 @@
+Captured via WebFetch 2026-12-14: https://www.fsd.gov/gsafsd_sp?id=kb_article_view&sysparm_article=KB0058176
+Entity Registration and UEI Physical Address Requirements (updated ~2 months ago)
+To obtain an UEI or register in SAM.gov, entities must have a physical address, which is defined as the location where the principals of an organization conduct their business and store the entity's books and records.
+A sole proprietor, partnership, corporate entity, or other business organization shall have a physical location, even if it is a home office, from where the business operates and where record books are maintained.
+Unacceptable: Post office (PO) boxes; Mailbox rentals; Virtual addresses; Co-working/shared spaces (certain exceptions); Short term leased spaces; Storage units; Hired registered agent addresses; Mobile offices.
+In cases where you use one of these types of addresses, a home address of an officer of the company or board member, or other authorized representative, would be required for your entity's physical address in SAM.gov.
+Co-working/shared space only with long-term lease demonstrating exclusive use and secure storage; lease effective dates within active registration period.
+Rejected? submit an incident on SAM.gov with detailed explanation and supporting documentation.
