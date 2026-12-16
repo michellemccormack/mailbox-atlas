@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Copyright Registration and Your Address: Keeping Your Home Off the Public Record';
+const description = 'The claimant address on a U.S. copyright registration appears on the certificate and in the online public record. The Copyright Office suggests a PO box, business address or agent\'s address instead of a home address, and charges $100 per record to remove personal information later. From copyright.gov\'s privacy FAQ, Compendium chapter 600 and fee schedule, checked Dec 15, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-15"};
+---
+<Base title={title} description={description} updated="2026-12-15" schema={schema}>
+  <h1>Copyright registration and a mailbox address</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Whatever claimant address you put on a copyright application goes on the certificate and into the online public record that anyone can search <Src href={S.compendium600} label="Compendium 600" />. The Copyright Office suggests giving "a PO Box, a business address, an agent's contact information" instead of personal contact details <Src href={S.copyrightPrivacyFaq} label="Copyright Office FAQ" />. Fixing it afterward is harder: removal requests cost $100 per registration record <Src href={S.copyrightFees} label="fees" />, and removed details stay in the offline records <Src href={S.copyrightPrivacyFaq} label="FAQ" />.</p></div>
+  <p class="lede">Authors, photographers, musicians and artists who register their own work ask how to keep a home address private. We read the U.S. Copyright Office's privacy FAQ, chapter 600 of the Compendium of U.S. Copyright Office Practices, and its fee schedule on December 15, 2026. This isn't legal advice.</p>
+
+  <h2>Which addresses become public</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Address on the application</th><th>Where it shows up</th><th>Mailbox or PO box?</th></tr></thead>
+    <tbody>
+      <tr><td>Claimant address</td><td>Certificate of registration (available to the public on request) and the online public record <Src href={S.compendium600} label="Compendium 600" /></td><td>Yes: home, business, a post office box where the claimant gets mail, or a third-party agent's address. Just an email or online address isn't enough <Src href={S.compendium600} label="Compendium 600" /></td></tr>
+      <tr><td>Correspondent</td><td>Not in the online record, but on the certificate and in the offline record <Src href={S.compendium600} label="Compendium 600" /></td><td>The form asks for a street address (or P.O. Box) and email; an online application won't go through without them <Src href={S.compendium600} label="Compendium 600" /></td></tr>
+      <tr><td>Mail certificate to</td><td>Same: not online, but on the certificate and offline record. One address only; the certificate goes by first class mail <Src href={S.compendium600} label="Compendium 600" /></td><td>Street address (or P.O. Box), city, state and ZIP <Src href={S.compendium600} label="Compendium 600" /></td></tr>
+    </tbody>
+  </table></div>
+  <p>The Copyright Office names PO boxes, business addresses and agents' addresses; its guidance doesn't mention private mailboxes by name. A virtual mailbox is an address where you receive correspondence, the role the Compendium gives the PO box alternative <Src href={S.compendium600} label="Compendium 600" />.</p>
+
+  <h2>Already registered with your home address?</h2>
+  <ul>
+    <li><strong>Claimant address:</strong> can be removed from the online record only if you give a replacement, "such as a business address, an agent's address, or a PO Box" <Src href={S.copyrightPrivacyFaq} label="FAQ" />.</li>
+    <li><strong>Other addresses:</strong> can be removed without a replacement if you state a safety, privacy or other concern that the Office decides outweighs keeping it <Src href={S.copyrightPrivacyFaq} label="FAQ" />.</li>
+    <li><strong>How:</strong> an online form or a written request labeled "Request to Remove PII," with the registration number, what to remove, the replacement, your reasons and a penalty-of-perjury statement <Src href={S.copyrightPrivacyFaq} label="FAQ" />.</li>
+    <li><strong>Cost:</strong> $100 per registration record for the first request; $60 flat to reconsider a denied request <Src href={S.copyrightFees} label="fees" />.</li>
+    <li><strong>Limits:</strong> removed details stay in the offline records, open to public inspection <Src href={S.copyrightPrivacyFaq} label="FAQ" />.</li>
+  </ul>
+  <p>For comparison, registering a single work by one author (same claimant, not for hire) online costs $45, and the Standard Application costs $65 <Src href={S.copyrightFees} label="fees" />, so on a single registration the $100 removal fee costs more than registering did.</p>
+
+  <h2>Setting up the mailbox first</h2>
+  <ul>
+    <li>Put your legal name, and any business name you register under, on the mailbox's Form 1583; mail for names not on it must be returned <Src href={S.dmm508} label="DMM 508" />. See <a href="/form-1583-for-business/">Form 1583 for a business</a>.</li>
+    <li>Keep the mailbox open as long as the record shows it, or update your registrations when you cancel (see <a href="/cancel-virtual-mailbox/">cancelling a virtual mailbox</a>).</li>
+  </ul>
+  <p>Mailbox services include <Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /> (from $15 a month <Src href={S.tmbPricing} />), <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> (from $20 a month <Src href={S.vpmPricing} />) and <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /> ($21 a month billed annually or $25 month to month <Src href={S.usgm} />). Prices checked December 15, 2026.</p>
+
+  <p>More: <a href="/patent-application-mailbox-address/">patent applications</a> · <a href="/trademark-application-mailbox-address/">trademark applications</a> · <a href="/virtual-mailbox-security-privacy/">mailbox security and privacy</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
