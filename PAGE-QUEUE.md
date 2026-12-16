@@ -380,15 +380,20 @@ Skipped as duplicates: /virtual-mailbox-for-llc/ is already live; Massachusetts,
 119. Small claims court with a mailbox address: what the plaintiff and defendant address fields require (official state court self-help forms; pick 3 states)
 120. ~~Trademark applications with a mailbox address: USPTO's domicile-address rule vs the public mailing address, and when a PMB or virtual mailbox is refused (uspto.gov and 37 CFR 2.189 only)~~ DONE 2026-12-14 (/trademark-application-mailbox-address/)
 121. ~~SAM.gov registration for federal contractors with a mailbox address: physical address vs mailing address rules (sam.gov / GSA help pages only)~~ DONE 2026-12-14 (/sam-gov-registration-virtual-mailbox-address/)
-122. DEA registration and a mailbox address: why the registered location must be where controlled substances are kept (21 CFR 1301.12, deadiversion.usdoj.gov only)
-123. Medicare provider enrollment (CMS-855) practice location: why P.O. boxes and mail drops are rejected, and where a mailing address is allowed (cms.gov and 42 CFR 424 only)
+122. ~~DEA registration and a mailbox address: why the registered location must be where controlled substances are kept (21 CFR 1301.12, deadiversion.usdoj.gov only)~~ DONE 2026-12-15 (/dea-registration-mailbox-address/)
+123. ~~Medicare provider enrollment (CMS-855) practice location: why P.O. boxes and mail drops are rejected, and where a mailing address is allowed (cms.gov and 42 CFR 424 only)~~ DONE 2026-12-15 (/medicare-enrollment-practice-location-mailbox-address/)
 124. Child support payments and notices at a virtual mailbox: changing your address with the state agency and how payments are sent (federal OCSS plus 2 state child support agency pages)
-125. USDOT number / MCS-150 with a mailbox address: principal place of business vs mailing address for motor carriers (fmcsa.dot.gov and 49 CFR 390 only; distinct from the CDL driver page)
-126. Patent applications with a mailbox address: inventor residence vs correspondence address on the ADS and oath/declaration (37 CFR 1.63, 1.76, 1.33 and uspto.gov patent pages only; distinct from the trademark domicile page)
-127. Copyright registration with a mailbox address: what address the Copyright Office puts on the public record and how to keep a home address off it (copyright.gov Compendium and circulars only)
-128. ITIN application (Form W-7) mailing address for non-residents using a U.S. virtual mailbox: foreign address vs mailing address fields and where the ITIN letter goes (irs.gov W-7 instructions only)
+125. USDOT number / MCS-150 with a mailbox address: principal place of business vs mailing address for motor carriers (fmcsa.dot.gov and 49 CFR 390 only; distinct from the CDL driver page) (NOT BUILT 2026-12-15: fmcsa.dot.gov returns 403 to curl and the MCS-150 form PDF could not be read, so the address-type rule could not be confirmed from FMCSA; eCFR 390.5 defines principal place of business. Retry with another fetch path.)
+126. ~~Patent applications with a mailbox address: inventor residence vs correspondence address on the ADS and oath/declaration (37 CFR 1.63, 1.76, 1.33 and uspto.gov patent pages only; distinct from the trademark domicile page)~~ DONE 2026-12-15 (/patent-application-mailbox-address/)
+127. ~~Copyright registration with a mailbox address: what address the Copyright Office puts on the public record and how to keep a home address off it (copyright.gov Compendium and circulars only)~~ DONE 2026-12-15 (/copyright-registration-mailbox-address/)
+128. ~~ITIN application (Form W-7) mailing address for non-residents using a U.S. virtual mailbox: foreign address vs mailing address fields and where the ITIN letter goes (irs.gov W-7 instructions only)~~ DONE 2026-12-15 (/itin-w7-mailing-address-virtual-mailbox/)
 129. Crypto exchange identity/address verification with a virtual mailbox: what Coinbase and Kraken help pages say about proof of address and P.O. boxes (exchanges' own help pages only; no claims beyond them)
 130. State employer registration (unemployment insurance / withholding account) with a mailbox address: business location vs mailing address on 3 states' official registration instructions
+131. Domain name WHOIS / registrant address with a virtual mailbox: registrant contact accuracy rules and privacy/proxy services (icann.org registrar agreement and accuracy pages only)
+132. FinCEN beneficial ownership (BOI) reports and a mailbox address: the residential street address rule for individuals and who still has to file under the current rule (fincen.gov BOI FAQ and 31 CFR 1010.380 only)
+133. ATF Federal Firearms License (FFL) premises address vs mailing address (ATF Form 7 instructions and 27 CFR 478 only; distinct from /virtual-mailbox-firearms-ammunition/)
+134. TTB permits for breweries, wineries and distilleries: premises address vs mailing address with a mailbox (ttb.gov Permits Online help and 27 CFR only)
+135. Credit report address on file at Equifax, Experian and TransUnion after switching to a virtual mailbox (CFPB and each bureau's own help pages only)
 
 ## Done (2026-12-11)
 - [x] /virtual-mailbox-firearms-ammunition/ (queue #104). Pub 52 341 (ammunition prohibited), 432 (handguns, rifles/shotguns, air guns, parts), 433 (ask ATF), 442 (switchblades); usps.com restrictions page; iPostal1 Do Not Ship list (domestic "Firearms" entry quoted verbatim, international weapons list); USGM cannot-ship article; TMB HAZMAT advisory + restrictions KB; VPM 292 + FAQ (consolidation removes outer packaging). Anytime: not covered (independent locations).
@@ -447,3 +452,12 @@ Skipped as duplicates: /virtual-mailbox-for-llc/ is already live; Massachusetts,
 - Box has no git push credentials (gh not logged in, no helper); pushed main and gh-pages with the GitHub connector's push_files (max 4 $file args per call; run calls one at a time, parallel calls fail "not a fast forward").
 - ttp.cbp.dhs.gov/faq and sss.gov/verify/update-info are JS apps for curl; WebFetch works for the TTP FAQ only.
 - uspto.gov/trademarks/apply/domicile-address returns 404; use TMEP print view (tmep.uspto.gov/RDMS/TMEP/print?href=TMEP-600d1e21.html&version=current).
+
+## Done (2026-12-15)
+- [x] /dea-registration-mailbox-address/ (queue #122). DEA Registration Q&A (PO box/PMB not a registered address; PMB OK for DEA correspondence; home address = controlled premises; separate registration per state; address change; SCRA transfer), 21 CFR 1301.12, 1301.51 (no fee for modification).
+- [x] /medicare-enrollment-practice-location-mailbox-address/ (queue #123). CMS-855I (05/23) sections 2D, 4B, 4C, 4D, house-call home address; CMS-855B practice-location wording; 42 CFR 424.516(d) 30/90 days.
+- [x] /itin-w7-mailing-address-virtual-mailbox/ (queue #128). Instructions for Form W-7 (Rev. December 2024): line 2 "Don't use a post office box owned and operated by a private firm or company", line 3, c/o caution, documents returned/60 days, 7 or 9-11 weeks, Austin P.O. Box 149342. No affiliate links on this page because the IRS warns against private mailboxes for line 2.
+- [x] /patent-application-mailbox-address/ (queue #126). 37 CFR 1.33(a), 1.63(b)(2), 1.76; MPEP 602.08(a) (residence = city and state/country; home, business or post office box OK for mailing address).
+- [x] /copyright-registration-mailbox-address/ (queue #127). Copyright Office privacy FAQ, Compendium ch. 600 (claimant address, correspondent and mail-certificate sections), fee schedule ($100 PII removal per record, $60 reconsideration, $45 single / $65 standard).
+- Provider prices rechecked Dec 15, 2026: Traveling Mailbox $15 Basic, $4.95 check deposit (WebFetch); Virtual Post Mail $20; US Global Mail Occasional $21 annual / $25 monthly.
+- Also: homepage cards for all five; More links from trademark, professional license and from-abroad pages. Added items 131-135. #125 not built (FMCSA 403).
