@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Medicare Enrollment (CMS-855I, CMS-855B) With a P.O. Box or Virtual Mailbox';
+const description = 'Which Medicare enrollment addresses can be a P.O. box? The practice location can\'t (it must be the physical place you see Medicare patients) and neither can a records storage address, but the correspondence and special payments addresses can. Plus the 30-day rule for practice location changes. From the CMS-855I and CMS-855B forms and 42 CFR 424.516, checked Dec 15, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-15"};
+---
+<Base title={title} description={description} updated="2026-12-15" schema={schema}>
+  <h1>Medicare enrollment addresses and a mailbox</h1>
+  <div class="answer"><p><strong>Short answer:</strong> On the Medicare enrollment form for individual practitioners (CMS-855I), your practice location "must be the physical location where you render services to Medicare beneficiaries" and "cannot be a Post Office (P.O.) Box" <Src href={S.cms855i} label="CMS-855I" />. The correspondence mailing address and the special payments address are different: both fields are labeled "P.O. Box or Street Name and Number," so a mailbox address can go there <Src href={S.cms855i} label="CMS-855I" />. The group/clinic form (CMS-855B) uses the same practice-location wording <Src href={S.cms855b} label="CMS-855B" />.</p></div>
+  <p class="lede">Clinicians who move, practice from several places, or run a telehealth or house-call practice ask which Medicare enrollment fields can take a mailbox. We read the current CMS-855I and CMS-855B PDFs on cms.gov and 42 CFR 424.516 on December 15, 2026. This isn't legal or billing advice; your Medicare Administrative Contractor (MAC) processes the application.</p>
+
+  <h2>The four addresses on the CMS-855I</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Field</th><th>P.O. box allowed?</th><th>What the form says</th></tr></thead>
+    <tbody>
+      <tr><td>Correspondence mailing address (section 2D)</td><td>Yes</td><td>Where your MAC sends correspondence directly to you; it "cannot be a billing agent or agency's address or a medical management company address." Line 1 reads "P.O. Box or Street Name and Number" <Src href={S.cms855i} label="CMS-855I" /></td></tr>
+      <tr><td>Practice location (section 4B)</td><td>No</td><td>Must be "a specific street address as recorded by the United States Postal Service" and the physical place you treat Medicare patients, including distant sites for telehealth. Line 1 reads "Street Name and Number – NOT a P.O. Box" <Src href={S.cms855i} label="CMS-855I" /></td></tr>
+      <tr><td>Remittance notices / special payments (section 4C)</td><td>Yes</td><td>Routine payments go by electronic funds transfer; this address gets remittance notices and non-routine payments. Line 1 reads "P.O. Box or Street Name and Number" <Src href={S.cms855i} label="CMS-855I" /></td></tr>
+      <tr><td>Medical records storage (section 4D)</td><td>No</td><td>"Post office boxes and drop boxes are not acceptable as a physical address where Medicare beneficiaries' records are maintained" <Src href={S.cms855i} label="CMS-855I" /></td></tr>
+    </tbody>
+  </table></div>
+  <p>The form says the PO-box rule for the practice location; it doesn't separately mention private mailboxes (PMBs). Because the practice location must be where you actually see patients, a mail-center address can't be one in any case <Src href={S.cms855i} label="CMS-855I" />.</p>
+
+  <h2>House calls and home offices</h2>
+  <p>If you only see patients in their homes and have no separate office, the CMS-855I lets you put your home address as the practice location and explain in section 4E3 that it's "for administrative purposes only" and that all services are given in patients' homes. The form also has a "Home Office for Administrative/Telehealth Use Only" location type <Src href={S.cms855i} label="CMS-855I" />. A virtual mailbox can then take the correspondence and special payments mail so your home address isn't the one on your letters.</p>
+
+  <h2>Deadlines when an address changes</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Change</th><th>Report within</th></tr></thead>
+    <tbody>
+      <tr><td>Change, addition or deletion of a practice location (physicians, nonphysician practitioners and their organizations)</td><td>30 days <Src href={S.ecfr424516} label="42 CFR 424.516(d)" /></td></tr>
+      <tr><td>All other enrollment changes, such as a new correspondence or special payments address</td><td>90 days <Src href={S.ecfr424516} label="42 CFR 424.516(d)" /></td></tr>
+    </tbody>
+  </table></div>
+  <p>Practice locations outside your MAC's area need a separate CMS-855I sent to the MAC for that area <Src href={S.cms855i} label="CMS-855I" />.</p>
+
+  <h2>Mailbox tips</h2>
+  <ul>
+    <li>Have the mailbox's Form 1583 list the name Medicare will mail to, yours or your practice's, or the mail center has to return it <Src href={S.dmm508} label="DMM 508" />. See <a href="/form-1583-for-business/">Form 1583 for a business</a>.</li>
+    <li>Paper checks for special payments can be deposited by some providers; compare fees on <a href="/virtual-mailbox-check-deposit-fees/">check deposit fees</a>.</li>
+  </ul>
+  <p>Mailbox services include <Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /> (from $15 a month; check deposit $4.95 per check plus postage <Src href={S.tmbPricing} />), <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> (from $20 a month <Src href={S.vpmPricing} />) and <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /> ($21 a month billed annually or $25 month to month <Src href={S.usgm} />). Prices checked December 15, 2026.</p>
+
+  <p>More: <a href="/dea-registration-mailbox-address/">DEA registration addresses</a> · <a href="/professional-license-virtual-mailbox-address/">professional licenses</a> · <a href="/social-security-medicare-mail-virtual-mailbox/">Social Security and Medicare mail (for beneficiaries)</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

@@ -1,0 +1,47 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'DEA Registration With a P.O. Box or Virtual Mailbox Address';
+const description = 'Can a DEA registered address be a P.O. box or private mailbox? No: it must be the physical place where controlled substances are handled, but DEA lets you use a P.O. box or PMB as a separate mailing address for DEA correspondence. From 21 CFR 1301.12 and the DEA Diversion Registration Q&A, checked Dec 15, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-15"};
+---
+<Base title={title} description={description} updated="2026-12-15" schema={schema}>
+  <h1>DEA registration and a mailbox address</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Your DEA registered address can't be a P.O. box or a private mailbox (PMB). DEA says it "must be the physical location of your principal place of business or professional practice where controlled substances are manufactured, distributed, imported, exported, or dispensed," and "a PO Box alone is not a registered address." You can, however, give a separate mailing address for DEA correspondence, "which may be a PO Box or a PMB address" <Src href={S.deaRegFaq} label="DEA Q&amp;A" /> <Src href={S.ecfr130112} label="21 CFR 1301.12" />.</p></div>
+  <p class="lede">Physicians, nurse practitioners, physician assistants, dentists and veterinarians, especially those who work from several sites or by telehealth, ask whether a virtual mailbox can go on their DEA registration. We read the DEA Diversion Control Division's Registration Q&amp;A and the regulations on eCFR on December 15, 2026. This isn't legal advice; your state's licensing rules apply too.</p>
+
+  <h2>Registered address vs mailing address</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Address</th><th>P.O. box or PMB?</th><th>What DEA says</th></tr></thead>
+    <tbody>
+      <tr><td>Registered address</td><td>No</td><td>Must be the physical location where controlled substances are handled. "In limited circumstances, a PO Box may be included in addition to the physical business address, but a PO Box alone is not a registered address" <Src href={S.deaRegFaq} label="DEA Q&amp;A" /></td></tr>
+      <tr><td>Mailing address for DEA correspondence</td><td>Yes</td><td>"You may, however, use a different address for your mailing address for DEA correspondence, which may be a PO Box or a PMB address" <Src href={S.deaRegFaq} label="DEA Q&amp;A" /></td></tr>
+      <tr><td>Your home</td><td>Allowed for individual and mid-level practitioners</td><td>DEA rules don't bar it, but the home then becomes "controlled premises," open to unannounced inspections and administrative warrants, with the usual recordkeeping and security rules <Src href={S.deaRegFaq} label="DEA Q&amp;A" /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Why the registration is tied to a place</h2>
+  <ul>
+    <li><strong>One registration per location.</strong> "A separate registration is required for each principal place of business or professional practice at one general physical location where controlled substances are manufactured, distributed, imported, exported, or dispensed" <Src href={S.ecfr130112} label="1301.12(a)" />.</li>
+    <li><strong>One registration per state.</strong> A practitioner with practice locations in more than one state needs a separate DEA registration in each, and needs state authority to handle controlled substances in each state first <Src href={S.deaRegFaq} label="DEA Q&amp;A" />. A mailbox address in another state doesn't change where you practice.</li>
+    <li><strong>Prescribing-only offices.</strong> An office where a practitioner (registered at another location in the same state) only prescribes, with no administering, dispensing or stored supply, isn't treated as a place that dispenses, so it doesn't need its own registration <Src href={S.ecfr130112} label="1301.12(b)(3)" />.</li>
+  </ul>
+
+  <h2>Changing your address with DEA</h2>
+  <p>You can change the address on your current registration rather than getting a new one <Src href={S.deaRegFaq} label="DEA Q&amp;A" />. The request goes to DEA's Registration Unit in writing or online at DEAdiversion.usdoj.gov, and must include your name, address and registration number as printed on your certificate, plus the new address. There's no fee for a modification, and DEA issues a new certificate if it's approved <Src href={S.ecfr130151} label="21 CFR 1301.51" />. For help, DEA lists 1-800-882-9539 and DEARegistrationHelp@dea.gov <Src href={S.deaRegFaq} label="DEA Q&amp;A" />.</p>
+
+  <h2>Military moves</h2>
+  <p>DEA-registered servicemembers and their spouses who relocate on military orders may transfer the registration to the new state without first getting a license there, if they hold a license elsewhere that the new state treats as valid under the Servicemembers Civil Relief Act <Src href={S.deaRegFaq} label="DEA Q&amp;A" />. See <a href="/virtual-mailbox-military-pcs/">military moves and a virtual mailbox</a> for the mail side.</p>
+
+  <h2>Where a mailbox fits</h2>
+  <ul>
+    <li>Use it as the DEA correspondence address if you're often away from your practice address; DEA says a PMB is allowed there <Src href={S.deaRegFaq} label="DEA Q&amp;A" />.</li>
+    <li>The mail center needs a USPS Form 1583 naming you or your practice before it can accept your mail <Src href={S.dmm508} label="DMM 508" />. See <a href="/form-1583-for-business/">Form 1583 for a business</a>.</li>
+    <li>Don't ship controlled substances to a mailbox. See <a href="/virtual-mailbox-prescription-medication/">prescriptions and a virtual mailbox</a> for USPS rules.</li>
+  </ul>
+  <p>Mailbox services include <Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /> (from $15 a month <Src href={S.tmbPricing} />), <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> (from $20 a month <Src href={S.vpmPricing} />) and <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /> ($21 a month billed annually or $25 month to month <Src href={S.usgm} />). Prices checked December 15, 2026.</p>
+
+  <p>More: <a href="/medicare-enrollment-practice-location-mailbox-address/">Medicare enrollment addresses</a> · <a href="/professional-license-virtual-mailbox-address/">professional licenses</a> · <a href="/best-virtual-mailbox-for-small-business/">best mailbox for a small business</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

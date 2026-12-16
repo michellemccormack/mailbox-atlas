@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import { S } from '../data/sources.js';
+const title = 'ITIN Application (Form W-7) Mailing Address: Can You Use a U.S. Virtual Mailbox?';
+const description = 'The Form W-7 instructions tell applicants not to use "a post office box owned and operated by a private firm or company" as the line 2 mailing address, which is where the IRS returns your original passport and mails your ITIN notice. What lines 2 and 3 ask for, processing times and the 60-day document rule. From the IRS Instructions for Form W-7 (Rev. December 2024), checked Dec 15, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-15"};
+---
+<Base title={title} description={description} updated="2026-12-15" schema={schema}>
+  <h1>ITIN applications and a virtual mailbox</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Not on line 2 of Form W-7. The IRS instructions say that if the Postal Service won't deliver to your physical location you may use a USPS post office box, but "Don't use a post office box owned and operated by a private firm or company" <Src href={S.irsW7Instr} label="W-7 instructions" />. A virtual mailbox is a private mailbox run by a company, so it falls under that warning. Line 2 matters: it's where the IRS returns your original documents and sends your ITIN notice <Src href={S.irsW7Instr} label="W-7 instructions" />.</p></div>
+  <p class="lede">Non-residents who sell on U.S. marketplaces, own U.S. property or file a U.S. return often rent a U.S. mailbox first and then ask whether it can go on the ITIN application. We read the IRS Instructions for Form W-7 (Rev. December 2024) on December 15, 2026. This isn't tax advice.</p>
+
+  <h2>The two address lines</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Line</th><th>What the IRS asks for</th></tr></thead>
+    <tbody>
+      <tr><td>Line 2: mailing address</td><td>Your complete mailing address. "This is the address the IRS will use to return your original documents and send written notification of your ITIN application status." If USPS won't deliver to your physical location, use a USPS post office box; don't use one "owned and operated by a private firm or company" <Src href={S.irsW7Instr} label="W-7 instructions" /></td></tr>
+      <tr><td>Line 3: foreign address</td><td>Your complete foreign (non-U.S.) address in the country where you permanently or normally live, "even if it's the same as the address on line 2." If you've moved to the United States and no longer have one, enter only the country where you last lived <Src href={S.irsW7Instr} label="W-7 instructions" /></td></tr>
+      <tr><td>Caution</td><td>Don't use a post office box or an "in care of" (c/o) address instead of a street address on line 2 if you're entering just a country name on line 3; "your application may be rejected" <Src href={S.irsW7Instr} label="W-7 instructions" /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>What gets mailed to line 2</h2>
+  <ul>
+    <li><strong>Your original documents.</strong> Originals or certified copies (often a passport) are returned to the line 2 address. You don't need a return envelope, but you may include a prepaid Express Mail or courier envelope. If they're not back within 60 days, call the IRS; if you'll need them within 60 days, consider applying in person at an IRS Taxpayer Assistance Center or a Certifying Acceptance Agent (CAA) <Src href={S.irsW7Instr} label="W-7 instructions" />.</li>
+    <li><strong>Your ITIN notice and other W-7 letters.</strong> The IRS uses your current mailing address for notices about your Form W-7, "including notification of your assigned ITIN" <Src href={S.irsW7Instr} label="W-7 instructions" />.</li>
+    <li><strong>Timing.</strong> Allow 7 weeks to hear back, or 9 to 11 weeks if you apply between January 15 and April 30 or from overseas <Src href={S.irsW7Instr} label="W-7 instructions" />.</li>
+  </ul>
+
+  <h2>Changing the address later</h2>
+  <p>The IRS won't use the line 2 address to update its other records unless you file a U.S. federal tax return with your Form W-7; otherwise, if your home mailing address changed since your last return, also file Form 8822 <Src href={S.irsW7Instr} label="W-7 instructions" /> <Src href={S.irs8822} label="Form 8822" />. To give the IRS a new mailing address for W-7 notices, you can use the ITIN notice you received or write to the IRS at the Where To Apply address, which for mailed applications is Internal Revenue Service, ITIN Operation, P.O. Box 149342, Austin, TX 78714-9342 <Src href={S.irsW7Instr} label="W-7 instructions" />.</p>
+
+  <h2>Where a U.S. mailbox still helps</h2>
+  <p>The W-7 warning covers the application's mailing address. For your other U.S. mail, such as marketplace, bank or property letters, see <a href="/virtual-mailbox-from-abroad/">a U.S. mailbox from abroad</a> (including Form 1583 from overseas) and <a href="/irs-refund-check-notices-virtual-mailbox/">IRS refund checks and notices at a mailbox</a>. Banks set their own address rules; see <a href="/virtual-mailbox-for-bank-account/">opening a bank account with a mailbox address</a>.</p>
+
+  <p>More: <a href="/shop-us-stores-from-abroad/">shopping U.S. stores from abroad</a> · <a href="/virtual-mailbox-uscis-address/">USCIS and a mailbox address</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
