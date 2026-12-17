@@ -13,9 +13,17 @@ const { s, prev, next } = Astro.props;
 const cheapest = [...s.list].filter((r) => r.per === 'month').sort((a, b) => a.starting_price_usd - b.starting_price_usd).slice(0, 10);
 const cheapestNames = s.cheapest.slice(0, 3).map((r) => r.location).join(', ');
 const title = `${s.name} Virtual Mailbox 2026: ${s.count} Addresses From ${money(s.min)}/mo`;
+// Cities people search for by name (Search Console, Dec 17, 2026). Counts and prices come from the same location data as the tables below.
+const CITY_FOCUS = { hawaii: ['Honolulu'], michigan: ['Grand Rapids'], louisiana: ['New Orleans'], idaho: ['Idaho Falls', 'Boise'], alabama: ['Birmingham'], oregon: ['Beaverton'], maryland: ['Ellicott City'] };
+const focus = (CITY_FOCUS[s.slug] || []).map((n) => s.cities.find((c) => c.name === n)).filter(Boolean);
+const cityCount = (c) => `${c.count} in ${c.name}`;
+const pageTitle = focus.length ? `${s.name} Virtual Mailbox 2026: ${s.count} Addresses From ${money(s.min)}/mo, incl. ${focus.map((c) => c.name).join(' and ')}` : title;
+const focusText = focus.map((c) => `${cityCount(c)}${c.min != null ? ` (from ${money(c.min)}/mo)` : ''}`).join(', ');
 const topCities = [...s.cities].sort((a, b) => b.count - a.count).slice(0, 3).map((c) => c.name);
 const cityText = topCities.length > 1 ? `${topCities.slice(0, -1).join(', ')} and ${topCities[topCities.length - 1]}` : topCities[0];
-const description = `${s.name} virtual mail and mailbox addresses: all ${s.count} Anytime Mailbox locations, including ${cityText}, from ${money(s.min)} a month. Checked ${CHECKED_TEXT}.`;
+const description = focus.length
+  ? `${s.name} virtual mail and mailbox addresses: all ${s.count} Anytime Mailbox locations, including ${focusText}. ${s.name} prices start at ${money(s.min)} a month. Checked ${CHECKED_TEXT}.`
+  : `${s.name} virtual mail and mailbox addresses: all ${s.count} Anytime Mailbox locations, including ${cityText}, from ${money(s.min)} a month. Checked ${CHECKED_TEXT}.`;
 const url = `${SITE}/virtual-mailbox-addresses/${s.slug}/`;
 const schema = [
   { '@type': 'BreadcrumbList', itemListElement: [
@@ -23,10 +31,10 @@ const schema = [
     { '@type': 'ListItem', position: 2, name: 'Virtual mailbox addresses by state', item: `${SITE}/virtual-mailbox-addresses/` },
     { '@type': 'ListItem', position: 3, name: s.name, item: url },
   ] },
-  { '@type': 'Article', headline: title, description, url, dateModified: CHECKED, citation: [s.source] },
+  { '@type': 'Article', headline: pageTitle, description, url, dateModified: CHECKED, citation: [s.source] },
 ];
 ---
-<Base title={title} noSuffix description={description} updated={CHECKED} schema={schema}>
+<Base title={pageTitle} noSuffix description={description} updated={CHECKED} schema={schema}>
   <Crumbs items={[{ name: 'Home', href: '/' }, { name: 'Addresses by state', href: '/virtual-mailbox-addresses/' }, { name: s.name }]} />
   <h1>Virtual mailbox addresses in {s.name}</h1>
   <div class="answer"><p><strong>Short answer:</strong> Anytime Mailbox listed {s.count} locations in {s.name} on {CHECKED_TEXT}, in {s.cities.length} {s.cities.length === 1 ? 'city' : 'cities'}. The cheapest started at {money(s.min)} a month ({cheapestNames}); half started at or below {money(s.median)}, and the most expensive at {money(s.max)}.<Src href={s.source} /></p></div>

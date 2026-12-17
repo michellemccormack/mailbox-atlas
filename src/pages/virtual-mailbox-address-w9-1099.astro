@@ -3,11 +3,11 @@ import Base from '../layouts/Base.astro';
 import Src from '../components/Src.astro';
 import Aff from '../components/Aff.astro';
 import { S } from '../data/sources.js';
-const title = 'Can I Put a Virtual Mailbox Address on Form W-9? Where Your 1099s Get Mailed';
+const title = 'Can You Put a PO Box or Virtual Mailbox Address on a W-9?';
 const description = 'Form W-9 line 5 is "where the requester of this Form W-9 will mail your information returns," so the address you enter there is where your 1099s go. The IRS W-9 texts don\'t mention P.O. boxes or private mailboxes either way. What the form and IRS instructions say, checked Dec 5, 2026.';
 const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-05"};
 ---
-<Base title={title} description={description} updated="2026-12-05" schema={schema}>
+<Base title={title} noSuffix description={description} updated="2026-12-05" schema={schema}>
   <h1>A virtual mailbox address on Form W-9, and where your 1099s go</h1>
   <div class="answer"><p><strong>Short answer:</strong> The address on Form W-9 is a mailing address for your tax forms. The IRS instructions say line 5 "is where the requester of this Form W-9 will mail your information returns" <Src href={S.fw9} label="W-9" />, and the payer prints that same address on the 1099 it files <Src href={S.iw9} label="requester instructions" />. Neither the W-9 nor the requester instructions mention P.O. boxes, private mailboxes or a "physical address" at all. If your freelance mail goes to a virtual mailbox, that's the address that gets your 1099 to you.</p></div>
   <p class="lede">Freelancers and contractors fill out a W-9 for every client. Here's what the IRS texts say about the address on it, and what to do when you switch to a virtual mailbox. All from the IRS's own forms and instructions, checked December 5, 2026.</p>
