@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Federal Firearms License (FFL): Premises Address vs Mailing Address';
+const description = 'Can an FFL be issued to a P.O. box or virtual mailbox? No: ATF licenses a physical business premises, and Form 7 says the business address cannot be a P.O. box. A separate mailing address is allowed. From 27 CFR part 478 and ATF Form 7, checked Dec 16, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-16"};
+---
+<Base title={title} description={description} updated="2026-12-16" schema={schema}>
+  <h1>Federal firearms license: premises address vs mailing address</h1>
+  <div class="answer"><p><strong>Short answer:</strong> The address on a federal firearms license (FFL) is the licensed premises, the place where the business is actually conducted, so it can't be a mailbox. A license "covers the class of business or the activity specified in the license at the address specified therein" <Src href={S.ecfr47850} label="27 CFR 478.50" />, and ATF Form 7 says the business/activity address "CANNOT be a P.O. box" <Src href={S.atfForm7} label="ATF Form 7" />. The form has a separate line for a mailing address if it's different <Src href={S.atfForm7} label="ATF Form 7" />.</p></div>
+  <p class="lede">Would-be dealers, gunsmiths and collectors ask whether a virtual mailbox can serve as their FFL address. We read the federal regulations in 27 CFR part 478 on eCFR and ATF Form 7 (5310.12) on December 16, 2026. State and local licensing and zoning rules apply on top of these. This isn't legal advice. For shipping firearms or ammunition to a mailbox, see <a href="/virtual-mailbox-firearms-ammunition/">firearms and ammunition at a virtual mailbox</a>.</p>
+
+  <h2>The two addresses on Form 7</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Form 7 item</th><th>What it is</th><th>P.O. box or mailbox?</th></tr></thead>
+    <tbody>
+      <tr><td>6. Business/activity address</td><td>The premises to be licensed; the copy for your chief law enforcement officer goes to the locality where this premises is <Src href={S.atfForm7} label="ATF Form 7" /></td><td>No. "This address CANNOT be a P.O. box" <Src href={S.atfForm7} label="ATF Form 7" /></td></tr>
+      <tr><td>7. Mailing address</td><td>Only "if different from address in item #6" <Src href={S.atfForm7} label="ATF Form 7" /></td><td>The form puts no P.O. box restriction on this line</td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Why the premises has to be a real place</h2>
+  <ul>
+    <li><strong>Premises requirement.</strong> ATF approves a license only if the applicant has premises in a State from which it conducts the licensed business, or intends to within a reasonable time <Src href={S.ecfr47847} label="478.47(b)(5)" />.</li>
+    <li><strong>One license per location.</strong> "A separate license must be obtained for each location" where licensed business is conducted, with narrow exceptions such as a storage-only warehouse and gun shows <Src href={S.ecfr47850} label="478.50" />.</li>
+    <li><strong>Definition.</strong> Business premises means "the property on which the manufacturing or importing of firearms or ammunition or the dealing in firearms is or will be conducted" <Src href={S.ecfr47811} label="478.11" />.</li>
+    <li><strong>Local law.</strong> On Form 7 you certify the business isn't prohibited by state or local law, including zoning, at the item 6 premises <Src href={S.atfForm7} label="ATF Form 7" />.</li>
+  </ul>
+
+  <h2>Moving, fees and timing</h2>
+  <ul>
+    <li><strong>Moving the business.</strong> File ATF Form 5300.38 (Application for an Amended Federal Firearms License) at least 30 days before the move, with your original license <Src href={S.ecfr47852} label="478.52" />. Changing only where your mail goes doesn't move the licensed premises.</li>
+    <li><strong>Fees.</strong> Dealer (not destructive devices): $200 for 3 years, $90 to renew; collector of curios and relics: $10 a year; manufacturer of firearms other than destructive devices: $50 a year. A separate fee applies for each place of business <Src href={S.ecfr47842} label="478.42" />.</li>
+    <li><strong>Decision time.</strong> ATF must approve or deny a properly completed application within 60 days of receiving it <Src href={S.ecfr47847} label="478.47(c)" />.</li>
+  </ul>
+
+  <h2>Where a mailbox fits</h2>
+  <p>A virtual mailbox can be the item 7 mailing address if you're often away from the premises and want ATF letters scanned. The mail center needs a USPS Form 1583 for you or your business name <Src href={S.dmm508} label="DMM 508" />. Options include <Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /> (from $15 a month <Src href={S.tmbPricing} />), <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> (from $20 a month <Src href={S.vpmPricing} />) and <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /> ($21 a month billed annually or $25 month to month <Src href={S.usgm} />). Prices checked December 16, 2026.</p>
+
+  <p>More: <a href="/virtual-mailbox-firearms-ammunition/">firearms and ammunition shipping</a> · <a href="/hunting-fishing-license-residency-mailbox-address/">hunting and fishing license residency</a> · <a href="/city-business-license-virtual-mailbox-address/">city business licenses</a> · <a href="/dea-registration-mailbox-address/">DEA registration</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

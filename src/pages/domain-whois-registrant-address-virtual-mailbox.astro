@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'Domain Registration (WHOIS) Address: Using a Virtual Mailbox';
+const description = 'What ICANN requires for the registrant postal address on a domain name, the 7-day update and 15-day response rules, what the public lookup shows or redacts, and how privacy and proxy services differ. From ICANN\'s Registrar Accreditation Agreement and Registration Data Policy, checked Dec 16, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-16"};
+---
+<Base title={title} description={description} updated="2026-12-16" schema={schema}>
+  <h1>Domain registration (WHOIS) address and a virtual mailbox</h1>
+  <div class="answer"><p><strong>Short answer:</strong> ICANN's rules require "accurate and reliable" contact details, including a postal address, and updates within seven days of any change; they don't name P.O. boxes or private mailboxes either way <Src href={S.icannRaa2013} label="RAA 3.7.7.1" />. In practice that means an address where mail actually reaches you. Your registrar must check that the address is in a proper postal format <Src href={S.icannRaa2013} label="Whois Accuracy Spec" />, and the street line is often hidden from the public lookup anyway <Src href={S.icannRdp} label="Registration Data Policy" />.</p></div>
+  <p class="lede">Site owners, Etsy sellers and small businesses ask whether they can put a virtual mailbox on their domain registration to keep a home address private. We read ICANN's 2013 Registrar Accreditation Agreement (RAA), its Whois Accuracy Program Specification and the Registration Data Policy (in effect since August 21, 2025) on December 16, 2026. Country-code domains (like .us or .uk) follow their own registry rules. This isn't legal advice.</p>
+
+  <h2>What you agree to when you register</h2>
+  <ul>
+    <li><strong>Accurate contact details.</strong> Your registration agreement must require you to give "accurate and reliable contact details and correct and update them within seven (7) days of any change," including your full name and postal address <Src href={S.icannRaa2013} label="RAA 3.7.7.1" />.</li>
+    <li><strong>Consequences.</strong> Willfully giving inaccurate information, not updating within seven days, or not answering your registrar's accuracy inquiries "for over fifteen (15) days" is a material breach and a basis for suspension or cancellation of the domain <Src href={S.icannRaa2013} label="RAA 3.7.7.2" />.</li>
+    <li><strong>Format checks.</strong> Registrars must validate "that postal addresses are in a proper format for the applicable country or territory" and, where feasible, that the street, city, state and postal code are consistent <Src href={S.icannRaa2013} label="Whois Accuracy Spec" />.</li>
+    <li><strong>Re-checks after a change.</strong> Within 15 calendar days of a contact change, the registrar validates (and where required verifies) the new details <Src href={S.icannRaa2013} label="Whois Accuracy Spec" />.</li>
+  </ul>
+
+  <h2>What the public lookup shows</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Registrant field</th><th>Published?</th></tr></thead>
+    <tbody>
+      <tr><td>Country</td><td>Always published <Src href={S.icannRdp} label="RDP 9.1.5" /></td></tr>
+      <tr><td>State/province</td><td>Published if collected <Src href={S.icannRdp} label="RDP 9.1.4" /></td></tr>
+      <tr><td>Name, street, postal code, phone</td><td>Published unless the registrar redacts personal data; redaction is required where the law requires it and allowed in other set cases <Src href={S.icannRdp} label="RDP 9.1.6, 9.2" /></td></tr>
+      <tr><td>City</td><td>May be redacted <Src href={S.icannRdp} label="RDP 9.2.2.4" /></td></tr>
+      <tr><td>Email</td><td>If redacted, the registrar shows an anonymized email or a web form instead <Src href={S.icannRdp} label="RDP 9.2.3" /></td></tr>
+    </tbody>
+  </table></div>
+  <p>If redaction is applied, the registrar must give you the chance to consent to publishing your details <Src href={S.icannRdp} label="RDP 9.2.4" />. Registrars must also publish how third parties can ask for redacted data to be disclosed <Src href={S.icannRdp} label="RDP 10.1" />, so redaction alone doesn't make your address secret.</p>
+
+  <h2>Privacy and proxy services vs a mailbox address</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Option</th><th>Who is the registrant</th><th>Whose details appear</th></tr></thead>
+    <tbody>
+      <tr><td>Privacy service</td><td>You</td><td>"Alternative, reliable contact information" supplied by the provider <Src href={S.icannRaa2013} label="P/P Spec 1.2" /></td></tr>
+      <tr><td>Proxy service</td><td>The proxy provider, which licenses the domain to you</td><td>The provider's contact information <Src href={S.icannRaa2013} label="P/P Spec 1.3" /></td></tr>
+      <tr><td>Your own virtual mailbox address</td><td>You</td><td>Your mailbox address, if the registrar doesn't redact it</td></tr>
+    </tbody>
+  </table></div>
+  <p>With a registrar-affiliated or accredited privacy or proxy service, the lookup shows the service's full contact data <Src href={S.icannRdp} label="RDP 9.2.5" />. A proxy service makes the provider the legal registrant, which some owners won't want for a business domain; with your own mailbox address you stay the registrant and mail still reaches you.</p>
+
+  <h2>Practical points</h2>
+  <ul>
+    <li>Write the address the way your mail center tells you, including the suite or PMB number, so it passes the format check and mail gets delivered. See <a href="/how-to-write-virtual-mailbox-address/">how to write a virtual mailbox address</a>.</li>
+    <li>The mail center needs a USPS Form 1583 for you (and your business name, if the domain is registered to it) <Src href={S.dmm508} label="DMM 508" />. See <a href="/form-1583-for-business/">Form 1583 for a business</a>.</li>
+    <li>Update the registrar within seven days if you switch mailboxes <Src href={S.icannRaa2013} label="RAA 3.7.7.1" />. See <a href="/switch-virtual-mailbox-location/">switching mailbox locations</a>.</li>
+  </ul>
+  <p>Mailbox options: <Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /> (from $15 a month <Src href={S.tmbPricing} />), <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> (from $20 a month <Src href={S.vpmPricing} />) and <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /> ($21 a month billed annually or $25 month to month <Src href={S.usgm} />). Prices checked December 16, 2026.</p>
+
+  <p>More: <a href="/virtual-mailbox-security-privacy/">virtual mailbox security and privacy</a> · <a href="/virtual-mailbox-etsy-ebay-shopify/">Etsy, eBay and Shopify addresses</a> · <a href="/virtual-mailbox-google-business-profile/">Google Business Profile</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
