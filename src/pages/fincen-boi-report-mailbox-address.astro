@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'FinCEN BOI Reports and a Mailbox Address: Who Still Files, and Which Address';
+const description = 'U.S. companies no longer file beneficial ownership (BOI) reports with FinCEN. Foreign companies registered in a U.S. state still do, and their report needs a U.S. street address, not a P.O. box. From fincen.gov and 31 CFR 1010.380, checked Dec 16, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-16"};
+---
+<Base title={title} description={description} updated="2026-12-16" schema={schema}>
+  <h1>FinCEN BOI reports and a mailbox address</h1>
+  <div class="answer"><p><strong>Short answer:</strong> If your company was formed in the United States, you don't file a beneficial ownership information (BOI) report at all. FinCEN's final rule, effective August 14, 2026, made permanent that "U.S. companies are exempt" <Src href={S.fincenBoi} label="FinCEN" />. Companies formed abroad and registered to do business in a U.S. state still file, and their report must give a U.S. street address; FinCEN says it "cannot be a P.O. box" <Src href={S.fincenBoiFaq} label="FinCEN FAQ F.8" /> <Src href={S.ecfr1010380} label="31 CFR 1010.380" />.</p></div>
+  <p class="lede">Small-business owners with a virtual mailbox still get letters about "BOI reporting," and foreign founders who register a U.S. branch ask which address goes on the report. We read FinCEN's BOI page, its BOI FAQ and the regulation on eCFR on December 16, 2026. This isn't legal advice.</p>
+
+  <h2>Who has to file now</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Company</th><th>Files a BOI report?</th><th>Source</th></tr></thead>
+    <tbody>
+      <tr><td>LLC or corporation formed in a U.S. state</td><td>No</td><td>"U.S. companies are exempt from the Beneficial Ownership Information (BOI) reporting requirements and therefore, are no longer required to file BOI reports" <Src href={S.fincenBoi} label="FinCEN" /></td></tr>
+      <tr><td>Company formed under a foreign country's law and registered to do business in a U.S. state or tribal jurisdiction</td><td>Yes, unless an exemption applies</td><td>That is the whole definition of "reporting company" in the current rule <Src href={S.ecfr1010380} label="1010.380(c)(1)" /></td></tr>
+      <tr><td>U.S. citizens and other U.S. persons who own or control a foreign reporting company</td><td>Not reported</td><td>Reporting companies are exempt from reporting U.S. persons, and U.S. persons are exempt from providing BOI <Src href={S.ecfr1010380} label="1010.380(b)(5)" /></td></tr>
+    </tbody>
+  </table></div>
+  <p>A foreign company that registers on or after March 26, 2025 has 30 calendar days from notice that its registration is effective to file <Src href={S.ecfr1010380} label="1010.380(a)(1)(i)" />. Filing directly with FinCEN is free <Src href={S.fincenBoiFaq} label="FinCEN FAQ" />.</p>
+
+  <h2>Which address goes on the report</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Whose address</th><th>What the rule asks for</th><th>Mailbox OK?</th></tr></thead>
+    <tbody>
+      <tr><td>The company, with a U.S. principal place of business</td><td>"the street address of such principal place of business" <Src href={S.ecfr1010380} label="1010.380(b)(1)(i)(C)" /></td><td>No P.O. box <Src href={S.fincenBoiFaq} label="FAQ F.8" /></td></tr>
+      <tr><td>The company, with no U.S. principal place of business</td><td>The street address of its primary U.S. location; if it has several, any one where it "receives important correspondence"; if it has none, its registered agent's U.S. address <Src href={S.fincenBoiFaq} label="FAQ F.12" /></td><td>No P.O. box <Src href={S.fincenBoiFaq} label="FAQ F.8" /></td></tr>
+      <tr><td>Each non-U.S. beneficial owner</td><td>"the individual's residential street address" <Src href={S.ecfr1010380} label="1010.380(b)(1)(ii)(C)" /></td><td>Must be where the person lives; someone with no permanent residence reports the one current at filing <Src href={S.fincenBoiFaq} label="FAQ F.11" /></td></tr>
+      <tr><td>A company applicant who forms companies for a living</td><td>That business's street address <Src href={S.ecfr1010380} label="1010.380(b)(1)(ii)(C)" /></td><td>Street address required</td></tr>
+    </tbody>
+  </table></div>
+  <p>Someone in a state Address Confidentiality Program reports the ACP address the state gave them <Src href={S.fincenBoiFaq} label="FAQ F.14" />. See <a href="/address-confidentiality-program-vs-virtual-mailbox/">ACPs vs a virtual mailbox</a>. If a reported address changes, an updated report is due within 30 calendar days <Src href={S.ecfr1010380} label="1010.380(a)(2)" />.</p>
+
+  <h2>BOI letters at your mailbox</h2>
+  <p>FinCEN warns that letters mentioning a "Form 4022" or "Form 5102," or a "US Business Regulations Dept.," are fraudulent, and that it does not send correspondence asking for payment to file BOI <Src href={S.fincenBoi} label="FinCEN" />. If a scan of a letter like that lands in your virtual mailbox, don't pay it or scan its QR code. And remember that U.S. companies "are no longer required to file BOI reports" at all <Src href={S.fincenBoi} label="FinCEN" />.</p>
+
+  <h2>Where a mailbox still fits</h2>
+  <p>A virtual mailbox can still be a U.S. company's mailing address for state filings, banks and the IRS (see <a href="/virtual-mailbox-for-llc/">virtual mailbox for an LLC</a>). Options include <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> (from $20 a month <Src href={S.vpmPricing} />), <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /> ($21 a month billed annually or $25 month to month <Src href={S.usgm} />) and <Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /> (from $15 a month <Src href={S.tmbPricing} />). Prices checked December 16, 2026.</p>
+
+  <p>More: <a href="/foreign-llc-registration-virtual-mailbox/">registering an LLC in another state</a> · <a href="/virtual-mailbox-for-llc/">virtual mailbox for an LLC</a> · <a href="/form-1583-for-business/">Form 1583 for a business</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
