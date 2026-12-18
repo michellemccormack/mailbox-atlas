@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'CBP Form 5106 Importer Address: Physical Location vs. Mailing Address';
+const description = 'Whether an Importer of Record can list a virtual mailbox or P.O. box on CBP Form 5106, why Block 2B bans Business Service Centers, and how returned mail makes continuous bonds insufficient. Checked Dec 17, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-17"};
+---
+<Base title={title} description={description} updated="2026-12-17" schema={schema}>
+  <h1>CBP Form 5106 importer address: physical location vs. mailing address</h1>
+  <div class="answer"><p><strong>Short answer:</strong> You can list a virtual mailbox or P.O. box as your Mailing Address in Block 2A of CBP Form 5106, but you must also provide a real Physical Location Address in Block 2B. CBP's form instructions explicitly state that Block 2B "cannot be a P.O. Box, Business Service Center, etc."—though it may be the principal's home address <Src href={S.cbpForm5106} label="CBP Form 5106" />.</p></div>
+  <p class="lede">Under 19 CFR 24.5, every importer, ultimate consignee or other trade party making a formal entry or requesting a service that can result in a CBP bill or refund must file CBP Form 5106 (Create/Update Importer Identity Form) <Src href={S.ecfr245} label="19 CFR 24.5" /> <Src href={S.cbp5106Faq} label="CBP FAQ" />. We read the June 2026 edition of CBP Form 5106, 19 CFR 24.5, CBP's 5106 FAQ and CBP's returned-mail bond policy on December 17, 2026. This isn't legal or customs-brokerage advice.</p>
+
+  <h2>Block 2A vs. Block 2B on CBP Form 5106</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Form block</th><th>Virtual mailbox / P.O. box allowed?</th><th>What CBP Form 5106 (06/26) says</th></tr></thead>
+    <tbody>
+      <tr><td>2A. Mailing Address</td><td>Yes</td><td>Lists checkboxes for "Business Service Center" and "Post Office Box" alongside Residence, Corporate Office, Warehouse, Retail Location, Office Building and Other. Each street line is capped at 32 characters <Src href={S.cbpForm5106} label="CBP Form 5106" />.</td></tr>
+      <tr><td>2B. Physical Location Address</td><td>No</td><td>Required whenever the physical location differs from 2A or when 2A is a P.O. box or drawer. Instructions state: "This address cannot be a P.O. Box, Business Service Center, etc. The address associated with the business can be the principal's home address." <Src href={S.cbpForm5106} label="CBP Form 5106" /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>Why a reliable mailing address matters to CBP</h2>
+  <ul>
+    <li><strong>Returned mail can freeze your continuous bond:</strong> CBP's Revenue Division policy states that "Upon receipt of mail returned as 'undeliverable' by the U.S. Postal Service, the Revenue Division renders the continuous bond insufficient immediately" <Src href={S.cbpInsufficientBonds} label="CBP Revenue Division" />.</li>
+    <li>To fix a bond made insufficient by returned mail, you either have to verify the address in ABI/ACE and submit a signed officer's letter on company letterhead certifying you receive mail there, or update the address with CBP <Src href={S.cbpInsufficientBonds} label="CBP Revenue Division" />.</li>
+    <li><strong>Format limit:</strong> Both Street Address 1 and Street Address 2 in Blocks 2A and 2B allow no more than 32 characters per line, and Block 2A/2B instructions require putting any apartment, suite, floor or room number on Street Address 2 <Src href={S.cbpForm5106} label="CBP Form 5106" />. Check that your PMB or suite line fits cleanly within 32 characters so CBP mail isn't truncated and returned.</li>
+    <li><strong>Keep 5106 updated:</strong> If you switch virtual mailbox providers or locations, file an updated CBP Form 5106 (checking "Change of Address") through your customs broker or ACE so CBP bills, refunds and bond notices never bounce back as undeliverable <Src href={S.cbpForm5106} label="CBP Form 5106" />.</li>
+  </ul>
+
+  <h2>Mailbox options</h2>
+  <p>For a monitored Block 2A mailing address where CBP notices and refund checks are scanned on arrival: <Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /> (from $15 a month <Src href={S.tmbPricing} />), <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> (from $20 a month <Src href={S.vpmPricing} />) and <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /> ($21 a month billed annually or $25 month to month <Src href={S.usgm} />). Prices checked December 16, 2026. Each needs a USPS Form 1583 covering your importer entity name before accepting mail <Src href={S.dmm508} label="DMM 508" />.</p>
+
+  <p>More: <a href="/international-package-customs-virtual-mailbox/">international packages and customs</a> · <a href="/usdot-mcs-150-mailbox-address/">USDOT number (MCS-150)</a> · <a href="/fincen-boi-report-mailbox-address/">FinCEN BOI reports</a> · <a href="/virtual-mailbox-for-llc/">virtual mailbox for an LLC</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

@@ -1,0 +1,37 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'TTB Permits for Breweries, Wineries and Distilleries: Premises vs. Mailing Address';
+const description = 'Whether a brewery, winery or distilled spirits plant can use a P.O. box or virtual mailbox on a TTB permit application, and how Permits Online handles mailing address changes. From 27 CFR and TTB.gov, checked Dec 17, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-17"};
+---
+<Base title={title} description={description} updated="2026-12-17" schema={schema}>
+  <h1>TTB permits for breweries, wineries and distilleries: premises vs. mailing address</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Your TTB premises address must be the physical location where alcohol operations actually happen—never a P.O. box or virtual mailbox <Src href={S.ttbWineBondInst} label="TTB Form 5120.36" />. You can list a separate mailing address (including a P.O. box or virtual mailbox) for TTB correspondence, and mailing address updates filed in Permits Online are automatically approved upon submission <Src href={S.ttbAmendMailing} label="TTB Permits Online" />.</p></div>
+  <p class="lede">Alcohol producers regulated by the Alcohol and Tobacco Tax and Trade Bureau (TTB) often ask whether they can route official TTB mail to a virtual mailbox or P.O. box instead of their production facility. We checked 27 CFR Parts 19, 24 and 25 and TTB's Permits Online help pages on December 17, 2026. This isn't legal advice.</p>
+
+  <h2>Two separate addresses under TTB rules</h2>
+  <p>Federal regulations for all three beverage-alcohol facility types require both the applicant's principal business address and the physical location of the operating premises whenever they differ:</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Facility type</th><th>TTB form / regulation</th><th>Premises address rule</th><th>Mailing address rule</th></tr></thead>
+    <tbody>
+      <tr><td>Distilled spirits plant (DSP)</td><td>TTB F 5110.41; 27 CFR 19.73(a)(2) <Src href={S.ecfr1973} label="27 CFR 19.73" /></td><td>Must state the physical location of the plant if different from the principal business address, plus a detailed plant description <Src href={S.ecfr1973} label="27 CFR 19.73" /></td><td>Separate mailing address can be entered in Permits Online <Src href={S.ttbPonlTut17} label="TTB tutorial" /></td></tr>
+      <tr><td>Bonded winery / wine premises</td><td>TTB F 5120.25; 27 CFR 24.109(b) <Src href={S.ecfr24109} label="27 CFR 24.109" /></td><td>Must give the physical address of the wine premises; TTB bond instructions state "Location of wine premises cannot be a Post Office Box" <Src href={S.ttbWineBondInst} label="TTB F 5120.36" /></td><td>May differ from premises address and "may include a Post Office Box" <Src href={S.ttbWineBondInst} label="TTB F 5120.36" /></td></tr>
+      <tr><td>Brewery / brewpub</td><td>Form 5130.10; 27 CFR 25.62(a)(3) <Src href={S.ecfr2562} label="27 CFR 25.62" /></td><td>Must give the physical location of the brewery if different from the principal business address, plus building/land owner details <Src href={S.ecfr2562} label="27 CFR 25.62" /></td><td>Separate mailing address can be entered in Permits Online <Src href={S.ttbPonlTut17} label="TTB tutorial" /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>How Permits Online handles mailing addresses</h2>
+  <ul>
+    <li>In the Commodity Operations Application in Permits Online, the Mailing Address section asks "where you would like your mail to be sent." You can either use Auto Fill from your registration or click "New" to enter a different mailing address for that premises <Src href={S.ttbPonlTut17} label="TTB tutorial" />.</li>
+    <li>To switch a premises' mailing address later, file an Amended Application for Change in Mailing Address in Permits Online. TTB states that "Mailing address amendments are automatically approved upon submission" and take up to 24 hours to appear on approval documents, though they are considered approved as soon as you receive the automated approval notification <Src href={S.ttbAmendMailing} label="TTB Permits Online" />.</li>
+    <li>By contrast, moving your actual production site requires a separate Change in Premises Location amendment, which is not the same as a mailing address update <Src href={S.ttbAmendPreview} label="TTB amendments" />.</li>
+  </ul>
+
+  <h2>Mailbox options</h2>
+  <p>If your brewery, winery or distillery receives mail away from the production floor and wants scans of TTB correspondence: <Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /> (from $15 a month <Src href={S.tmbPricing} />), <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> (from $20 a month <Src href={S.vpmPricing} />) and <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /> ($21 a month billed annually or $25 month to month <Src href={S.usgm} />). Prices checked December 16, 2026. Make sure your business name is on your USPS Form 1583 before using the address <Src href={S.dmm508} label="DMM 508" />.</p>
+
+  <p>More: <a href="/ffl-premises-address-vs-mailing-address/">FFL premises vs. mailing address</a> · <a href="/dea-registration-mailbox-address/">DEA registration address</a> · <a href="/city-business-license-virtual-mailbox-address/">city business licenses</a> · <a href="/virtual-mailbox-for-llc/">virtual mailbox for an LLC</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

@@ -392,16 +392,19 @@ Skipped as duplicates: /virtual-mailbox-for-llc/ is already live; Massachusetts,
 131. ~~Domain name WHOIS / registrant address with a virtual mailbox: registrant contact accuracy rules and privacy/proxy services (icann.org registrar agreement and accuracy pages only)~~ DONE 2026-12-16 (/domain-whois-registrant-address-virtual-mailbox/)
 132. ~~FinCEN beneficial ownership (BOI) reports and a mailbox address: the residential street address rule for individuals and who still has to file under the current rule (fincen.gov BOI FAQ and 31 CFR 1010.380 only)~~ DONE 2026-12-16 (/fincen-boi-report-mailbox-address/)
 133. ~~ATF Federal Firearms License (FFL) premises address vs mailing address (ATF Form 7 instructions and 27 CFR 478 only; distinct from /virtual-mailbox-firearms-ammunition/)~~ DONE 2026-12-16 (/ffl-premises-address-vs-mailing-address/)
-134. TTB permits for breweries, wineries and distilleries: premises address vs mailing address with a mailbox (ttb.gov Permits Online help and 27 CFR only)
+134. ~~TTB permits for breweries, wineries and distilleries: premises address vs mailing address with a mailbox (ttb.gov Permits Online help and 27 CFR only)~~ DONE 2026-12-17 (/ttb-permit-premises-address-vs-mailing-address/)
 135. ~~Credit report address on file at Equifax, Experian and TransUnion after switching to a virtual mailbox (CFPB and each bureau's own help pages only)~~ DONE 2026-12-16 (/credit-report-address-virtual-mailbox/)
-136. CAN-SPAM postal address in marketing emails and newsletters: can it be a P.O. box or a private mailbox? (ftc.gov CAN-SPAM compliance guide and 16 CFR 316 only)
+136. ~~CAN-SPAM postal address in marketing emails and newsletters: can it be a P.O. box or a private mailbox? (ftc.gov CAN-SPAM compliance guide and 16 CFR 316 only)~~ DONE 2026-12-17 (/can-spam-postal-address-virtual-mailbox/)
 137. D-U-N-S number / Dun & Bradstreet business listing with a virtual mailbox address (dnb.com's own D-U-N-S help pages only; needed for Apple developer and SAM-adjacent signups)
-138. CBP Form 5106 importer number with a mailbox address: physical vs mailing address for importers of record (cbp.gov 5106 instructions and 19 CFR 24.5 only)
+138. ~~CBP Form 5106 importer number with a mailbox address: physical vs mailing address for importers of record (cbp.gov 5106 instructions and 19 CFR 24.5 only)~~ DONE 2026-12-17 (/cbp-form-5106-importer-mailbox-address/)
 139. Homestead exemption and a virtual mailbox: property tax mailing address vs the homestead residence (official Florida and Texas state or county appraiser pages only)
-140. FEMA disaster assistance with a mailbox address: damaged-home address vs current mailing address (fema.gov and disasterassistance.gov only)
+140. ~~FEMA disaster assistance with a mailbox address: damaged-home address vs current mailing address (fema.gov and disasterassistance.gov only)~~ DONE 2026-12-17 (/fema-disaster-assistance-mailbox-address/)
 141. App store developer accounts and a public address: what Google Play and Apple show for traders/sellers and whether a mailbox is accepted (Play Console Help and Apple Developer pages only)
-142. SEVIS U.S. address for F-1/J-1 students: physical address vs mailing address and the 10-day update rule (ICE Study in the States and 8 CFR 214.2 only; distinct from /virtual-mailbox-uscis-address/)
+142. ~~SEVIS U.S. address for F-1/J-1 students: physical address vs mailing address and the 10-day update rule (ICE Study in the States and 8 CFR 214.2 only; distinct from /virtual-mailbox-uscis-address/)~~ DONE 2026-12-17 (/sevis-address-f1-j1-virtual-mailbox/)
 143. Unclaimed property claims with a mailbox address: what proof of address state treasurers ask for when your old address is on file (3 states' official unclaimed property pages)
+144. Political campaign / FEC committee address (Form 1) with a virtual mailbox or P.O. box: committee mailing address vs custodian/treasurer address (fec.gov Form 1 instructions and 11 CFR 102.2 only)
+145. FDA food facility or cosmetics registration with a virtual mailbox: physical facility location vs mailing/U.S. agent address (fda.gov registration instructions and 21 CFR 1.232 only)
+146. SBA loan or 8(a)/HUBZone certification with a virtual mailbox: principal office vs mailing address (sba.gov and 13 CFR 126 only)
 
 ## Done (2026-12-11)
 - [x] /virtual-mailbox-firearms-ammunition/ (queue #104). Pub 52 341 (ammunition prohibited), 432 (handguns, rifles/shotguns, air guns, parts), 433 (ask ATF), 442 (switchblades); usps.com restrictions page; iPostal1 Do Not Ship list (domestic "Firearms" entry quoted verbatim, international weapons list); USGM cannot-ship article; TMB HAZMAT advisory + restrictions KB; VPM 292 + FAQ (consolidation removes outer packaging). Anytime: not covered (independent locations).
@@ -479,3 +482,10 @@ Skipped as duplicates: /virtual-mailbox-for-llc/ is already live; Massachusetts,
 - Provider prices rechecked Dec 16, 2026: Traveling Mailbox $15 Basic (WebFetch), Virtual Post Mail $20 (curl), US Global Mail Occasional $21 annual / $25 monthly (curl).
 - Also: homepage cards for all five; More links from CDL, firearms, foreign LLC, LLC, change-address, bank account, security/privacy and Etsy/eBay/Shopify pages. Added items 136-143. 114, 117, 119 and 124 (multi-state) left queued; 129, 130, 134 still queued.
 - Deploy note: pushes go through the GitHub connector (no git credentials on the box); a push to main triggers .github/workflows/pages.yml, which rebuilds and force-orphans gh-pages.
+
+## Done (2026-12-17)
+- [x] /can-spam-postal-address-virtual-mailbox/ (queue #136; 16 CFR 316.2(p), 15 U.S.C. 7704, 73 FR 29654, USPS DMM 508)
+- [x] /ttb-permit-premises-address-vs-mailing-address/ (queue #134; 27 CFR 19.73, 24.109, 25.62, TTB Form 5120.36 instructions, TTB Permits Online help)
+- [x] /cbp-form-5106-importer-mailbox-address/ (queue #138; 19 CFR 24.5, CBP Form 5106 (06/26), CBP 5106 FAQ, CBP returned-mail bond insufficiency policy)
+- [x] /fema-disaster-assistance-mailbox-address/ (queue #140; DisasterAssistance.gov damaged dwelling & current mailing address help, FEMA Online Account guide)
+- [x] /sevis-address-f1-j1-virtual-mailbox/ (queue #142; 8 CFR 214.2(f)(17) & (f)(12)(ii), 22 CFR 62.10(c)(9), ICE Study in the States Address Standards & student contact guides)

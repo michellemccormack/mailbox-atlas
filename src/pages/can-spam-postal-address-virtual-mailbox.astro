@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'CAN-SPAM Postal Address: Can You Use a P.O. Box or Virtual Mailbox?';
+const description = 'Whether a P.O. box or virtual mailbox counts as a valid physical postal address under the CAN-SPAM Act and 16 CFR 316.2(p), and what accurate CMRA registration requires. Checked Dec 17, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-17"};
+---
+<Base title={title} description={description} updated="2026-12-17" schema={schema}>
+  <h1>CAN-SPAM postal address: can you use a P.O. box or virtual mailbox?</h1>
+  <div class="answer"><p><strong>Short answer:</strong> Yes. Under the FTC's CAN-SPAM Rule, a "valid physical postal address" can be your current street address, a P.O. box you have accurately registered with the U.S. Postal Service, or a private mailbox you have accurately registered with a commercial mail receiving agency (CMRA) established under USPS regulations <Src href={S.ecfr3162} label="16 CFR 316.2(p)" />. A virtual mailbox provider that operates as a USPS-registered CMRA qualifies once your USPS Form 1583 is properly filed.</p></div>
+  <p class="lede">Newsletter writers, sole proprietors and email marketers often look for a way to meet CAN-SPAM's footer-address requirement without publishing their home address to every subscriber. We read 15 U.S.C. 7704, 16 CFR 316.2 and the FTC's 2008 CAN-SPAM Final Rule on December 17, 2026. This isn't legal advice.</p>
+
+  <h2>What the federal rule allows</h2>
+  <p>The CAN-SPAM Act requires every commercial email message to include a valid physical postal address of the sender <Src href={S.usc15_7704} label="15 U.S.C. 7704" />. The FTC's implementing rule defines exactly three options in 16 CFR 316.2(p) <Src href={S.ecfr3162} label="16 CFR 316.2(p)" />:</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Address option</th><th>Allowed for CAN-SPAM?</th><th>Condition in 16 CFR 316.2(p)</th></tr></thead>
+    <tbody>
+      <tr><td>Current street address</td><td>Yes</td><td>Must be the sender's current street address <Src href={S.ecfr3162} label="16 CFR 316.2" /></td></tr>
+      <tr><td>USPS P.O. box</td><td>Yes</td><td>Must be "accurately registered with the United States Postal Service" <Src href={S.ecfr3162} label="16 CFR 316.2" /></td></tr>
+      <tr><td>Virtual mailbox / private mailbox (CMRA)</td><td>Yes</td><td>Must be "accurately registered with a commercial mail receiving agency that is established pursuant to United States Postal Service regulations" <Src href={S.ecfr3162} label="16 CFR 316.2" /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>What "accurately registered" means for a virtual mailbox</h2>
+  <ul>
+    <li>When the FTC finalized 16 CFR 316.2(p), it explicitly added the word "accurately" to make clear that a sender cannot list an unregistered or improperly registered P.O. box or private mailbox <Src href={S.ftcCanSpamRule2008} label="73 FR 29654" />.</li>
+    <li>Under USPS rules for CMRAs, every mailbox customer must complete USPS Form 1583 with two forms of identification and a real residential or business street address, and the CMRA must keep that record on file <Src href={S.dmm508} label="USPS DMM 508" /> <Src href={S.usps1583} label="Form 1583" />.</li>
+    <li>That means you should finish Form 1583 verification before putting your virtual mailbox address in an email footer, and keep the address active for as long as you send commercial email listing it.</li>
+    <li>If you use an email service provider (ESP) that offers a shared default footer address, check whether you are actually registered as a mailbox holder at that CMRA under USPS rules—a generic address you never registered yourself does not match the wording of 16 CFR 316.2(p) <Src href={S.ecfr3162} label="16 CFR 316.2" />.</li>
+  </ul>
+
+  <h2>Virtual mailbox vs. USPS P.O. box for email footers</h2>
+  <ul>
+    <li>Both keep your home address out of public email footers and both satisfy 16 CFR 316.2(p) <Src href={S.ecfr3162} label="16 CFR 316.2" />.</li>
+    <li>A USPS P.O. box requires visiting a post office to pick up mail, while a virtual mailbox gives you a street-style address (with a PMB or suite number) and scans any physical mail that arrives so you don't have to visit in person.</li>
+    <li>If you want to publish a business name in your email footer alongside the address, make sure that business name is also covered on your Form 1583 so the CMRA can legally accept mail addressed to it <Src href={S.usps1583} label="Form 1583" />.</li>
+  </ul>
+
+  <h2>Mailbox options</h2>
+  <p>For a USPS-registered CMRA address you can put in newsletter and marketing footers: <Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /> (from $15 a month <Src href={S.tmbPricing} />), <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> (from $20 a month <Src href={S.vpmPricing} />) and <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /> ($21 a month billed annually or $25 month to month <Src href={S.usgm} />). If you also want a dedicated business phone number and live receptionist alongside a business street address, <Aff id="opus" href="https://www.opusvirtualoffices.com/#1fb03f18" text="Opus Virtual Offices" /> offers virtual office locations nationwide <Src href={S.opus} />. Mailbox prices checked December 16, 2026. Each CMRA requires a completed USPS Form 1583 before accepting mail <Src href={S.dmm508} label="DMM 508" />.</p>
+
+  <p>More: <a href="/virtual-mailbox-vs-po-box/">virtual mailbox vs. P.O. box</a> · <a href="/usps-form-1583-online-notarization/">USPS Form 1583 online notarization</a> · <a href="/form-1583-for-business/">Form 1583 for a business name</a> · <a href="/domain-whois-registrant-address-virtual-mailbox/">domain WHOIS address</a> · <a href="/copyright-registration-mailbox-address/">copyright registration address</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
