@@ -4,23 +4,13 @@ import AffCTA from '../components/AffCTA.astro';
 import Src from '../components/Src.astro';
 import Aff from '../components/Aff.astro';
 import { S } from '../data/sources.js';
-const title = "Earth Class Mail Pricing 2026: LegalZoom Virtual Mail Plans";
-const description = "Earth Class Mail pricing in 2026 is LegalZoom Virtual Mail: $39 to $299 a month, $3 per extra item. No price increase found on Dec 11, 2026.";
-const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-11"};
+const title = "LegalZoom Virtual Mail (Earth Class Mail) Pricing 2026: Did Prices Go Up?";
+const description = "LegalZoom Virtual Mail, formerly Earth Class Mail: $39 to $299/mo plus $3 per extra item. We compare Nov and Dec prices, list every forwarding and shredding fee, and compare cheaper alternatives.";
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-19"};
 ---
-<Base title={title} noSuffix description={description} updated="2026-12-11" schema={schema}>
+<Base title={title} noSuffix description={description} updated="2026-12-19" schema={schema}>
   <h1>Earth Class Mail pricing 2026: LegalZoom Virtual Mail plans and fees</h1>
   <div class="answer"><p><strong>Short answer:</strong> LegalZoom Virtual Mail (formerly Earth Class Mail) costs $39 a month for Starter (5 items), $59 for Essentials (25), $119 for Premium (50), $179 for Startup (80) and $299 for Business (150); each item over the limit is $3 <Src href={S.ecm} label="Virtual Mail pricing" />. Higher plans differ in monthly volume, recipients and user seats. We found no price increase: on December 11, 2026 the plan prices and the overage, storage, forwarding, check-deposit and shredding fees below matched what we recorded on November 21. Domestic forwarding is $1.25 per shipment plus postage and $1 per item in the box, and shredding is listed as free <Src href={S.ecm} />.</p></div>
-  <AffCTA ids={["travelingmailbox","usglobalmail","virtualpostmail"]}>Looking at alternatives? Compare plans from:</AffCTA>
-  <p class="lede">If you look up Earth Class Mail's prices today, you end up on LegalZoom. The plans start at $39 a month, but only 5 pieces of mail a month are included at that price, and every extra piece costs $3. Here is the full fee schedule as LegalZoom published it on November 21, 2026.</p>
-
-  <h2>What changed: the brand and the web address</h2>
-  <ul>
-    <li><strong>The pricing page moved.</strong> earthclassmail.com/pricing now redirects to virtualmail.com (LegalZoom Virtual Mail). Current plan prices are on the Virtual Mail pricing page <Src href={S.ecm} label="Virtual Mail pricing" />. LegalZoom still has a Virtual Mail overview page <Src href={S.lzVm} label="LegalZoom" />.</li>
-    <li><strong>It's the same company.</strong> LegalZoom's page says, "Earth Class Mail is now part of LegalZoom" <Src href={S.lzVm} />. Help articles and the cancellation policy are still on help.earthclassmail.com <Src href={S.ecmCancel} label="ECM help" />.</li>
-    <li><strong>The prices haven't changed since our November 19 check.</strong> The plan prices and per-item fees on November 21 matched our <a href="/virtual-mailbox-pricing-comparison/">November 19 comparison table</a> ($39 / $59 / $119 MailBox plans) <Src href={S.lzVm} />.</li>
-    <li><strong>The address network:</strong> "53 real street addresses across 44 states," and you can't pick up mail in person. "Our service is entirely virtual" <Src href={S.lzVm} />.</li>
-  </ul>
 
   <h2>Business plans</h2>
   <div class="tablewrap"><table>
@@ -34,6 +24,27 @@ const schema = {"@context":"https://schema.org","@type":"Article","headline":tit
     </tbody>
   </table></div>
   <p class="meta">All from LegalZoom's business Virtual Mail page <Src href={S.lzVm} />. Every plan says "auto-renews." Junk mail doesn't count toward the item limit, and scanning is free for documents of 20 pages or less <Src href={S.lzVm} />. We didn't see an annual-billing price on the page.</p>
+
+  <div class="note">
+    <p><strong>Cheaper alternatives</strong> with a published entry price:</p>
+    <ul>
+      <li><Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" />: Basic $15/mo, 40 envelopes and 35 page scans <Src href={S.tmb} /></li>
+      <li><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" />: Occasional $25/mo, or $21/mo billed annually <Src href={S.usgm} /></li>
+      <li><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" />: Business $65/mo billed monthly, or $45/mo billed annually, checked December 19, 2026 <Src href={S.vpmPricing} /></li>
+    </ul>
+    <p class="meta">We may earn a commission if you sign up through these links. <a href="/affiliate-disclosure/">Affiliate disclosure</a>.</p>
+  </div>
+
+  <AffCTA ids={["travelingmailbox","usglobalmail","virtualpostmail"]}>Looking at alternatives? Compare plans from:</AffCTA>
+  <p class="lede">If you look up Earth Class Mail's prices today, you end up on LegalZoom. The plans start at $39 a month, but only 5 pieces of mail a month are included at that price, and every extra piece costs $3. Here is the full fee schedule as LegalZoom published it on November 21, 2026.</p>
+
+  <h2>What changed: the brand and the web address</h2>
+  <ul>
+    <li><strong>The pricing page moved.</strong> earthclassmail.com/pricing now redirects to virtualmail.com (LegalZoom Virtual Mail). Current plan prices are on the Virtual Mail pricing page <Src href={S.ecm} label="Virtual Mail pricing" />. LegalZoom still has a Virtual Mail overview page <Src href={S.lzVm} label="LegalZoom" />.</li>
+    <li><strong>It's the same company.</strong> LegalZoom's page says, "Earth Class Mail is now part of LegalZoom" <Src href={S.lzVm} />. Help articles and the cancellation policy are still on help.earthclassmail.com <Src href={S.ecmCancel} label="ECM help" />.</li>
+    <li><strong>The prices haven't changed since our November 19 check.</strong> The plan prices and per-item fees on November 21 matched our <a href="/virtual-mailbox-pricing-comparison/">November 19 comparison table</a> ($39 / $59 / $119 MailBox plans) <Src href={S.lzVm} />.</li>
+    <li><strong>The address network:</strong> "53 real street addresses across 44 states," and you can't pick up mail in person. "Our service is entirely virtual" <Src href={S.lzVm} />.</li>
+  </ul>
 
   <h2>Personal plans</h2>
   <p>LegalZoom sells the same service to individuals under different names. The plans line up with the first three business tiers:</p>

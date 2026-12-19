@@ -40,6 +40,15 @@ const schema = [
   <div class="answer"><p><strong>Short answer:</strong> Anytime Mailbox listed {s.count} locations in {s.name} on {CHECKED_TEXT}, in {s.cities.length} {s.cities.length === 1 ? 'city' : 'cities'}. The cheapest started at {money(s.min)} a month ({cheapestNames}); half started at or below {money(s.median)}, and the most expensive at {money(s.max)}.<Src href={s.source} /></p></div>
   <AffCTA ids={['travelingmailbox', 'usglobalmail', 'virtualpostmail']}>Want a flat plan price instead of picking a location? See plans from:</AffCTA>
 
+  {s.slug === 'florida' && (
+    <>
+      <h2>Another option in Florida</h2>
+      <p><Aff id="wiltonplaza" href="https://wiltonplaza.com/business-address/?utm_source=mailboxatlas&utm_medium=partner" text="Wilton Plaza" /> offers a Florida business address at 1881 NE 26th Street, Suite 212, Wilton Manors, FL 33305, in the Fort Lauderdale area, listed at $39 a month. The plan includes a mailbox number, and the address is meant for a Florida LLC's principal address on Sunbiz, IRS EIN records and a business bank account. Enter the code <strong>REFER50</strong> at checkout for $50 off your first payment.</p>
+      <p class="meta">The Wilton Plaza link is an affiliate link. See our <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
+      {VPM.florida && <p><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> has a business address in {VPM.florida}, Florida, and includes a free registered agent in California, Delaware, Florida, Nevada and Texas on Business plans from $65 a month, or $45 a month billed annually.<Src href={S.vpmPricing} /> See <a href="/virtual-post-mail-pricing/">Virtual Post Mail pricing</a>.</p>}
+    </>
+  )}
+
   <p class="lede">Anytime Mailbox is a network of independent mail centers, and each one sets its own price, so the same service costs very different amounts a few miles apart. Below is every {s.name} address it listed, with the “starting from” price on its location card.</p>
 
   <div class="tablewrap"><table>
@@ -90,10 +99,10 @@ const schema = [
   ))}
   <p class="meta">Source: Anytime Mailbox, Virtual Mailbox in {s.name}, every location card, checked {CHECKED_TEXT}.<Src href={s.source} /> Prices and locations change; confirm on the location page before you sign up.</p>
 
-  {VPM[s.slug] && (
+  {VPM[s.slug] && s.slug !== 'florida' && (
     <>
       <h2>Another option in {s.name}</h2>
-      <p><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> has a business address in {VPM[s.slug]}, {s.name}, and includes a free registered agent in California, Delaware, Florida, Nevada and Texas on plans from $20 a month.<Src href={S.vpmPricing} /> See <a href="/virtual-post-mail-pricing/">Virtual Post Mail pricing</a>.</p>
+      <p><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> has a business address in {VPM[s.slug]}, {s.name}, and includes a free registered agent in California, Delaware, Florida, Nevada and Texas on Business plans from $65 a month, or $45 a month billed annually.<Src href={S.vpmPricing} /> See <a href="/virtual-post-mail-pricing/">Virtual Post Mail pricing</a>.</p>
     </>
   )}
 
@@ -101,14 +110,6 @@ const schema = [
     <>
       <h2>Need a business address with a phone line in Hawaii?</h2>
       <p>The mail centers above are mailbox services. If you also want a business phone number and someone to answer it, <Aff id="opus" href="https://www.opusvirtualoffices.com/" text="Opus Virtual Offices" /> lists three Hawaii virtual office locations: Honolulu (4819 Kilauea Avenue), Kailua (74 Kihapai Street) and Kailua Kona (75-5915 Walua Road).<Src href={S.opusHawaii} /> Opus charges the same price in every state: $59 a month for a business address, or $99 a month for its all-inclusive plan with live call answering, a phone and fax number, and mail receipt.<Src href={S.opusBizAddr} /><Src href={S.opusServices} label="2" /> You still file USPS Form 1583 with two IDs and a notary, and Opus says online notarization works.<Src href={S.opusBizAddr} /> Compare it with a plain mailbox on <a href="/virtual-office-vs-virtual-mailbox/">virtual office vs virtual mailbox</a> and <a href="/opus-virtual-offices-vs-davinci/">Opus vs Davinci</a>.</p>
-    </>
-  )}
-
-  {s.slug === 'florida' && (
-    <>
-      <h2>A Florida business address in Wilton Manors</h2>
-      <p><Aff id="wiltonplaza" href="https://wiltonplaza.com/business-address/?utm_source=mailboxatlas&utm_medium=partner" text="Wilton Plaza" /> offers a Florida business address at 1881 NE 26th Street, Suite 212, Wilton Manors, FL 33305, in the Fort Lauderdale area, listed at $39 a month. The plan includes a mailbox number, and the address is meant for a Florida LLC's principal address on Sunbiz, IRS EIN records and a business bank account. Enter the code <strong>REFER50</strong> at checkout for $50 off your first payment.</p>
-      <p class="meta">The Wilton Plaza link is an affiliate link. See our <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
     </>
   )}
 

@@ -4,15 +4,15 @@ import AffCTA from '../components/AffCTA.astro';
 import Src from '../components/Src.astro';
 import Aff from '../components/Aff.astro';
 import { S } from '../data/sources.js';
-const title = "Virtual Mailbox Plans & Pricing 2026: 9 Services Compared";
+const title = "Virtual Mailbox Pricing 2026: 9 Plans Compared, Real Monthly Cost";
 const description = "Virtual mailbox plans and pricing in 2026 for nine services: monthly price, scan, overage and forwarding fees, and whether Form 1583 needs a notary.";
-const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-09"};
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-19"};
 ---
-<Base title={title} noSuffix description={description} schema={schema}>
+<Base title={title} noSuffix description={description} updated="2026-12-19" schema={schema}>
   <h1>Virtual mailbox plans and pricing, compared (2026)</h1>
   <div class="answer"><p><strong>Short answer:</strong> Entry plans start at $5.99 (Anytime Mailbox, the lowest location we found; varies by location), $7.98 (PhysicalAddress.com, in Boise), $9.99 (iPostal1), $10 (PostScan Mail) and $15 (Traveling Mailbox). Scans and forwarding decide the real bill: at 30 letters with 10 opened and scanned, PhysicalAddress.com Plan 30 stays at $7.98 and Traveling Mailbox Basic stays at $15, while PostScan Mail Starter comes to $30 or more. <Src href={S.atm} /><Src href={S.atmFl} label="Florida" /><Src href={S.paPricing} /><Src href={S.ip} /><Src href={S.psm} /><Src href={S.tmb} /></p></div>
   <AffCTA ids={["travelingmailbox","usglobalmail","virtualpostmail"]}>Ready to pick? Start with plans from:</AffCTA>
-  <p class="lede">The sticker price is the smallest part of the bill. What decides the real cost is how many pieces of mail are included, what each scan past that costs, and what forwarding costs. Here are the published numbers for nine services, copied from each provider's own page on November 19, 2026. US Global Mail's entry plan was rechecked on November 24, 2026, and PhysicalAddress.com was added from its own pages on November 25, 2026.</p>
+  <p class="lede">The sticker price is the smallest part of the bill. What decides the real cost is how many pieces of mail are included, what each scan past that costs, and what forwarding costs. Here are the published numbers, copied from each provider's own page on November 19, 2026. US Global Mail's entry plan was rechecked on November 24, 2026, PhysicalAddress.com was added from its own pages on November 25, 2026, and Virtual Post Mail was rechecked on December 19, 2026.</p>
 
   <div class="note"><strong>How to read this:</strong> "from" prices vary by location for iPostal1, Anytime Mailbox and PostScan Mail, because independent mail centers set them. PhysicalAddress.com runs its own locations, and its starting price still varies by city. The table shows the lowest price each provider advertises. Annual billing is cheaper at several providers, and both prices are shown where the page lists both.</div>
 
@@ -70,6 +70,12 @@ const schema = {"@context":"https://schema.org","@type":"Article","headline":tit
         <td>$2 per mail on Occasional; included on Scale, subject to fair use <Src href={S.usgm} /></td>
         <td>—</td>
         <td>"No need to find a notary separately" <Src href={S.usgm1583} /></td></tr>
+      <tr><td><strong>Virtual Post Mail</strong></td>
+        <td>Business $65/mo billed monthly or $45/mo billed annually; Premium $150/mo or $120/mo annually; Enterprise from $800/mo <Src href={S.vpmPricing} /></td>
+        <td>Business: unlimited envelope scans, 50 content scans a month (600 a year on annual billing), 5 recipients <Src href={S.vpmPricing} /></td>
+        <td>$3 per extra content scan (first 30 pages), then $0.25 per page <Src href={S.vpmPricing} /></td>
+        <td>Varies with destination, weight and size <Src href={S.vpmPricing} /></td>
+        <td>Notarized Form 1583 and two IDs <Src href={S.vpmPricing} /></td></tr>
       <tr><td><strong>Opus Virtual Offices</strong></td>
         <td>All-inclusive virtual office $99/mo (address, live call answering, phone/fax, mail receipt) <Src href={S.opus} /></td>
         <td>—</td>
@@ -78,7 +84,7 @@ const schema = {"@context":"https://schema.org","@type":"Article","headline":tit
         <td>—</td></tr>
     </tbody>
   </table></div>
-  <p class="meta">Virtual Post Mail also publishes plans on its pricing page. We weren't able to load those prices, so it isn't in the table yet.</p>
+  <p class="meta">Virtual Post Mail prices were checked on its pricing page on December 19, 2026 <Src href={S.vpmPricing} />. See <a href="/virtual-post-mail-pricing/">Virtual Post Mail pricing</a>.</p>
 
   <h2>What does a virtual mailbox really cost per month?</h2>
   <p>Say you get 30 letters a month and want 10 of them opened and scanned (about 3 pages each), with nothing forwarded.</p>

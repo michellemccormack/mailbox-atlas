@@ -4,14 +4,38 @@ import AffCTA from '../components/AffCTA.astro';
 import Src from '../components/Src.astro';
 import Aff from '../components/Aff.astro';
 import { S } from '../data/sources.js';
-const title = "Anytime Mailbox Bargain & Unlisted Deals 2026: What's Real";
-const description = "Anytime Mailbox bargain and unlisted deal claims, checked Dec 11, 2026: none found. Real prices run $5.99 to $99.99 a month by location. How to pay less.";
-const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-09"};
+const title = "Anytime Mailbox Deals 2026: Lowest Price $5.99/mo, 25 Spots Under $8";
+const description = "Hunting an Anytime Mailbox bargain or unlisted deal? The real savings: 25 locations start under $8/mo (lowest $5.99), yearly billing saves $10-$26, and some plans show 1 Month Free. Checked Dec 2026.";
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-19"};
 ---
-<Base title={title} noSuffix description={description} updated="2026-12-09" schema={schema}>
+<Base title={title} noSuffix description={description} updated="2026-12-19" schema={schema}>
   <h1>Anytime Mailbox bargain and unlisted deals (2026): real prices by location</h1>
   <div class="answer"><p><strong>Short answer:</strong> Anytime Mailbox has no one price, because each location's operator sets its own plans. The lowest starting price we found is <strong>$5.99 a month</strong> (Fort Walton Beach, FL, checked December 11, 2026), the median across the 2,089 monthly-priced U.S. locations is <strong>$10.99</strong>, and about half start under $10. On December 11, 2026 we found no "bargain," "unlisted deal" or price-drop program on Anytime Mailbox's homepage <Src href={S.atm} />. The savings it does publish (a referral, yearly billing and a 30-day refund window) are on our <a href="/anytime-mailbox-coupons-and-discounts/">coupons and discounts page</a>, and the cheapest locations are listed there too <Src href={S.atmFl} label="Florida" />.</p></div>
-  <AffCTA ids={["travelingmailbox","usglobalmail","virtualpostmail"]}>Want one published price instead of operator-set plans? These providers list their plans on their own sites:</AffCTA>
+
+  <h2>Where the savings actually are</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Saving</th><th>What we found</th></tr></thead>
+    <tbody>
+      <tr><td>Low-priced locations</td><td>25 of the 2,089 monthly-priced U.S. locations start under $8 a month. The lowest is $5.99 <Src href={S.atmLocations} label="locations" /> <Src href={S.atmFl} label="Florida" />.</td></tr>
+      <tr><td>Yearly billing</td><td>At the five plans we checked, paying yearly saved $9.89 to $25.89 against 12 monthly payments. See <a href="/anytime-mailbox-coupons-and-discounts/">coupons and discounts</a>.</td></tr>
+      <tr><td>"1 Month Free" tags</td><td>Some plan cards show this tag. On December 9, 2026 the Austin 9th Street page showed it on each of its three plans; the card does not list the conditions <Src href={S.atmAustin} />.</td></tr>
+    </tbody>
+  </table></div>
+  <p>We found no published bargain or unlisted-deal program. On December 11, 2026, Anytime Mailbox's homepage showed no "bargain," "unlisted deal" or price-drop offer <Src href={S.atm} />.</p>
+
+  <div class="note">
+    <p><strong>Flat-price alternatives</strong> if you want one published entry price instead of operator-set plans. Prices below are the site's verified entry prices; Virtual Post Mail was rechecked December 19, 2026.</p>
+    <div class="tablewrap"><table>
+      <thead><tr><th>Provider</th><th>Entry price</th></tr></thead>
+      <tbody>
+        <tr><td><Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /></td><td>Basic $15/mo <Src href={S.tmb} /></td></tr>
+        <tr><td><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /></td><td>Occasional $25/mo, or $21/mo billed annually; "*varies by address" <Src href={S.usgm} /></td></tr>
+        <tr><td><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></td><td>Business $65/mo billed monthly, or $45/mo billed annually <Src href={S.vpmPricing} /></td></tr>
+      </tbody>
+    </table></div>
+    <p class="meta">We may earn a commission if you sign up through these links. <a href="/affiliate-disclosure/">Affiliate disclosure</a>.</p>
+  </div>
+
   <h2>Is there an Anytime Mailbox bargain or unlisted deal?</h2>
   <ul>
     <li><strong>We found no published bargain or unlisted-deal program.</strong> On December 11, 2026, Anytime Mailbox's homepage showed no "bargain," "unlisted deal" or price-drop offer <Src href={S.atm} />.</li>

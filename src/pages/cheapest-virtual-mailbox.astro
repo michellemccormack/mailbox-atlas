@@ -4,29 +4,33 @@ import AffCTA from '../components/AffCTA.astro';
 import Src from '../components/Src.astro';
 import Aff from '../components/Aff.astro';
 import { S } from '../data/sources.js';
-const title = "Cheapest Virtual Mailbox 2026: Plans From $5.99 a Month";
-const description = "Cheapest virtual mailbox in 2026: Anytime Mailbox from $5.99 a month, PhysicalAddress.com $7.98, PostScan Mail $8.33, iPostal1 $9.99. Checked Dec 11, 2026.";
-const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-09"};
+const title = "Cheapest Virtual Mailbox 2026: Anytime Mailbox From $5.99/mo Compared";
+const description = "Cheapest virtual mailbox plans in 2026, with what the cheapest tier really includes: Anytime Mailbox from $5.99, PhysicalAddress.com $7.98, PostScan Mail $8.33, iPostal1 $9.99.";
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-19"};
 ---
-<Base title={title} noSuffix description={description} schema={schema}>
+<Base title={title} noSuffix description={description} updated="2026-12-19" schema={schema}>
   <h1>The cheapest virtual mailbox in 2026</h1>
   <div class="answer"><p><strong>Short answer:</strong> Anytime Mailbox has the lowest prices, from $5.99 a month at the cheapest location we found (its FAQ says $4.99), but each location sets its own plans. PhysicalAddress.com Plan 30 starts at $7.98, PostScan Mail at $8.33 a month billed yearly, and iPostal1 at $9.99. If you open several letters a month, PhysicalAddress.com Plan 30 includes 10 content scans, and Traveling Mailbox Basic ($15 with 35 page scans and no notary) can still cost less overall once you outgrow those allowances. <Src href={S.atm} /><Src href={S.atmFl} label="Florida" /><Src href={S.paPricing} /><Src href={S.psm} /><Src href={S.ip} /><Src href={S.tmb} /></p></div>
-  <AffCTA ids={["travelingmailbox","usglobalmail","virtualpostmail"]}>Prefer a published plan price? See:</AffCTA>
-  <p class="lede">The lowest price is at Anytime Mailbox: its FAQ says "Our cheapest virtual mailbox plans are $4.99" <Src href={S.atm} />, but the cheapest location we found on December 9, 2026 starts at $5.99 <Src href={S.atmFl} label="Florida" />. But the cheapest plan only stays cheapest if you rarely open mail. Prices below were checked on November 19, 2026 (Anytime Mailbox rechecked December 9), with PhysicalAddress.com added from its own pages on November 25, 2026. We found no "unlisted deal" or sale page on Anytime Mailbox's homepage on December 11, 2026 <Src href={S.atm} />; the savings it does publish are in <a href="/anytime-mailbox-coupons-and-discounts/">Anytime Mailbox coupons and discounts</a>.</p>
-
-  <p>Want your own number? The <a href="/virtual-mailbox-chooser/">virtual mailbox chooser</a> works out a monthly cost for your mail volume, scans and checks.</p>
 
   <h2>Lowest advertised prices</h2>
   <div class="tablewrap"><table>
-    <thead><tr><th>Rank</th><th>Provider</th><th>Lowest advertised price</th><th>The catch</th></tr></thead>
+    <thead><tr><th>Rank</th><th>Provider</th><th>Lowest advertised price</th><th>Catch</th></tr></thead>
     <tbody>
-      <tr><td>1</td><td>Anytime Mailbox</td><td>$5.99 at the cheapest location we found, <Src href={S.atmFl} label="Florida" /> (the FAQ says $4.99); "on average, our plans cost $9.99 per month" <Src href={S.atm} /></td><td>Each location sets its own plans and fees, so the $5.99 address may not be in your city <Src href={S.atm} /></td></tr>
-      <tr><td>2</td><td>PhysicalAddress.com</td><td>Plan 30 $7.98/mo <Src href={S.paPricing} /></td><td>The $7.98 price matches its Boise location. Other cities start higher (Las Vegas $8.98, several $9.98, Laguna Beach $10.98, Wall Street $19.98). Plan 30 includes 10 content scans; additional scans are $0.20. Form 1583 needs a notary or an in-person signing; the online notary fee is not published <Src href={S.paLocations} label="locations" /> <Src href={S.paSignup} label="1583" /></td></tr>
-      <tr><td>3</td><td>PostScan Mail</td><td>$8.33/mo Starter, billed annually; "as low as $10/mo" monthly <Src href={S.psm} /></td><td>No free open-and-scans on Starter. Each one is $2.00 for up to 10 pages, and junk mail counts toward your 30-item limit <Src href={S.psm} /> <Src href={S.psmFaq} label="FAQ" /></td></tr>
-      <tr><td>4</td><td>iPostal1</td><td>From $9.99/mo (Virtual Mailing Address) <Src href={S.ip} /></td><td>Plan allowances vary by location. The online notary for Form 1583 is $25 unless your mail center lets you sign in person <Src href={S.ipFaq} /></td></tr>
-      <tr><td>5</td><td>Traveling Mailbox</td><td>$15/mo Basic <Src href={S.tmb} /></td><td>Highest sticker price of these five, but 35 page scans a month are included, and Form 1583 needs no notary <Src href={S.tmb} /> <Src href={S.tmbKb} label="1583" /></td></tr>
+      <tr><td>1</td><td>Anytime Mailbox</td><td>$5.99 at the cheapest location we found, <Src href={S.atmFl} label="Florida" /> (the FAQ says $4.99); "on average, our plans cost $9.99 per month" <Src href={S.atm} /></td><td>Items included and scan fees are set per location. At Austin 9th St, the $7.99 "Just an Address" plan includes no mail items. The $5.99 address may not be in your city <Src href={S.atm} /> <Src href={S.atmAustin} /></td></tr>
+      <tr><td>2</td><td>PhysicalAddress.com</td><td>Plan 30 $7.98/mo <Src href={S.paPricing} /></td><td>Plan 30 includes 30 envelope scans and 10 content scans; extra scans are $0.20. The $7.98 price matches its Boise location; other cities start higher. Form 1583 needs a notary or an in-person signing <Src href={S.paLocations} label="locations" /> <Src href={S.paSignup} label="1583" /></td></tr>
+      <tr><td>3</td><td>PostScan Mail</td><td>$8.33/mo Starter, billed annually; "as low as $10/mo" monthly <Src href={S.psm} /></td><td>Starter includes 30 items. No free open-and-scans: each one is $2.00 for up to 10 pages, and junk mail counts toward the limit <Src href={S.psm} /> <Src href={S.psmFaq} label="FAQ" /></td></tr>
+      <tr><td>4</td><td>iPostal1</td><td>From $9.99/mo (Virtual Mailing Address) <Src href={S.ip} /></td><td>The $9.99 plan includes 30 items; open and scan is $2.25 per envelope up to 10 pages. Allowances vary by location. Online notary for Form 1583 is $25 unless you sign in person <Src href={S.ipVma} /> <Src href={S.ipFaq} /></td></tr>
+      <tr><td>5</td><td><Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /></td><td>$15/mo Basic <Src href={S.tmb} /></td><td>Basic includes 40 envelopes and 35 page scans. Extra envelopes are $0.25 and extra page scans $0.50. Form 1583 needs no notary <Src href={S.tmb} /> <Src href={S.tmbKb} label="1583" /></td></tr>
+      <tr><td>6</td><td><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /></td><td>$25/mo Occasional, or $21/mo billed annually; "*varies by address" <Src href={S.usgm} /></td><td>Occasional includes exterior envelope scans; each interior scan is $2. Incoming mail is unlimited. Form 1583 needs no separate notary <Src href={S.usgm} /> <Src href={S.usgm1583} /></td></tr>
+      <tr><td>7</td><td><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></td><td>Business $65/mo billed monthly, or $45/mo billed annually <Src href={S.vpmPricing} /></td><td>Business includes unlimited envelope scans and 50 content scans a month (600 a year on annual billing). Extra content scans are $3. Checked December 19, 2026 <Src href={S.vpmPricing} /></td></tr>
     </tbody>
   </table></div>
+  <p class="meta">We may earn a commission if you sign up through the Traveling Mailbox, US Global Mail or Virtual Post Mail links. <a href="/affiliate-disclosure/">Affiliate disclosure</a>.</p>
+
+  <AffCTA ids={["travelingmailbox","usglobalmail","virtualpostmail"]}>Prefer a published plan price? See:</AffCTA>
+  <p class="lede">The lowest price is at Anytime Mailbox: its FAQ says "Our cheapest virtual mailbox plans are $4.99" <Src href={S.atm} />, but the cheapest location we found on December 9, 2026 starts at $5.99 <Src href={S.atmFl} label="Florida" />. But the cheapest plan only stays cheapest if you rarely open mail. Prices below were checked on November 19, 2026 (Anytime Mailbox rechecked December 9), with PhysicalAddress.com added from its own pages on November 25, 2026. Virtual Post Mail was rechecked December 19, 2026. We found no "unlisted deal" or sale page on Anytime Mailbox's homepage on December 11, 2026 <Src href={S.atm} />; the savings it does publish are in <a href="/anytime-mailbox-coupons-and-discounts/">Anytime Mailbox coupons and discounts</a>.</p>
+
+  <p>Want your own number? The <a href="/virtual-mailbox-chooser/">virtual mailbox chooser</a> works out a monthly cost for your mail volume, scans and checks.</p>
 
   <h2>Cheapest for your situation</h2>
   <div class="cards">
@@ -45,6 +49,8 @@ const schema = {"@context":"https://schema.org","@type":"Article","headline":tit
     <li><Aff id="postscanmail" href="https://www.postscanmail.com/" text="PostScan Mail" /></li>
     <li><Aff id="ipostal1" href="https://ipostal1.com/" text="iPostal1" /></li>
     <li><Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /></li>
+    <li><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /></li>
+    <li><Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /></li>
   </ul>
   <p>Full table: <a href="/virtual-mailbox-pricing-comparison/">virtual mailbox pricing compared</a>. Why Anytime Mailbox locations range from $5.99 to $99.99: <a href="/anytime-mailbox-pricing/">Anytime Mailbox bargain, unlisted deals and pricing</a> and <a href="/anytime-mailbox-coupons-and-discounts/">Anytime Mailbox coupons and discounts</a>. iPostal1's full fee list: <a href="/ipostal1-pricing/">iPostal1 pricing explained</a>. PhysicalAddress.com plans and city prices: <a href="/physicaladdress-pricing/">PhysicalAddress.com pricing</a>. Cheapest address in Texas, Florida, Delaware, Wyoming, California or New York: <a href="/cheapest-virtual-mailbox-by-state/">cheapest virtual mailbox by state</a>.</p>
   <p>More: <a href="/anytime-mailbox-vs-us-global-mail/">Anytime Mailbox vs US Global Mail</a> · <a href="/anytime-mailbox-vs-traveling-mailbox/">Anytime Mailbox vs Traveling Mailbox</a> · <a href="/virtual-mailbox-mail-shredding/">Mail shredding at virtual mailboxes: fees and policies</a></p>
