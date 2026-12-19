@@ -1,0 +1,42 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'FDA Food Facility and Cosmetics Registration: Facility Address vs. Mailing Address';
+const description = 'Whether a virtual mailbox or P.O. box can be used on FDA food facility registration (21 CFR 1.232) or MoCRA cosmetics facility registration, and why a U.S. agent cannot be a mailbox. Checked Dec 18, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-18"};
+---
+<Base title={title} description={description} updated="2026-12-18" schema={schema}>
+  <h1>FDA food facility and cosmetics registration: facility address vs. mailing address</h1>
+  <div class="answer"><p><strong>Short answer:</strong> The facility address on an FDA food facility registration is "The physical location of the facility being registered" <Src href={S.fdaFfrFields} label="FDA user guide" />, and a cosmetics facility registration asks for the facility's "physical address" <Src href={S.fdaCosmeticsGuidance} label="FDA MoCRA guidance" />. Food registration separately asks for "The preferred mailing address, if different from that of the facility" <Src href={S.ecfr1232} label="21 CFR 1.232(a)(3)" />, and FDA says a street address there "can be a physical/geographical location or other mailing address" <Src href={S.fdaFfrFields} label="FDA user guide" />. A foreign facility's U.S. agent, though, "may not be in the form of a mailbox" <Src href={S.ecfr1227} label="21 CFR 1.227" />.</p></div>
+  <p class="lede">Small food businesses, home-based producers that hold or pack food, and cosmetics makers registering under MoCRA often want FDA correspondence sent somewhere other than the production site. We read 21 CFR 1.227, 1.230, 1.231 and 1.232, FDA's Food Facility Registration User Guide summary of fields, Form FDA 5066 and FDA's December 2024 MoCRA registration and listing guidance on December 18, 2026. This isn't legal or regulatory advice.</p>
+
+  <h2>Food facility registration: which address is which</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Registration field</th><th>What FDA asks for</th><th>Mailbox or mailing address?</th></tr></thead>
+    <tbody>
+      <tr><td>Section 2: Facility Street Address</td><td>"The physical location of the facility being registered. Normally, this is the street address of the facility, but may be some other geographical or physical location information such as used in some rural areas." <Src href={S.fdaFfrFields} label="FDA user guide" /></td><td>Physical location, not a mailing address</td></tr>
+      <tr><td>Section 3: Preferred mailing address</td><td>"The name of the person or company where you wish to receive mail from FDA regarding this registration." <Src href={S.fdaFfrFields} label="FDA user guide" /> Required "if different from that of the facility" <Src href={S.ecfr1232} label="21 CFR 1.232" /></td><td>Yes: "This can be a physical/geographical location or other mailing address." <Src href={S.fdaFfrFields} label="FDA user guide" /></td></tr>
+      <tr><td>Section 7: U.S. agent (foreign facilities)</td><td>A person residing or maintaining a place of business in the U.S. <Src href={S.ecfr1227} label="21 CFR 1.227" /></td><td>No: "A U.S. agent cannot be in the form of a mailbox, answering machine, or service, or other place where an individual acting as the foreign facility's agent is not physically present." <Src href={S.fdaFfrFields} label="FDA user guide" /></td></tr>
+      <tr><td>Section 13: Authorizing individual</td><td>The address of the person who authorized the submission, if applicable <Src href={S.fdaFfrFields} label="FDA user guide" /></td><td>"This can be a physical/geographical location or other mailing address." <Src href={S.fdaFfrFields} label="FDA user guide" /></td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li><strong>Address must match the UFI:</strong> FDA verifies that "the facility-specific address associated with the UFI is the same address associated with your registration" and won't confirm the registration or give a registration number until it does <Src href={S.ecfr1231} label="21 CFR 1.231(a)(3)" />. Keep the facility address as the real physical site, and use the preferred mailing address for where FDA mail should go.</li>
+    <li><strong>Renewal window:</strong> Registrations must be renewed every other year, from October 1 to December 31 of each even-numbered year <Src href={S.ecfr1230} label="21 CFR 1.230(b)" />, so 2026 is a renewal year. If nothing changed, an abbreviated renewal is available <Src href={S.ecfr1230} label="21 CFR 1.230(c)" />.</li>
+  </ul>
+
+  <h2>Cosmetics facility registration under MoCRA</h2>
+  <ul>
+    <li>FDA's guidance lists the required registration information as including "the facility's name, physical address, email address, and telephone number" <Src href={S.fdaCosmeticsGuidance} label="FDA MoCRA guidance" />. Form FDA 5066 asks for the facility's "STREET ADDRESS" <Src href={S.fdaForm5066} label="Form FDA 5066" />.</li>
+    <li>The physical address on the registration "needs to match the 'Physical Address' that is listed in the FEI Search Portal" <Src href={S.fdaCosmeticsGuidance} label="FDA MoCRA guidance" />. When requesting an FEI, FDA asks for both a "Physical address" and a "Designated mailing address" <Src href={S.fdaCosmeticsGuidance} label="FDA MoCRA guidance" />.</li>
+    <li>For foreign cosmetics facilities, "A U.S. agent should not be a mailbox, answering machine or service, or other place where an individual acting as the foreign facility's agent is not physically present." <Src href={S.fdaCosmeticsGuidance} label="FDA MoCRA guidance" /></li>
+    <li>Facilities must renew biennially, and an amendment is used for changes to a registration <Src href={S.fdaForm5066Page} label="FDA Form 5066 page" />.</li>
+  </ul>
+
+  <h2>Mailbox options</h2>
+  <p>For a preferred mailing address where FDA notices and registration correspondence are scanned on arrival: <Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /> (from $15 a month <Src href={S.tmbPricing} />), <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> (Business plan $45 a month billed annually or $65 month to month <Src href={S.vpmPricing} />) and <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /> ($21 a month billed annually or $25 month to month <Src href={S.usgm} />). Prices checked December 18, 2026. A mailbox cannot serve as a foreign facility's U.S. agent <Src href={S.ecfr1227} label="21 CFR 1.227" />. Add your business name to your USPS Form 1583 before using the address <Src href={S.dmm508} label="DMM 508" />.</p>
+
+  <p>More: <a href="/cbp-form-5106-importer-mailbox-address/">CBP Form 5106 importer address</a> · <a href="/ttb-permit-premises-address-vs-mailing-address/">TTB alcohol permits</a> · <a href="/international-package-customs-virtual-mailbox/">international packages and customs</a> · <a href="/virtual-mailbox-for-llc/">virtual mailbox for an LLC</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

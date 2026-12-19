@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'SBA Loan and HUBZone or 8(a) Certification Address: P.O. Box and Virtual Mailbox Rules';
+const description = 'Why SBA Form 1919 says no P.O. box for the business address, how HUBZone defines principal office, and how 8(a) defines principal place of business, compared with mailing addresses. Checked Dec 18, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-18"};
+---
+<Base title={title} description={description} updated="2026-12-18" schema={schema}>
+  <h1>SBA loan and HUBZone or 8(a) certification address: P.O. box and virtual mailbox rules</h1>
+  <div class="answer"><p><strong>Short answer:</strong> SBA's 7(a) Borrower Information Form (Form 1919) asks for a "Business Address (Street, City, State, Zip Code)" and says "Do not use P.O. Box address" <Src href={S.sbaForm1919} label="SBA Form 1919" />. For HUBZone certification, the principal office is "the location where the greatest number of the concern's employees at any one location perform their work", and the concern must show a deed or active lease and that it conducts business there <Src href={S.ecfr126103} label="13 CFR 126.103" />, so a mailbox address alone can't be a principal office.</p></div>
+  <p class="lede">Home-based and remote businesses applying for an SBA loan or a HUBZone or 8(a) certification often ask whether a virtual mailbox can stand in for a business address. We read SBA Form 1919 (OMB expiration 6/30/2027), 13 CFR 120.100, 13 CFR 126.103, 126.200 and 126.306, 13 CFR part 124 definitions, and SBA's certifications page and HUBZone calculator definitions on December 18, 2026. This isn't legal or lending advice.</p>
+
+  <h2>SBA 7(a) loans: Form 1919 addresses</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Form 1919 field</th><th>Instruction on the form</th></tr></thead>
+    <tbody>
+      <tr><td>Business Address</td><td>"Business Address (Street, City, State, Zip Code) ... Do not use P.O. Box address" <Src href={S.sbaForm1919} label="SBA Form 1919" /></td></tr>
+      <tr><td>Project Address, if different</td><td>"(Street, City, State, Zip Code) Do not use P.O. Box address" <Src href={S.sbaForm1919} label="SBA Form 1919" /></td></tr>
+      <tr><td>Owner's Home Address</td><td>"(Street, City, State, Zip Code - No P.O. Box)" <Src href={S.sbaForm1919} label="SBA Form 1919" /></td></tr>
+    </tbody>
+  </table></div>
+  <ul>
+    <li>To be eligible for an SBA business loan, a small business applicant must, among other things, "Be located in the United States" <Src href={S.ecfr120100} label="13 CFR 120.100(c)" />.</li>
+    <li>Form 1919 rules out P.O. boxes for these fields but doesn't mention virtual mailboxes or private mailbox numbers, so ask your lender how it treats a street-style mailbox address before using one.</li>
+  </ul>
+
+  <h2>HUBZone: principal office</h2>
+  <ul>
+    <li>"In order to be eligible for HUBZone certification, a concern's principal office must be located in a HUBZone", with an exception for concerns owned in whole or in part by Indian Tribal Governments <Src href={S.ecfr126200} label="13 CFR 126.200(c)" />. SBA lists the same requirement on its certifications page <Src href={S.sbaCertifications} label="SBA certifications" />.</li>
+    <li>The concern "must provide a deed or an active lease" starting at least 30 calendar days before the review date and ending at least 60 calendar days after it <Src href={S.ecfr126103} label="13 CFR 126.103" />.</li>
+    <li>The concern "must conduct business at this location", and may have to show photos or a walk-through; for shared working spaces, it must show dedicated space with enough work surface, furniture and equipment for the employees claimed there <Src href={S.ecfr126103} label="13 CFR 126.103" />.</li>
+    <li>SBA notices: SBA presumes notice of a certification decision if it sends a communication "to a mailing address, email address, or fax number provided in the concern's profile in the SAM" <Src href={S.ecfr126306} label="13 CFR 126.306(g)" />.</li>
+  </ul>
+
+  <h2>8(a) Business Development: principal place of business</h2>
+  <ul>
+    <li>For 8(a), "Principal place of business means the business location where the individuals who manage the concern's day-to-day operations spend most working hours and where top management's business records are kept." <Src href={S.ecfr124} label="13 CFR 124.3" /></li>
+    <li>The SBA district office serving the area where the participant's principal place of business is located normally services the concern <Src href={S.ecfr124} label="13 CFR 124.401" />.</li>
+    <li>For 8(a) construction procurements, a "bona fide place of business" is a location where a participant regularly maintains an office employing at least one individual who works at least 20 hours per week there, and it excludes construction trailers and temporary sites <Src href={S.ecfr124} label="13 CFR 124.3" />. "Regularly maintains an office means conducting business activities as an on-going business concern from a fixed location on a daily basis", and evidence can include lease agreements, payroll records, bills and correspondence <Src href={S.ecfr124} label="13 CFR 124.3" />.</li>
+  </ul>
+
+  <h2>Mailbox options</h2>
+  <p>A virtual mailbox can't replace the business location on Form 1919's business address or serve as a HUBZone principal office, but it can receive lender and SBA mail at a monitored mailing address: <Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /> (from $15 a month <Src href={S.tmbPricing} />), <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> (Business plan $45 a month billed annually or $65 month to month <Src href={S.vpmPricing} />) and <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /> ($21 a month billed annually or $25 month to month <Src href={S.usgm} />). Prices checked December 18, 2026. Add your business name to your USPS Form 1583 before using the address <Src href={S.dmm508} label="DMM 508" />.</p>
+
+  <p>More: <a href="/sam-gov-registration-virtual-mailbox-address/">SAM.gov registration address</a> · <a href="/best-virtual-mailbox-for-small-business/">best virtual mailbox for a small business</a> · <a href="/virtual-mailbox-for-llc/">virtual mailbox for an LLC</a> · <a href="/usdot-mcs-150-mailbox-address/">USDOT number (MCS-150)</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>

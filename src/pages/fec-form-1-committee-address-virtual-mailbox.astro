@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+const title = 'FEC Form 1 Address: Can a Campaign Committee Use a P.O. Box or Virtual Mailbox?';
+const description = 'How FEC Form 1 labels the committee address, the custodian of records and the treasurer, what 11 CFR 102.2 requires, and the 10-day rule for reporting address changes. Checked Dec 18, 2026.';
+const schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":description,"dateModified":"2026-12-18"};
+---
+<Base title={title} description={description} updated="2026-12-18" schema={schema}>
+  <h1>FEC Form 1 address: can a campaign committee use a P.O. box or virtual mailbox?</h1>
+  <div class="answer"><p><strong>Short answer:</strong> The FEC's Form 1 instructions tell committees to print the "full name and mailing address of the committee" on Line 1 <Src href={S.fecForm1Instr} label="FEC Form 1 instructions" />, and the form labels the custodian of records, treasurer and designated agent fields "Mailing Address" <Src href={S.fecForm1} label="FEC Form 1" />. Neither the instructions nor 11 CFR 102.2 mention P.O. boxes, private mailboxes or virtual mailboxes, so we can't point to an FEC rule that allows or bans them; the committee's address line on the form itself reads "ADDRESS (number and street)" <Src href={S.fecForm1} label="FEC Form 1" />.</p></div>
+  <p class="lede">Candidates and treasurers often run a campaign from home and would rather not publish a home address on a public FEC filing. We read FEC Form 1 (revised 03/2022), its instructions (revised 03/22) and 11 CFR 102.2 on December 18, 2026. This isn't legal advice; state and local candidates should also check their state filing office's rules.</p>
+
+  <h2>The address fields on FEC Form 1</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Form 1 field</th><th>Label on the form</th><th>What the instructions or rule say</th></tr></thead>
+    <tbody>
+      <tr><td>Line 1: committee</td><td>"ADDRESS (number and street)" <Src href={S.fecForm1} label="FEC Form 1" /></td><td>"Print or type full name and mailing address of the committee." <Src href={S.fecForm1Instr} label="Form 1 instructions" /> The regulation requires "The name, address, and type of committee" <Src href={S.ecfr102_2} label="11 CFR 102.2(a)(1)(i)" />.</td></tr>
+      <tr><td>Line 7: custodian of records</td><td>"Mailing Address" <Src href={S.fecForm1} label="FEC Form 1" /></td><td>Name, address and committee position of the custodian of the committee's books and records; if the treasurer is the custodian, "treasurer" is sufficient <Src href={S.fecForm1Instr} label="Form 1 instructions" /> <Src href={S.ecfr102_2} label="11 CFR 102.2(a)(1)(iii)" />.</td></tr>
+      <tr><td>Line 8: treasurer and designated agent</td><td>"Mailing Address" <Src href={S.fecForm1} label="FEC Form 1" /></td><td>Name and address of the treasurer and of any designated agent such as an assistant treasurer <Src href={S.fecForm1Instr} label="Form 1 instructions" /> <Src href={S.ecfr102_2} label="11 CFR 102.2(a)(1)(iv)" />.</td></tr>
+      <tr><td>Line 9: depositories</td><td>"Mailing Address" <Src href={S.fecForm1} label="FEC Form 1" /></td><td>Name and mailing address of any bank, repository or depository where the committee holds funds <Src href={S.fecForm1Instr} label="Form 1 instructions" /></td></tr>
+    </tbody>
+  </table></div>
+
+  <h2>What this means for a mailbox address</h2>
+  <ul>
+    <li><strong>Committee address:</strong> The instructions describe Line 1 as a mailing address, while the form asks for "number and street" <Src href={S.fecForm1Instr} label="Form 1 instructions" /> <Src href={S.fecForm1} label="FEC Form 1" />. A virtual mailbox gives a street-style address with a PMB or suite number, whereas a USPS P.O. box does not have a street number.</li>
+    <li><strong>Treasurer and custodian:</strong> These lines are labeled "Mailing Address" on the form <Src href={S.fecForm1} label="FEC Form 1" />. The FEC sources we read don't say whether the address must be where the person lives or keeps the records.</li>
+    <li><strong>Keep it current:</strong> Any change or correction to the Statement of Organization must be reported no later than 10 days after the change, by an amended Form 1 or, for committees not required to file electronically, a letter <Src href={S.ecfr102_2} label="11 CFR 102.2(a)(2)" /> <Src href={S.fecForm1Instr} label="Form 1 instructions" />. If you switch mailbox providers, file the amendment.</li>
+    <li><strong>Treasurer signs:</strong> The treasurer signs the Statement of Organization and is personally responsible for the accuracy of the information in it <Src href={S.fecForm1Instr} label="Form 1 instructions" />.</li>
+  </ul>
+
+  <h2>Mailbox options</h2>
+  <p>For a committee mailing address that keeps campaign mail, contribution checks and FEC correspondence out of a home mailbox and scans it on arrival: <Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /> (from $15 a month <Src href={S.tmbPricing} />), <Aff id="virtualpostmail" href="https://refer.virtualpostmail.com/l/13ELDJ264/" text="Virtual Post Mail" /> (Business plan $45 a month billed annually or $65 month to month <Src href={S.vpmPricing} />) and <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /> ($21 a month billed annually or $25 month to month <Src href={S.usgm} />). Prices checked December 18, 2026. Add the committee's name as a recipient on your USPS Form 1583 so the mailbox can accept mail addressed to it <Src href={S.dmm508} label="DMM 508" />.</p>
+
+  <p>More: <a href="/virtual-mailbox-check-deposit-fees/">check deposit fees</a> · <a href="/virtual-mailbox-for-bank-account/">virtual mailbox for a bank account</a> · <a href="/form-1583-for-business/">Form 1583 for a business name</a> · <a href="/virtual-mailbox-vs-po-box/">virtual mailbox vs. P.O. box</a> · <a href="/can-spam-postal-address-virtual-mailbox/">CAN-SPAM postal address</a> · <a href="/">Mailbox Atlas home</a></p>
+</Base>
