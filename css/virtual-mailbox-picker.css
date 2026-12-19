@@ -1,0 +1,18 @@
+.mp{display:grid;gap:14px;max-width:680px;background:#fff;border:1px solid #e3e6ea;border-radius:8px;padding:16px}
+.mp label,.mp legend{display:block;font-weight:600;font-size:15px}
+.mp fieldset{border:0;padding:0;margin:0}
+.mp .mp-chk{font-weight:400;display:flex;gap:8px;align-items:flex-start;margin:4px 0}
+.mp .mp-chk input{margin-top:5px}
+.mp select,.mp input[type=number]{display:block;width:100%;margin-top:4px;padding:10px;font:inherit;font-size:16px;font-weight:400;border:1px solid #b9c0c8;border-radius:6px;background:#fff;min-height:44px}
+.mp-out{max-width:680px;margin-top:14px}
+.mp-out h2{font-size:1.2rem;margin:1.4rem 0 .5rem}
+.mp-out .mp-result{background:#fff;border:1px solid #e3e6ea;border-left:4px solid #1f4e79;border-radius:6px;padding:10px 16px;margin:0 0 12px}
+.mp-out .mp-result h3{margin:.2rem 0 .3rem;font-size:1.1rem}
+.mp-out .mp-price{font-weight:400;color:#5b6470;font-size:.95rem;margin-left:6px}
+.mp-out ul{margin:.3rem 0;padding-left:1.2rem;font-size:15px}
+.mp-out .mp-pro li::marker{content:"\2713  ";color:#2e7d32}
+.mp-out .mp-con li::marker{content:"! ";color:#8a5a00;font-weight:700}
+.mp-out .mp-links{font-size:15px;margin:.5rem 0 .2rem}
+.mp-out .mp-warn{padding:12px 16px;border-left:4px solid #e0a100;background:#fff4dc;border-radius:4px}
+.mp-out .mp-foot{font-size:14px;color:#5b6470}
+.mp-out a{overflow-wrap:anywhere}
