@@ -1,0 +1,74 @@
+---
+import Base from '../layouts/Base.astro';
+import AffCTA from '../components/AffCTA.astro';
+import Src from '../components/Src.astro';
+import { S } from '../data/sources.js';
+
+const P = {
+  sdDorAll: 'https://dor.sd.gov/individuals/motor-vehicle/all-vehicles-title-fees-registration/',
+  sdDorCars: 'https://dor.sd.gov/individuals/motor-vehicle/cars-trucks-vans/',
+  sdDorExempt: 'https://dor.sd.gov/media/beanalv1/motor-vehicle-exemptions.pdf',
+};
+
+const title = 'How to Establish South Dakota Residency for Full-Time RVers (2026)';
+const description = 'Exact South Dakota DPS, motor vehicle, and PMB rules for full-time travelers: 1-night stay receipt, Residency Affidavit, PMB contract, and titling steps.';
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  description,
+  dateModified: '2026-12-30',
+};
+---
+<Base title={title} noSuffix description={description} updated="2026-12-30" schema={schema}>
+  <h1>How to establish South Dakota residency for full-time RVers</h1>
+  <AffCTA ids={["travelingmailbox", "usglobalmail"]}>Need a mail-scanning service alongside your road setup? Compare:</AffCTA>
+  <p class="lede">South Dakota publishes an explicit driver-licensing path for full-time travelers who use a personal mailbox (PMB) instead of a house or apartment. Here is the exact paperwork required by the South Dakota Department of Public Safety and Department of Revenue, checked December 30, 2026.</p>
+
+  <h2>Step 1: Open a South Dakota mail-forwarding PMB</h2>
+  <p>Sign up with a South Dakota personal mailbox / mail-forwarding provider and complete USPS Form 1583 so they can legally receive your mail <Src href={S.dmm508} label="DMM 508.1.8" />. Keep two items for your DMV visit: your signed <strong>South Dakota PMB contract</strong> and <strong>one document dated within the last year</strong> showing your name and PMB address (such as a receipt from the PMB provider or a piece of mail delivered there) <Src href={S.sdDlManual} label="SD DPS" />.</p>
+  <p>Compare Sioux Falls and Box Elder providers on our <a href="/south-dakota-mail-forwarding-services/">South Dakota mail forwarding services</a> page.</p>
+
+  <h2>Step 2: Stay one night in South Dakota and keep the receipt</h2>
+  <p>South Dakota DPS requires a receipt showing <strong>at least one night's stay</strong> at a South Dakota hotel, motel, campground, or RV park dated within the last year <Src href={S.sdDlManual} label="SD DPS" />. Make sure the receipt clearly prints your name, the South Dakota facility address, and the stay date.</p>
+
+  <h2>Step 3: Complete the South Dakota Residency Affidavit</h2>
+  <p>Full-time travelers must sign the official <strong>Residency Affidavit</strong> in front of a notary public or a South Dakota driver license examiner <Src href={S.sdAffidavit} label="SD Affidavit" />. Read the sworn statements closely before you sign:</p>
+  <ul>
+    <li>You swear that your PMB is <strong>"a mail forwarding service, and not a virtual only mail service"</strong> <Src href={S.sdAffidavit} label="SD Affidavit" />.</li>
+    <li>You swear that you do <strong>not</strong> "stay, live in, or maintain a residence in any another state" <Src href={S.sdAffidavit} label="SD Affidavit" />. The South Dakota Driver Licensing Manual repeats that if you maintain a residence in another state, you do not qualify as a full-time traveler <Src href={S.sdDlManual} label="SD DPS" />.</li>
+    <li>You acknowledge that holding a South Dakota driver's license or ID makes you eligible to be called for <strong>jury duty in South Dakota</strong> <Src href={S.sdAffidavit} label="SD Affidavit" />.</li>
+  </ul>
+
+  <h2>Step 4: Bring REAL ID identity documents to a South Dakota exam station</h2>
+  <div class="tablewrap"><table>
+    <thead>
+      <tr><th>Requirement</th><th>What South Dakota DPS asks for</th><th>Source</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Identity &amp; lawful status</td><td>Valid U.S. passport or certified U.S. birth certificate (plus name-change documents if applicable)</td><td><Src href={S.sdChecklist} label="SD Checklist" /></td></tr>
+      <tr><td>Social Security number</td><td>Social Security card, W-2, SSA-1099, or pay stub showing full SSN</td><td><Src href={S.sdChecklist} label="SD Checklist" /></td></tr>
+      <tr><td>Full-time traveler residency</td><td>Notarized/examined Residency Affidavit + 1-night SD stay receipt (within 1 year) + SD PMB contract + 1 PMB-address document (within 1 year)</td><td><Src href={S.sdDlManual} label="SD DPS" /></td></tr>
+    </tbody>
+  </table></div>
+  <p>If you have questions about whether a specific document qualifies before you drive to an exam station, contact South Dakota DPS directly at <code>DPSLicensingInfo@state.sd.us</code> or 605-773-6883 <Src href={S.sdDlManual} label="SD DPS" />.</p>
+
+  <h2>Step 5: Title and register your RV and tow vehicle</h2>
+  <p>Motor vehicle titling and registration in South Dakota are handled through your local county treasurer's office (the county where your PMB is located, such as Minnehaha County for Sioux Falls or Pennington County for Box Elder) <Src href={P.sdDorCars} label="SD DOR" />. Newly purchased vehicles must have titles updated within <strong>45 days</strong> of purchase <Src href={P.sdDorAll} label="SD DOR" />. South Dakota charges a motor vehicle excise tax on title transfers unless an exemption applies (for example, credit for tax already paid in another state—check the Department of Revenue's exemptions guide before transferring) <Src href={P.sdDorExempt} label="SD DOR Exemptions" />.</p>
+  <p>Note that South Dakota's online motor vehicle portal lets you review and renew registrations, decals, and plates once your vehicle is titled, and requires a valid South Dakota driver's license or ID <Src href={P.sdDorAll} label="SD DOR" />. For more on non-resident and PMB vehicle rules, see <a href="/virtual-mailbox-vehicle-registration/">registering a vehicle with a virtual mailbox</a>.</p>
+
+  <h2>Common pitfalls full-timers hit</h2>
+  <ul>
+    <li><strong>Keeping a home base in another state:</strong> If you still own or lease a residence in another state where you spend part of the year, South Dakota's manual explicitly says you do not qualify under the full-time traveler affidavit <Src href={S.sdDlManual} label="SD DPS" />.</li>
+    <li><strong>Health insurance networks:</strong> Establishing domicile in South Dakota ties your ACA Marketplace plan options to your South Dakota county. Check provider networks before changing domicile.</li>
+    <li><strong>Banking &amp; brokerage addresses:</strong> Some banks reject CMRA/PMB addresses as a "residential address" under federal CIP/KYC rules even when your driver's license lists the PMB. Keep a clear distinction between your mailing address and physical address on financial forms where allowed.</li>
+  </ul>
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/south-dakota-mail-forwarding-services/">South Dakota mail forwarding services compared</a></li>
+    <li><a href="/rv-mail-forwarding-by-state-sd-tx-fl/">South Dakota vs. Texas vs. Florida domicile compared</a></li>
+    <li><a href="/virtual-mailbox-drivers-license/">Can you use a virtual mailbox on a driver's license?</a></li>
+    <li><a href="/virtual-mailbox-for-rvers/">RV mail forwarding overview</a></li>
+  </ul>
+</Base>

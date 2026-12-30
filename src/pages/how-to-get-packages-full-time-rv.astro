@@ -1,0 +1,96 @@
+---
+import Base from '../layouts/Base.astro';
+import AffCTA from '../components/AffCTA.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+
+const P = {
+  amzLocker: 'https://www.amazon.com/gp/help/customer/display.html?nodeId=201910770',
+  fedexHold: 'https://www.fedex.com/en-us/shipping/hold-at-location.html',
+  upsAp: 'https://www.ups.com/us/en/business-solutions/expand-your-online-business/ups-access-point',
+};
+
+const title = 'How to Receive Packages as a Full-Time RVer (Amazon, UPS, FedEx, USPS)';
+const description = 'Every reliable way to get packages on the road: Amazon Locker and Counter limits (10 lb vs 33 lb), FedEx Hold at Location, UPS Access Point, USPS General Delivery, and mail forwarders.';
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  description,
+  dateModified: '2026-12-30',
+};
+---
+<Base title={title} noSuffix description={description} updated="2026-12-30" schema={schema}>
+  <h1>How to receive packages as a full-time RVer</h1>
+  <AffCTA ids={["usglobalmail", "travelingmailbox", "virtualpostmail"]}>Need a fixed hub that accepts all carriers and consolidates boxes? Compare:</AffCTA>
+  <p class="lede">Your domicile mail forwarder handles letters, replacement credit cards, and government mail—but shipping heavy retail orders to South Dakota or Texas just to pay postage twice wastes money. Full-timers use local pickup networks for everyday orders and save their mail forwarder for sensitive deliveries. Rules verified from carrier pages December 30, 2026.</p>
+
+  <h2>Local package pickup options compared</h2>
+  <div class="tablewrap"><table>
+    <thead>
+      <tr>
+        <th>Option</th>
+        <th>Carriers accepted</th>
+        <th>Size / weight limits &amp; rules</th>
+        <th>Best for</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Amazon Locker</strong></td>
+        <td>Sold or fulfilled by Amazon.com only <Src href={P.amzLocker} label="Amazon" /></td>
+        <td>Under <strong>10 lbs</strong>, smaller than <strong>16 × 12 × 14 inches</strong>, total value under $5,000, no hazmat or Subscribe &amp; Save <Src href={P.amzLocker} label="Amazon" /></td>
+        <td>Small parts, cables, and everyday Amazon orders near your route</td>
+      </tr>
+      <tr>
+        <td><strong>Amazon Counter</strong></td>
+        <td>Sold or fulfilled by Amazon.com only <Src href={P.amzLocker} label="Amazon" /></td>
+        <td>Up to <strong>33 lbs</strong> and <strong>36 × 24 × 24 inches</strong> (some retail partners have stricter limits) <Src href={P.amzLocker} label="Amazon" /></td>
+        <td>Larger RV gear and supplies that won't fit in a Locker</td>
+      </tr>
+      <tr>
+        <td><strong>FedEx Hold at Location</strong></td>
+        <td>FedEx packages <Src href={P.fedexHold} label="FedEx" /></td>
+        <td>Redirect via tracking number or free FedEx Delivery Manager app to a participating FedEx Office, Walgreens, or partner store; bring photo ID <Src href={P.fedexHold} label="FedEx" /></td>
+        <td>Non-Amazon online orders shipped via FedEx (parts, prescriptions, documents)</td>
+      </tr>
+      <tr>
+        <td><strong>UPS Access Point</strong></td>
+        <td>UPS packages <Src href={P.upsAp} label="UPS" /></td>
+        <td>Deliver or redirect to participating local stores and UPS Stores via UPS My Choice; photo ID required at pickup <Src href={P.upsAp} label="UPS" /></td>
+        <td>Retail and RV-parts orders shipped via UPS</td>
+      </tr>
+      <tr>
+        <td><strong>USPS General Delivery</strong></td>
+        <td>USPS only <Src href={S.dmm508} label="DMM 508.6" /></td>
+        <td>No USPS fee listed in DMM 508.6; held up to <strong>30 days</strong>; normally offered at only one facility per Post Office—call ahead for the exact ZIP Code <Src href={S.dmm508} label="DMM 508.6" /></td>
+        <td>Mail batches forwarded from your domicile PMB and USPS-only orders</td>
+      </tr>
+    </tbody>
+  </table></div>
+
+  <h2>When to route packages through your virtual mailbox or mail forwarder</h2>
+  <p>Use your domicile mail forwarder or virtual mailbox when the sender refuses pickup locations (common for replacement bank cards, passports, vehicle titles, and license plates) or when you want several small packages consolidated into one box. Compare carrier acceptance and free package storage windows on our <a href="/virtual-mailbox-packages/">receiving packages at a virtual mailbox</a> and <a href="/virtual-mailbox-storage-fees/">storage fees</a> guides:</p>
+  <ul>
+    <li><Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" />: consolidates multiple items and forwards at postage cost without a per-shipment handling markup <Src href={S.usgmFeatures} label="Features" />.</li>
+    <li><Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" />: $2 per forwarded shipment plus postage <Src href={S.tmb} label="Pricing" />.</li>
+    <li><Aff id="wiltonplaza" href="https://wiltonplaza.com/business-address/?utm_source=mailboxatlas&utm_medium=partner" text="Wilton Plaza" /> (Florida, code <code>REFER50</code>): accepts USPS, UPS, FedEx, DHL, and Amazon with 2 packages/month included in the $39/mo plan <Src href="https://wiltonplaza.com/business-address/" label="Wilton Plaza" />.</li>
+  </ul>
+
+  <h2>Campground &amp; RV park delivery etiquette</h2>
+  <ol>
+    <li><strong>Always ask the camp office first.</strong> Some parks accept UPS/FedEx but reject USPS mail (or charge a $2–$5 per-package handling fee).</li>
+    <li><strong>Put your site number and arrival/departure dates on line 2</strong> (e.g., <code>Guest: Jane Doe, Site 42, Arr 5/10</code>) so the office doesn't return the box as "unknown addressee."</li>
+    <li><strong>Never use a campground address on bank accounts or USPS Change of Address forms.</strong> Keep permanent accounts tied to your domicile PMB and only ship one-off retail orders to a park.</li>
+  </ol>
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/virtual-mailbox-for-rvers/">RV mail forwarding overview</a></li>
+    <li><a href="/virtual-mailbox-packages/">Receiving packages at a virtual mailbox</a></li>
+    <li><a href="/virtual-mailbox-storage-fees/">Virtual mailbox storage fees &amp; free hold days</a></li>
+    <li><a href="/south-dakota-mail-forwarding-services/">South Dakota mail forwarding services compared</a></li>
+    <li><a href="/rv-mail-forwarding-by-state-sd-tx-fl/">South Dakota vs. Texas vs. Florida domicile compared</a></li>
+  </ul>
+</Base>

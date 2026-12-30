@@ -1,0 +1,94 @@
+---
+import Base from '../layouts/Base.astro';
+import AffCTA from '../components/AffCTA.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+
+const P = {
+  dp: 'https://www.dakotapost.net/services/mail-forwarding',
+  amSilver: 'https://americasmailbox.com/rates-and-plans/silver/',
+  yba: 'https://www.yourbestaddress.com/pricing/',
+  escMail: 'https://www.escapees.com/benefits/mail-forwarding-service',
+  escClub: 'https://www.escapees.com/benefits',
+};
+
+const title = 'South Dakota Mail Forwarding Services Compared (2026)';
+const description = 'Compare South Dakota RV mail forwarding services: DakotaPost ($209/yr), Americas Mailbox ($189.99/yr), Your Best Address ($414 yr 1), and Escapees ($125/yr + membership).';
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  description,
+  dateModified: '2026-12-30',
+};
+---
+<Base title={title} noSuffix description={description} updated="2026-12-30" schema={schema}>
+  <h1>South Dakota mail forwarding services compared</h1>
+  <AffCTA ids={["travelingmailbox", "usglobalmail", "virtualpostmail"]}>Comparing national virtual mailboxes alongside South Dakota forwarders? Check plans from:</AffCTA>
+  <p class="lede">South Dakota is the most popular domicile state for full-time RVers because establishing residency requires a South Dakota personal mailbox (PMB) contract, a notarized Residency Affidavit, and a one-night stay receipt within the past year <Src href={S.sdDlManual} label="SD DPS" />. Below is what the main South Dakota mail-forwarding services publish on their pricing pages, checked December 30, 2026.</p>
+
+  <h2>South Dakota mail forwarders side by side</h2>
+  <div class="tablewrap"><table>
+    <thead>
+      <tr>
+        <th>Service</th>
+        <th>Base plan price</th>
+        <th>Setup / extra fees</th>
+        <th>Scanning &amp; online portal</th>
+        <th>Packages &amp; forwarding</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a href={P.dp} target="_blank" rel="noopener">DakotaPost</a> (Sioux Falls)</td>
+        <td>My DakotaMail Premium from <strong>$209/yr</strong>; VIP <strong>$269/yr</strong> <Src href={P.dp} label="DakotaPost" /></td>
+        <td>Postage billed separately</td>
+        <td>Both plans include 24/7 portal access and front-of-envelope images; VIP adds open-and-scan and shredding <Src href={P.dp} label="DakotaPost" /></td>
+        <td>Scheduled forwarding on Premium; on-demand forwarding on VIP <Src href={P.dp} label="DakotaPost" /></td>
+      </tr>
+      <tr>
+        <td><a href={P.amSilver} target="_blank" rel="noopener">Americas Mailbox</a> (Box Elder)</td>
+        <td>Silver plan <strong>$189.99/yr + tax</strong> (yearly and monthly available) <Src href={P.amSilver} label="Americas Mailbox" /></td>
+        <td><strong>$25.00</strong> one-time lifetime start-up fee; $100–$150 suggested postage fund <Src href={P.amSilver} label="Americas Mailbox" /></td>
+        <td>24/7 online account access; same-day notice for Certified or Registered mail; Silver forwards all mail including junk mail <Src href={P.amSilver} label="Americas Mailbox" /></td>
+        <td>Accepts USPS, UPS, and FedEx; ships mail and medications via USPS or FedEx <Src href={P.amSilver} label="Americas Mailbox" /></td>
+      </tr>
+      <tr>
+        <td><a href={P.yba} target="_blank" rel="noopener">Your Best Address</a> (Sioux Falls)</td>
+        <td>Freedom Starter <strong>$414 first year</strong> ($360/yr renewal + tax and fees) <Src href={P.yba} label="YBA" /></td>
+        <td>Higher tiers bundle vehicle registration assistance <Src href={P.yba} label="YBA" /></td>
+        <td>Personal Digital Mailbox (12 months), client portal, SD Residency Concierge, and driver's license walkthrough <Src href={P.yba} label="YBA" /></td>
+        <td>Mail forwarding plus optional vehicle registration packages <Src href={P.yba} label="YBA" /></td>
+      </tr>
+      <tr>
+        <td><a href={P.escMail} target="_blank" rel="noopener">Escapees Mail Service</a> (SD, TX, FL)</td>
+        <td><strong>$125.00/yr</strong> (requires separate Escapees RV Club membership) <Src href={P.escMail} label="Escapees" /></td>
+        <td>Escapees membership sold separately; postage billed separately <Src href={P.escMail} label="Escapees" /></td>
+        <td>Optional digital scanning for First Class mail <Src href={P.escMail} label="Escapees" /></td>
+        <td>Flexible forwarding schedules; lets members pick SD, TX, or FL domicile address <Src href={P.escMail} label="Escapees" /></td>
+      </tr>
+    </tbody>
+  </table></div>
+  <p class="meta">Note on closed providers: older RV forums and calculators still list <strong>MyDakotaAddress</strong> (Madison, SD), which shut down. Do not rely on outdated comparison charts that still quote it.</p>
+
+  <h2>Why South Dakota's "mail forwarding" wording matters</h2>
+  <p>On the official South Dakota Residency Affidavit, full-time travelers sign a sworn statement that their PMB is "a mail forwarding service, and not a virtual only mail service," and that they do not maintain a residence in any other state <Src href={S.sdAffidavit} label="SD Affidavit" />. You must bring your South Dakota PMB contract plus one document dated within the last year showing your PMB address (such as a receipt from the PMB provider or a piece of mail) when applying for a driver's license <Src href={S.sdDlManual} label="SD DPS" />.</p>
+  <div class="warnbox">National virtual mailbox services can still work well if you only need mail scanning and forwarding on the road without changing your legal domicile to South Dakota—for example, <Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /> ($2 per forwarded shipment plus postage <Src href={S.tmb} label="Pricing" />) or <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /> (postage-only consolidation <Src href={S.usgmFeatures} label="Features" />). If you are applying for a South Dakota driver's license as a full-time traveler, confirm with South Dakota DPS (605-773-6883 or DPSLicensingInfo@state.sd.us) before relying on a non-traditional virtual mailbox <Src href={S.sdDlManual} label="SD DPS" />.</div>
+
+  <h2>How to pick between Sioux Falls and Box Elder</h2>
+  <ul>
+    <li><strong>Sioux Falls (Minnehaha County):</strong> Home to DakotaPost and Your Best Address, with frequent flights and a large DMV exam station. Good if you plan to fly in for your driver's license renewal.</li>
+    <li><strong>Box Elder / Rapid City area (Pennington County):</strong> Home to Americas Mailbox, right next to the Black Hills. Convenient if you drive your RV through western South Dakota each summer.</li>
+    <li><strong>Multi-state flexibility:</strong> Escapees offers South Dakota, Texas, and Florida addresses under one mail service if you are still deciding between the three main RV domicile states <Src href={P.escMail} label="Escapees" />.</li>
+  </ul>
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/south-dakota-residency-for-rvers/">How to establish South Dakota residency for RVers</a>: exact DPS, vehicle, and voter rules.</li>
+    <li><a href="/rv-mail-forwarding-by-state-sd-tx-fl/">South Dakota vs. Texas vs. Florida for full-time RV domicile</a>.</li>
+    <li><a href="/virtual-mailbox-for-rvers/">RV mail forwarding overview</a>: virtual mailboxes vs. USPS Premium Forwarding vs. General Delivery.</li>
+    <li><a href="/virtual-mailbox-vehicle-registration/">Registering a vehicle with a mail-forwarding address</a>.</li>
+    <li><a href="/usps-form-1583-online-notarization/">USPS Form 1583 and online notarization</a>.</li>
+  </ul>
+</Base>

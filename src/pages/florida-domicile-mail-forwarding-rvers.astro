@@ -1,0 +1,84 @@
+---
+import Base from '../layouts/Base.astro';
+import AffCTA from '../components/AffCTA.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+
+const P = {
+  flReg: 'https://www.flhsmv.gov/motor-vehicles-tags-titles/license-plates-registration/motor-vehicle-registrations/',
+  flId: 'https://www.flhsmv.gov/driver-licenses-id-cards/what-to-bring/u-s-citizen/',
+  fl222: 'https://www.leg.state.fl.us/statutes/index.cfm?App_Mode=Display_Statute&URL=0200-0299/0222/Sections/0222.17.html',
+  sbi: 'https://www.sbimailservice.com/pricing/',
+  escMail: 'https://www.escapees.com/benefits/mail-forwarding-service',
+  wilton: 'https://wiltonplaza.com/business-address/',
+};
+
+const title = 'Florida Domicile & Mail Forwarding for Full-Time RVers (2026)';
+const description = 'Florida RV domicile and mail forwarding in 2026: FLHSMV 10-day vehicle rule, Declaration of Domicile (Fla. Stat. 222.17), St. Brendan’s Isle, Escapees Bushnell, and Wilton Plaza.';
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  description,
+  dateModified: '2026-12-30',
+};
+---
+<Base title={title} noSuffix description={description} updated="2026-12-30" schema={schema}>
+  <h1>Florida domicile and mail forwarding for full-time RVers</h1>
+  <AffCTA ids={["travelingmailbox", "usglobalmail"]}>Comparing national virtual mailboxes with Florida addresses? See:</AffCTA>
+  <p class="lede">Florida has no state personal income tax, no annual vehicle safety inspection, and a statutory Declaration of Domicile process under Florida Statutes § 222.17 <Src href={P.fl222} label="Fla. Stat. 222.17" />. Below are the official FLHSMV rules and the main Florida mail-forwarding services, checked December 30, 2026.</p>
+
+  <h2>Florida residency &amp; vehicle registration rules</h2>
+  <ul>
+    <li><strong>Declaration of Domicile (§ 222.17):</strong> Florida law allows you to file a sworn Declaration of Domicile with the Clerk of the Circuit Court in the county where you establish domicile, creating an official public record of your intent to make Florida your permanent home <Src href={P.fl222} label="Fla. Stat. 222.17" />.</li>
+    <li><strong>10-day vehicle registration rule:</strong> FLHSMV requires out-of-state vehicles to be registered in Florida within <strong>10 days</strong> of establishing residency, becoming employed, or placing children in public school <Src href={P.flReg} label="FLHSMV" />.</li>
+    <li><strong>REAL ID driver's license documents:</strong> Applying in person for a Florida Class E REAL ID requires primary identification (such as a valid U.S. passport or certified birth certificate issued by a county health department or CDC Bureau of Vital Statistics—hospital certificates are not accepted), proof of Social Security number matching your legal name, and two proofs of Florida residential address <Src href={P.flId} label="FLHSMV" />.</li>
+  </ul>
+
+  <h2>Florida mail forwarding &amp; virtual address options</h2>
+  <div class="tablewrap"><table>
+    <thead>
+      <tr><th>Provider</th><th>Florida location</th><th>Published pricing</th><th>Best fit</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a href={P.sbi} target="_blank" rel="noopener">St. Brendan's Isle</a></td>
+        <td>Green Cove Springs, FL (Clay County)</td>
+        <td>Travelers Special <strong>$13.99/mo</strong>; Cruiser Home Port <strong>$15.99/mo</strong>; Mail Scan Pro add-on <strong>$7.99/mo</strong> (Standard) or <strong>$15.99/mo</strong> (High Volume) <Src href={P.sbi} label="SBI Pricing" /></td>
+        <td>Full-time RVers &amp; live-aboard cruisers establishing Clay County domicile</td>
+      </tr>
+      <tr>
+        <td><a href={P.escMail} target="_blank" rel="noopener">Escapees Mail Service</a></td>
+        <td>Bushnell, FL (Sumter County)</td>
+        <td><strong>$125.00/yr</strong> + separate Escapees RV Club membership; optional digital mail scanning <Src href={P.escMail} label="Escapees" /></td>
+        <td>Escapees members wanting a Sumter County, FL domicile address</td>
+      </tr>
+      <tr>
+        <td><Aff id="wiltonplaza" href="https://wiltonplaza.com/business-address/?utm_source=mailboxatlas&utm_medium=partner" text="Wilton Plaza" /> (code <code>REFER50</code>)</td>
+        <td>Wilton Manors / Fort Lauderdale, FL (Broward County)</td>
+        <td><strong>$39/mo</strong>; includes 30 letters/mo photographed same business day, 2 packages/mo, on-site notary, forwarding at postage cost; accepts USPS, UPS, FedEx, DHL, and Amazon <Src href={P.wilton} label="Wilton Plaza" /></td>
+        <td>RVers running a Florida LLC or business who want a real commercial building address in South Florida with on-site notary</td>
+      </tr>
+      <tr>
+        <td><Aff id="travelingmailbox" href="https://travelingmailbox.com/?ref=3953" text="Traveling Mailbox" /></td>
+        <td>Multiple FL street addresses</td>
+        <td>Plans from $15/mo; $2 per forwarded shipment plus postage <Src href={S.tmb} label="Pricing" /></td>
+        <td>Digital mail scanning and batch forwarding from Florida addresses</td>
+      </tr>
+    </tbody>
+  </table></div>
+  <p class="meta">For business-only Florida virtual mailboxes, see our <a href="/virtual-mailbox-addresses/florida/">Florida virtual mailbox addresses</a> page. Note: Wilton Plaza is built as a Florida commercial business address for LLCs and mail handling; confirm with your local FLHSMV tax collector office before using any commercial business address as a personal residential address on a driver's license.</p>
+
+  <h2>Why full-timers pick Florida vs. South Dakota</h2>
+  <p>Florida is popular with East Coast snowbirds, boaters (live-aboard cruisers), and RVers who want a Florida LLC or stronger East Coast medical networks. The trade-off compared to South Dakota is higher upfront vehicle registration costs for out-of-state transfers and stricter in-person county tax collector appointments. Compare all three states on our <a href="/rv-mail-forwarding-by-state-sd-tx-fl/">South Dakota vs. Texas vs. Florida domicile comparison</a>.</p>
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/rv-mail-forwarding-by-state-sd-tx-fl/">South Dakota vs. Texas vs. Florida for full-time RV domicile</a></li>
+    <li><a href="/south-dakota-mail-forwarding-services/">South Dakota mail forwarding services compared</a></li>
+    <li><a href="/texas-domicile-mail-forwarding-rvers/">Texas domicile and mail forwarding for RVers</a></li>
+    <li><a href="/virtual-mailbox-for-rvers/">RV mail forwarding overview</a></li>
+    <li><a href="/how-to-get-packages-full-time-rv/">How to receive packages while full-time RVing</a></li>
+  </ul>
+</Base>

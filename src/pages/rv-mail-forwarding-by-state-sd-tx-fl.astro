@@ -1,0 +1,93 @@
+---
+import Base from '../layouts/Base.astro';
+import AffCTA from '../components/AffCTA.astro';
+import Src from '../components/Src.astro';
+import Aff from '../components/Aff.astro';
+import { S } from '../data/sources.js';
+
+const P = {
+  txDpsRes: 'https://www.dps.texas.gov/section/driver-license/texas-residency-requirement-driver-licenses-and-id-cards',
+  txDpsInsp: 'https://www.dps.texas.gov/news/vehicle-safety-inspection-program-changes-now-effect',
+  flReg: 'https://www.flhsmv.gov/motor-vehicles-tags-titles/license-plates-registration/motor-vehicle-registrations/',
+  fl222: 'https://www.leg.state.fl.us/statutes/index.cfm?App_Mode=Display_Statute&URL=0200-0299/0222/Sections/0222.17.html',
+  dp: 'https://www.dakotapost.net/services/mail-forwarding',
+  amSilver: 'https://americasmailbox.com/rates-and-plans/silver/',
+  escMail: 'https://www.escapees.com/benefits/mail-forwarding-service',
+  sbi: 'https://www.sbimailservice.com/pricing/',
+  sdDorAll: 'https://dor.sd.gov/individuals/motor-vehicle/all-vehicles-title-fees-registration/',
+};
+
+const title = 'Full-Time RV Domicile States Compared: South Dakota vs. Texas vs. Florida (2026)';
+const description = 'Compare South Dakota, Texas, and Florida for full-time RV domicile and mail forwarding: residency proof, vehicle inspections, mail forwarder costs, and trade-offs.';
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  description,
+  dateModified: '2026-12-30',
+};
+---
+<Base title={title} noSuffix description={description} updated="2026-12-30" schema={schema}>
+  <h1>Full-time RV mail forwarding by state: South Dakota vs. Texas vs. Florida</h1>
+  <AffCTA ids={["travelingmailbox", "usglobalmail", "virtualpostmail"]}>Looking for a national virtual mailbox instead of a domicile-only forwarder? Compare:</AffCTA>
+  <p class="lede">Most full-time RVers choose one of three no-income-tax domicile states: South Dakota, Texas, or Florida. Each has different driver's license residency rules, vehicle registration rules, and mail-forwarding costs. Here is how they compare from state agency and provider pages checked December 30, 2026.</p>
+
+  <h2>Side-by-side comparison</h2>
+  <div class="tablewrap"><table>
+    <thead>
+      <tr>
+        <th>Factor</th>
+        <th>South Dakota</th>
+        <th>Texas</th>
+        <th>Florida</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Residency proof for driver's license</strong></td>
+        <td>1-night SD stay receipt (within 1 yr) + SD PMB contract + 1 PMB address doc + signed Residency Affidavit <Src href={S.sdDlManual} label="SD DPS" /></td>
+        <td>2 printed Texas residency documents (30-day stay waived when surrendering a valid out-of-state license), or Texas Residency Affidavit <Src href={P.txDpsRes} label="TX DPS" /></td>
+        <td>2 proofs of Florida residential address + REAL ID identity docs; optional Declaration of Domicile filed with county clerk <Src href={P.fl222} label="Fla. Stat. 222.17" /></td>
+      </tr>
+      <tr>
+        <td><strong>Annual vehicle safety inspection</strong></td>
+        <td>None required</td>
+        <td>Eliminated Jan 1, 2025 for non-commercial vehicles (HB 3297); replaced by $7.50 registration fee (emissions still apply in metro counties) <Src href={P.txDpsInsp} label="TX DPS" /></td>
+        <td>None required</td>
+      </tr>
+      <tr>
+        <td><strong>Vehicle registration timing</strong></td>
+        <td>Titles updated within 45 days of purchase through county treasurer; online renewal with SD DL/ID <Src href={P.sdDorAll} label="SD DOR" /></td>
+        <td>Handled through county tax assessor-collector &amp; TxDMV</td>
+        <td>Out-of-state vehicles must be registered within 10 days of establishing residency <Src href={P.flReg} label="FLHSMV" /></td>
+      </tr>
+      <tr>
+        <td><strong>Major RV mail forwarders</strong></td>
+        <td>DakotaPost ($209–$269/yr) <Src href={P.dp} label="DP" />, Americas Mailbox ($189.99/yr + $25 setup) <Src href={P.amSilver} label="AM" />, Escapees ($125/yr + club) <Src href={P.escMail} label="Esc" /></td>
+        <td>Escapees Livingston ($125/yr + club) <Src href={P.escMail} label="Esc" />, plus <Aff id="usglobalmail" href="https://www.usglobalmail.com/?via=michelle" text="US Global Mail" /> (Houston)</td>
+        <td>St. Brendan's Isle ($13.99/mo + $7.99/mo scan) <Src href={P.sbi} label="SBI" />, Escapees Bushnell ($125/yr + club) <Src href={P.escMail} label="Esc" />, <Aff id="wiltonplaza" href="https://wiltonplaza.com/business-address/?utm_source=mailboxatlas&utm_medium=partner" text="Wilton Plaza" /> (FL LLC/business, code <code>REFER50</code>)</td>
+      </tr>
+      <tr>
+        <td><strong>Main trade-off</strong></td>
+        <td>Explicitly bars maintaining a residence in another state; jury duty in SD <Src href={S.sdAffidavit} label="SD Affidavit" /></td>
+        <td>Must handle in-person DPS/county setup in Texas</td>
+        <td>10-day vehicle registration deadline; higher initial out-of-state vehicle fees</td>
+      </tr>
+    </tbody>
+  </table></div>
+
+  <h2>Which state fits your travel pattern?</h2>
+  <ul>
+    <li><strong>Pick South Dakota</strong> if you want the fastest, most clearly documented one-night full-time traveler process and do not maintain a home in another state. Read our <a href="/south-dakota-residency-for-rvers/">South Dakota residency guide</a> and <a href="/south-dakota-mail-forwarding-services/">South Dakota mail forwarder comparison</a>.</li>
+    <li><strong>Pick Texas</strong> if you spend winters in the South/Southwest, want Escapees' Livingston community, or need stronger metro healthcare networks—now without the old annual safety-inspection return trip. Read our <a href="/texas-domicile-mail-forwarding-rvers/">Texas RV domicile guide</a>.</li>
+    <li><strong>Pick Florida</strong> if you travel the East Coast, split time between an RV and a boat, or run a Florida LLC. Read our <a href="/florida-domicile-mail-forwarding-rvers/">Florida RV domicile guide</a>.</li>
+  </ul>
+
+  <h2>Related guides</h2>
+  <ul>
+    <li><a href="/virtual-mailbox-for-rvers/">RV mail forwarding overview</a></li>
+    <li><a href="/how-to-get-packages-full-time-rv/">How to receive packages while full-time RVing</a></li>
+    <li><a href="/virtual-mailbox-vehicle-registration/">Registering a vehicle with a virtual mailbox</a></li>
+    <li><a href="/virtual-mailbox-drivers-license/">Virtual mailbox on a driver's license</a></li>
+  </ul>
+</Base>
